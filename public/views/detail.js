@@ -6,7 +6,7 @@ import { pickWriter, promptText, writeServer, writeBuiltin } from '../lib/ai.js'
 import { LANGS, noteFor, spoken, pickVoice, langFor } from '../lib/parents.js';
 import { linkFor } from '../lib/states.js';
 import { reportLink } from '../lib/forms.js';
-import { label, when, fits } from './matches.js';
+import { label, when, fits, never } from './matches.js';
 import { progress, preview, again } from './after.js';
 
 const WORD = { pass: 'Yes', fail: 'No', unknown: 'Not answered' }, MARK = { pass: 'yes', fail: 'no', unknown: 'ask' };
@@ -34,7 +34,7 @@ export function detail(view, id) {
   put(view,
     h('p', {}, h('a', { href: '#matches', onclick: e => { if (history.state?.k > 1) { e.preventDefault(); history.back(); } } }, 'Back')),
     h('div', { className: 'deck' }, h('div', { className: 'boxtop' }, label(s)),
-      h('div', { className: 'panel stack' }, h('div', {}, h('h1', { className: 'plain-title' }, s.name), h('p', { className: 'soft' }, s.provider)), h('p', { className: 'pay' }, s.amountText), when(s, m), m.status === 'closed' ? again(s) || h('p', {}, 'It may open again next year. Save it so you can find it quickly.') : null, known ? m.status === 'no' ? h('p', { className: 'fits' }, icon('no'), h('span', {}, 'You do not meet every rule. See which one below.')) : fits(m) : null,
+      h('div', { className: 'panel stack' }, h('div', {}, h('h1', { className: 'plain-title' }, s.name), h('p', { className: 'soft' }, s.provider)), h('p', { className: 'pay' }, s.amountText), when(s, m), known && m.status !== 'closed' ? never(s) : null, m.status === 'closed' ? again(s) || h('p', {}, 'It may open again next year. Save it so you can find it quickly.') : null, known ? m.status === 'no' ? h('p', { className: 'fits' }, icon('no'), h('span', {}, 'You do not meet every rule. See which one below.')) : fits(m) : null,
         acts,
         h('p', { className: 'soft small' }, `Goes to ${to.name}, ${new URL(to.url).hostname}`))),
     sent,

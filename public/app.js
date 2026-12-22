@@ -12,9 +12,11 @@ import { list } from './views/list.js';
 import { check } from './views/check.js';
 import { profile } from './views/profile.js';
 import { sheet, planAhead, about } from './views/more.js';
+import { classBox, openBox } from './views/pack.js';
+import { fold } from './views/fold.js';
 
 const view = $('#view'), FLOOD = { matches: ['marigold', '#ffc21a'], list: ['blue', '#2440b5'], check: ['red', '#c92a14'], profile: ['green', '#0b7a5a'] };
-const ROUTES = { start: ['matches', 'Find your matches', start], matches: ['matches', 'Matches', (v, ...x) => (ready() ? matches : start)(v, ...x)], all: ['matches', 'Every scholarship', all], s: ['matches', 'Scholarship', detail], ahead: ['matches', 'Plan ahead', planAhead], list: ['list', 'My list', list], sheet: ['list', 'Form sheet', sheet], check: ['check', 'Check a message', check], profile: ['profile', 'Profile', profile], about: ['profile', 'About', about] };
+const ROUTES = { start: ['matches', 'Find your matches', start], matches: ['matches', 'Matches', (v, ...x) => (ready() ? matches : start)(v, ...x)], all: ['matches', 'Every scholarship', all], s: ['matches', 'Scholarship', detail], ahead: ['matches', 'Plan ahead', planAhead], class: ['matches', 'A box for your class', classBox], box: ['matches', 'A box for your class', openBox], fold: ['list', 'Paper matchbox', fold], list: ['list', 'My list', list], sheet: ['list', 'Form sheet', sheet], check: ['check', 'Check a message', check], profile: ['profile', 'Profile', profile], about: ['profile', 'About', about] };
 document.querySelectorAll('.tabs a').forEach(a => { a.prepend(icon(a.dataset.tab)); a.addEventListener('click', () => { if (a.hash === (location.hash || '#matches')) scrollTo({ top: 0, behavior: calm() ? 'auto' : 'smooth' }); }); });
 
 // Remembers how far you had scrolled on each page, so Back returns you to the same place.

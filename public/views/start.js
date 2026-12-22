@@ -1,4 +1,4 @@
-import { h, put, btn, go, dateText } from '../lib/ui.js';
+import { h, put, btn, go, panel, dateText } from '../lib/ui.js';
 import { ctx, S, commit, today, look, byId, goBack } from '../lib/ctx.js';
 import { tile } from './matches.js';
 import { questionsFor, countText, stillLit } from '../lib/box.js';
@@ -16,7 +16,7 @@ export function start(view, key) {
     h('div', { className: 'stack' }, h('h1', {}, 'Find the scholarships that fit you'), h('p', { className: 'lead' }, 'Answer a few quick questions. The ones that cannot fit drop out of the box, and you see why the rest do.'),
       h('div', { className: 'row' }, btn(begun ? 'Carry on' : 'Open the box', () => { location.hash = `#start/${firstOpen(S().profile).key}`; }, 'main big')),
       h('p', {}, `For students in India. Free, with no account. Your answers stay on this device. List checked on ${dateText(ctx.updated)}.`)),
-    h('div', { className: 'boxed' }, box.el)), album(open));
+    h('div', { className: 'boxed' }, box.el)), album(open), panel('Are you a teacher or class leader?', h('p', {}, 'Pack a box for your class. It makes a poster for the notice board, with a code that students scan. Their first questions are already answered.'), h('div', { className: 'row' }, go('Make a class box', '#class'))));
 }
 
 // Everything in the box, for anyone who only wants to look.
@@ -26,7 +26,7 @@ function album(open) {
 }
 
 // The first question without an answer. The last one is always asked, because it can have nothing to tick.
-const firstOpen = p => questionsFor(p).find(q => q.key === 'flags' || !has(p[q.key]));
+export const firstOpen = p => questionsFor(p).find(q => q.key === 'flags' || !has(p[q.key]));
 
 function ask(view, open) {
   const p = S().profile, box = tray(open), live = h('p', { className: 'offscreen', role: 'status' }), card = h('div', { className: 'panel quiz' }), chosen = new Set(p.flags || []);

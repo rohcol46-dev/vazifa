@@ -17,6 +17,9 @@ Shows students in India which scholarships fit them, and why. It is free, has no
 - **Tells your parents.** A short note in Hindi, Bengali, Marathi, Telugu, Tamil, Gujarati, Kannada or Malayalam, to read aloud or send on WhatsApp.
 - **Helps with written answers.** It starts from your own words, warns about worn-out phrases and points out numbers you never gave.
 - **Fills in forms.** A sheet to copy from or print for the cyber café, and an extension for Chrome and Edge.
+- **Says when it is now or never.** Many scholarships only take first-year students, or stop after one class. Those get a stamp, so nobody waits for a next year that never comes.
+- **Packs a box for a whole class.** A teacher chooses the class and state and prints a poster with a QR code and tear-off strips. Students who scan it answer only what is left. The code holds no names, and nobody can see who scanned it.
+- **Folds into a real matchbox.** Print one sheet of A4, cut and fold. Every paper match is a form to send, with its last date.
 - **Looks ahead.** See what opens in your next class or course.
 - **Holds several students.** Brothers, sisters or a whole class can share one phone, each with their own answers and list.
 - **Shares one scholarship at a time.** Each has its own page and picture, so a link on WhatsApp shows what it is about.
