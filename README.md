@@ -38,7 +38,7 @@ node server.mjs
 
 | Where they come from | How many | How the last dates are kept |
 |---|---|---|
-| National Scholarship Portal | 21 | Read from the portal every day once published, or by `node scripts/refresh.mjs` |
+| National Scholarship Portal | 21 | Read from the portal every day on the published site, or by `node scripts/refresh.mjs` |
 | Schemes that each state runs for SC, ST, OBC, EBC and DNT students | 6 | Each state sets its own, so Vazifa links to your state's website |
 | Kendriya Sainik Board, Federal Bank, Azim Premji Foundation, Vidyadhan and Foundation for Excellence | 5 | By hand |
 

@@ -11,7 +11,27 @@ Vazifa is a set of plain files, so it needs no paid server. Students' answers st
 
 Phones need no app store. On Android, open the site in Chrome and choose "Install app". On an iPhone, open it in Safari and choose Share, then "Add to Home Screen".
 
-## The app on GitHub Pages
+## Change the live app
+
+This copy is live at https://rohcol46-dev.github.io/vazifa/. Get the newest files before you change anything, because the daily job saves new dates in the repository too:
+
+```powershell
+git pull
+```
+
+Make your change, then upload it:
+
+```powershell
+git commit -am "What you changed"
+```
+
+```powershell
+git push
+```
+
+GitHub tests every change and publishes it by itself. If a test fails, the old version stays up.
+
+## Publish another copy on GitHub Pages
 
 You get an address like `https://your-name.github.io/vazifa/`. Run the commands in this folder, in PowerShell.
 
@@ -37,17 +57,23 @@ git add -A
 git commit -m "Vazifa 1.0"
 ```
 
-**2. Upload it.** This makes a public repository called `vazifa` in the account that GitHub's own tool, `gh`, is signed in to:
+**2. Make the public repository and turn Pages on.** These use GitHub's own tool, `gh`, and the account it is signed in to:
 
 ```powershell
-gh repo create vazifa --public --source . --push
+gh repo create vazifa --public --source . --remote origin
 ```
 
-**3. Turn Pages on.** The upload starts a first run, which stops with an error because Pages is still off. That is expected. In the repository, open Settings, then Pages. Under "Build and deployment", set Source to "GitHub Actions".
+```powershell
+gh api 'repos/{owner}/{repo}/pages' -X POST -f build_type=workflow
+```
 
-**4. Publish.** Open the Actions tab, choose "Publish Vazifa" and press "Run workflow". When it finishes, the address is under Settings, then Pages.
+**3. Upload it.** The Actions tab shows how far it is. When it has finished, the address is under Settings, then Pages.
 
-After that, every change you upload is tested and published by itself. If a test fails, the old version stays up.
+```powershell
+git push -u origin main
+```
+
+Without `gh`, make an empty repository on GitHub and upload to it. The first run stops with an error, because Pages is still off. Open Settings, then Pages, and under "Build and deployment" set Source to "GitHub Actions". Then open the Actions tab, choose "Publish Vazifa" and press "Run workflow".
 
 ### What happens every day
 
@@ -58,7 +84,7 @@ At about 7:10 in the morning in India, GitHub reads the last dates on the Nation
 - schemes whose rules document was replaced
 - listings a person has not read for 30 days
 
-**Look at the first summary.** Nobody has tested whether the portal lets GitHub's computers read it. If the summary says it "could not be read", run this on your own computer about once a week, then commit and push:
+The portal let GitHub's computers read it when this was first tried, on 22 December 2026. If a summary says it "could not be read", run this on your own computer about once a week, then upload the change as shown above:
 
 ```powershell
 node scripts/refresh.mjs
