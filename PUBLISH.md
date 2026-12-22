@@ -1,0 +1,116 @@
+# Publish Vazifa for free
+
+Vazifa is a set of plain files, so it needs no paid server. Students' answers stay in their own browsers and never reach you.
+
+| Where | What goes there | Cost |
+|---|---|---|
+| [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) | The app, with last dates updated every day | Free for a public repository |
+| [Cloudflare Pages](https://developers.cloudflare.com/pages/get-started/direct-upload/) | The app, updated by hand | Free plan |
+| [Microsoft Edge Add-ons](https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account) | The form filler | Free |
+| [Chrome Web Store](https://developer.chrome.com/docs/webstore/register) | The form filler | US$5 once |
+
+Phones need no app store. On Android, open the site in Chrome and choose "Install app". On an iPhone, open it in Safari and choose Share, then "Add to Home Screen".
+
+## The app on GitHub Pages
+
+You get an address like `https://your-name.github.io/vazifa/`. Run the commands in this folder, in PowerShell.
+
+**1. Keep your email address private.** Everything in a public repository can be read by anyone, including the email address on each change. In GitHub, open Settings, then Emails, and tick "Keep my email addresses private". GitHub shows you an address ending in `users.noreply.github.com`. Use that one here:
+
+```powershell
+git init -b main
+```
+
+```powershell
+git config user.name "the name people may see"
+```
+
+```powershell
+git config user.email "the address GitHub showed you"
+```
+
+```powershell
+git add -A
+```
+
+```powershell
+git commit -m "Vazifa 1.0"
+```
+
+**2. Upload it.** This makes a public repository called `vazifa` in the account that GitHub's own tool, `gh`, is signed in to:
+
+```powershell
+gh repo create vazifa --public --source . --push
+```
+
+**3. Turn Pages on.** The upload starts a first run, which stops with an error because Pages is still off. That is expected. In the repository, open Settings, then Pages. Under "Build and deployment", set Source to "GitHub Actions".
+
+**4. Publish.** Open the Actions tab, choose "Publish Vazifa" and press "Run workflow". When it finishes, the address is under Settings, then Pages.
+
+After that, every change you upload is tested and published by itself. If a test fails, the old version stays up.
+
+### What happens every day
+
+At about 7:10 in the morning in India, GitHub reads the last dates on the National Scholarship Portal, runs the tests and publishes the new dates. Rules and amounts are never changed automatically. Open the newest run in the Actions tab to see its summary. It lists:
+
+- last dates that changed
+- schemes on the portal that Vazifa does not have yet
+- schemes whose rules document was replaced
+- listings a person has not read for 30 days
+
+**Look at the first summary.** Nobody has tested whether the portal lets GitHub's computers read it. If the summary says it "could not be read", run this on your own computer about once a week, then commit and push:
+
+```powershell
+node scripts/refresh.mjs
+```
+
+If the dates have not been read for more than ten days, the run fails on purpose, so that GitHub emails you.
+
+GitHub [switches off scheduled jobs](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows) in public repositories that have had no activity for 60 days. If that happens, open the Actions tab, choose the workflow and press "Enable workflow".
+
+GitHub Pages is not meant for running an online business, and has a soft limit of 100 GB a month. A first visit to Vazifa needs roughly 0.1 MB, plus pictures the phone asks for when installing.
+
+## The app on Cloudflare Pages instead
+
+Use the address you are going to pick:
+
+```powershell
+$env:SITE_URL = 'https://vazifa.pages.dev'; node scripts/build.mjs
+```
+
+Then upload `dist/vazifa-site.zip` on Cloudflare's "Upload assets" page. To update the dates, run `node scripts/refresh.mjs`, build again and upload again.
+
+## The form filler in browser stores
+
+Publish the app first, because the stores ask for the address of your privacy page.
+
+1. Run `node scripts/build.mjs`. It makes `dist/vazifa-extension.zip`.
+2. Register with Microsoft Edge Add-ons, choose "Create new extension" and upload the zip.
+3. Copy the text from [store/listing.md](store/listing.md) and add the pictures from the `store` folder. Microsoft says its check takes [up to seven business days](https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/publish-extension).
+4. Use the same zip, text and pictures for the Chrome Web Store if you want to be there too.
+5. When it is accepted, open your GitHub repository's Settings, then "Secrets and variables", Actions, Variables. Add `EXTENSION_URL` with the address of the store page, then run the workflow again. The app then shows a "Get the extension" button in place of the steps for adding it by hand.
+
+Until then, anyone can still download the form filler from the app's About page and add it by hand.
+
+## Before you tell many people
+
+- **Translations.** A machine wrote the note for parents in eight languages. Ask someone who reads each one to check it, in `public/lib/parents.js`. Until then the app tells people so.
+- **Reports.** "Report a mistake" opens your repository's issues page, and people need a GitHub account to write there. To use an online form instead, put its address after `REPORT_URL:` in `.github/workflows/publish.yml`.
+- **Licence.** There is none yet, so people can look at the code but have no permission to reuse it. [Choose a License](https://choosealicense.com/) explains the options. The fonts have their own licence in `public/fonts/OFL.txt`, which has to stay with them.
+- **The list.** 24 of the 32 scholarships close on 31 December 2026, so the app shows far fewer matches in January. Most open again later in the year.
+- **The name.** "Vazifa" means scholarship in Hindi and Urdu. "Wazifa" is also the word for a daily Islamic recitation.
+- **Permission.** The National Scholarship Portal [asks for permission and credit](https://scholarships.gov.in/copyright-policy) when its content is reproduced. Vazifa lists facts in its own words and credits every source. Asking is still the safer choice, and there is a message you can use below. This is not legal advice.
+
+> Hello. I run Vazifa, a free app that helps students in India find scholarships they can apply for. It has no adverts, no accounts and no fees. It lists the names, last dates and main rules of schemes on your website, in its own words, credits you and links to your official pages. Once a day it reads your public list of schemes to keep the last dates right. May I continue to do this? If anything should be shown differently, I will change it. Thank you.
+
+## Keeping the list right
+
+Every scholarship is a record in `public/data/scholarships.json`. Of the 32, 21 come from the National Scholarship Portal and get their last dates automatically. The other 11 are checked by hand.
+
+- **To check one,** open its `url` and `guideline`, compare every rule and date, fix what changed, and set `checked` to today's date.
+- **To add one,** copy a similar record and change it. Use the provider's own page, write the facts in your own words and link to that page. Do not copy from other listing sites: [Vidyasaarathi](https://www.vidyasaarathi.co.in/Vidyasaarathi/TermsOfUse) and [Buddy4Study](https://www.buddy4study.com/terms-and-conditions) do not allow it.
+- **Then run the tests.** They say which field is missing or misspelt:
+
+```powershell
+node --test
+```

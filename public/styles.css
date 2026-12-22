@@ -1,0 +1,108 @@
+/* Vazifa. The look comes from Indian matchbox labels: flat inks printed a little off their outlines, a keyline inside every paper edge, and one striker strip. */
+@font-face { font-family: 'Vazifa Label'; src: url(fonts/vazifa-label.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: 'National Park'; src: url(fonts/national-park-400.woff2) format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'National Park'; src: url(fonts/national-park-700.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+:root {
+  --ink: #1b1236; --paper: #ffffff; --marigold: #ffc21a; --red: #c92a14; --blue: #2440b5; --green: #0b7a5a; --pink: #ff9db0; --sky: #8ed0e2;
+  --soft: #574e70; --alarm: #b3220e; --good: #0a6b4e; --line: #857d9b; --wash: #f0edf7; --strip: #4b2b2f; --tint: #c5e6ee;
+  --flood: var(--marigold); --ray: #ffcd44; --on: var(--ink); --pop: var(--red); --popink: var(--paper); --bar: 0px;
+  color-scheme: light; font: 400 17px/1.5 'National Park', 'Nirmala UI', 'Noto Sans', system-ui, sans-serif; color: var(--ink); -webkit-text-size-adjust: 100%;
+}
+[data-flood=blue] { --flood: var(--blue); --ray: #2b4ac4; --on: var(--paper); --pop: var(--marigold); --popink: var(--ink); }
+[data-flood=red] { --flood: var(--red); --ray: #d43520; --on: var(--paper); --pop: var(--marigold); --popink: var(--ink); }
+[data-flood=green] { --flood: var(--green); --ray: #0e8161; --on: var(--paper); --pop: var(--marigold); --popink: var(--ink); }
+*, ::before, ::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; min-height: 100dvh; color: var(--on); background: var(--flood); overflow-x: hidden; }
+body::before { content: ''; position: fixed; inset: 0; z-index: -1; background: repeating-conic-gradient(from -3.75deg at 50% -40px, var(--ray) 0 7.5deg, var(--flood) 7.5deg 15deg); }
+h1, h2, h3, p, ul, ol, fieldset { margin: 0; padding: 0; } fieldset { border: 0; min-width: 0; } img, svg { display: block; }
+h1 { font: 400 clamp(36px, 10.2vw, 68px)/.98 'Vazifa Label', Impact, sans-serif; letter-spacing: .012em; text-wrap: balance; overflow-wrap: break-word; }
+h2, .plain-title { font: 700 22px/1.25 'National Park', system-ui, sans-serif; letter-spacing: 0; text-wrap: balance; } h3 { font: 700 18px/1.3 'National Park', system-ui, sans-serif; }
+.plain-title { font-size: 25px; } .big-title { font: 400 clamp(28px, 7.6vw, 40px)/1.05 'Vazifa Label', Impact, sans-serif; } legend { padding: 0; float: left; width: 100%; } legend + * { clear: both; }
+a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 2px; }
+.lead { font-size: 19px; max-width: 38em; text-wrap: pretty; } .small { font-size: 15px; } .soft { color: var(--soft); } .alarm { color: var(--alarm); font-weight: 700; }
+main .head .soft, main > .soft, main > .small { color: inherit; }
+.stack { display: grid; gap: 14px; align-content: start; min-width: 0; } .wide-gap { gap: 22px; } .split { display: grid; gap: 22px; } .row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; } .spread { justify-content: space-between; } .two { display: grid; gap: 18px 20px; align-items: end; } small:empty { display: none; }
+.offscreen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 3px var(--paper); } #view:focus, h2:focus, #extension:focus { outline: none; box-shadow: none; }
+.jump { position: fixed; left: 12px; top: -80px; z-index: 9; background: var(--paper); color: var(--ink); padding: 12px 16px; } .jump:focus { top: 12px; }
+
+/* Header and tabs */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; max-width: 1120px; margin: 0 auto; padding: calc(12px + env(safe-area-inset-top)) 18px 6px; }
+.brand { display: flex; align-items: center; gap: 10px; font: 400 27px/1 'Vazifa Label', Impact, sans-serif; letter-spacing: .02em; text-decoration: none; min-height: 44px; } .brand span { text-transform: uppercase; } .brand img { border-radius: 16.4%; box-shadow: 0 0 0 2px var(--ink); }
+.about { min-height: 44px; display: grid; place-items: center; padding: 0 4px; }
+.tabs { position: fixed; inset: auto 0 0; z-index: 5; display: grid; grid-template-columns: repeat(4, 1fr); background: var(--paper); color: var(--ink); border-top: 3px solid var(--ink); padding: 0 6px env(safe-area-inset-bottom); }
+.tabs a { position: relative; display: grid; justify-items: center; align-content: center; gap: 3px; min-height: 62px; font-size: 14px; text-decoration: none; }
+.tabs .icon { width: 30px; height: 30px; } .tabs .tint { opacity: 0; } .tabs a[aria-current] { font-weight: 700; } .tabs a[aria-current] .tint { opacity: 1; } .tabs a[aria-current]::before { content: ''; position: absolute; top: -3px; left: 18%; right: 18%; height: 7px; background: var(--ink); }
+#count { position: absolute; top: 5px; left: calc(50% + 8px); min-width: 20px; padding: 0 5px; border-radius: 10px; background: var(--red); color: var(--paper); font: 700 13px/20px 'National Park', sans-serif; text-align: center; }
+main { max-width: 1120px; margin: 0 auto; padding: 14px 16px calc(110px + env(safe-area-inset-bottom)); display: grid; gap: 22px; grid-template-columns: minmax(0, 1fr); align-content: start; }
+.head { padding-top: 4px; }
+
+/* Paper: a white card with a thin keyline inside its edge, like the back of a label */
+.panel { position: relative; background: var(--paper); color: var(--ink); padding: 24px 22px; box-shadow: inset 0 0 0 6px var(--paper), inset 0 0 0 7.5px var(--ink); border-radius: 2px; }
+.panel .panel { box-shadow: none; padding: 0; } .more { display: grid; gap: 18px; align-items: start; } .tip { background: var(--marigold); padding: 12px 14px; }
+.notice { max-width: 1088px; margin: 6px auto; padding: 10px 16px; background: var(--ink); color: var(--paper); display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+
+/* Buttons: the ink sits a little off the outline, and pressing lines it up */
+.btn { position: relative; isolation: isolate; display: inline-grid; place-items: center; min-height: 50px; padding: 11px 22px; border: 0; background: none; color: var(--ink); font: 700 17px/1.2 'National Park', system-ui, sans-serif; text-align: center; text-decoration: none; cursor: pointer; touch-action: manipulation; }
+.btn::before, .btn::after { content: ''; position: absolute; border-radius: 3px; } .btn::before { inset: 1px; z-index: -2; background: var(--fill, var(--paper)); transform: translate(4px, 4px); transition: transform .12s ease-out; } .btn::after { inset: 0; z-index: -1; border: 2.5px solid var(--ink); }
+.btn:hover::before { transform: translate(2px, 2px); } .btn:active::before { transform: none; } .btn:disabled { opacity: .6; cursor: default; }
+.panel .btn { --fill: var(--tint); } .btn.main, .panel .btn.main { --fill: var(--marigold); } .btn.danger, .panel .btn.danger { --fill: #ffd0c7; } .btn.big { min-height: 60px; padding: 14px 32px; font-size: 20px; }
+main > .row .btn.main, .hero .btn.main, main > form > .row .btn.main { --fill: var(--pop); color: var(--popink); }
+.btn.plain { text-decoration: underline; text-underline-offset: 4px; padding: 11px 8px; color: inherit; } .btn.plain::before, .btn.plain::after { display: none; }
+
+/* Forms */
+label { display: grid; gap: 7px; font-weight: 700; min-width: 0; } label small, label .soft { font-weight: 400; } small { font-size: 15px; color: var(--soft); font-weight: 400; }
+input, select, textarea { width: 100%; min-width: 0; min-height: 50px; padding: 10px 13px; border: 2px solid var(--line); border-radius: 3px; background: var(--paper); color: var(--ink); font: 400 17px/1.4 'National Park', 'Nirmala UI', 'Noto Sans', system-ui, sans-serif; }
+textarea { resize: vertical; line-height: 1.5; } input:focus, select:focus, textarea:focus { border-color: var(--ink); } [aria-invalid=true] { border-color: var(--alarm); } ::placeholder { color: #6d6586; opacity: 1; }
+select { appearance: none; padding-right: 42px; background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 7l6 7 6-7Z' fill='%231b1236'/%3E%3C/svg%3E") no-repeat right 12px center / 18px; }
+.tick { display: flex; align-items: center; gap: 13px; min-height: 48px; padding: 5px 0; font-weight: 400; cursor: pointer; } .tick small { display: block; }
+.tick input { flex: none; width: 27px; height: 27px; min-height: 0; padding: 0; margin: 0; appearance: none; border: 2.5px solid var(--ink); cursor: pointer; } .tick input[type=radio] { border-radius: 50%; }
+.tick input:checked { background: var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 13l5 5L19 7' fill='none' stroke='%23ffc21a' stroke-width='4'/%3E%3C/svg%3E") center / 100%; }
+input[type=range] { appearance: none; height: 50px; border: 0; padding: 0; background: linear-gradient(var(--ink), var(--ink)) center / 100% 5px no-repeat; cursor: pointer; }
+input[type=range]::-webkit-slider-thumb { appearance: none; width: 34px; height: 44px; border: 3px solid var(--ink); border-radius: 50%; background: var(--red); } input[type=range]::-moz-range-thumb { width: 28px; height: 38px; border: 3px solid var(--ink); border-radius: 50%; background: var(--red); }
+output { font-weight: 400; } .big-number { font: 400 30px/1.1 'Vazifa Label', Impact, sans-serif; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; } .chip { min-height: 50px; padding: 9px 17px; border: 2.5px solid var(--ink); border-radius: 3px; background: var(--paper); color: var(--ink); font: 700 17px/1.2 'National Park', sans-serif; cursor: pointer; } .chip:hover { background: var(--wash); } .chip[aria-pressed=true] { background: var(--ink); color: var(--marigold); }
+.seg { display: inline-flex; border: 2.5px solid var(--ink); background: var(--paper); border-radius: 3px; } .seg button { min-height: 45px; padding: 0 16px; border: 0; background: none; color: var(--ink); font: 700 16px 'National Park', sans-serif; cursor: pointer; } .seg [aria-pressed=true] { background: var(--ink); color: var(--marigold); }
+.tools label { font-weight: 400; } .tools select { width: auto; min-height: 50px; border-color: var(--ink); border-width: 2.5px; } .tools .row { gap: 10px; }
+
+/* First screen and the matchbox */
+.hero { display: grid; gap: 26px; } .boxed { max-width: 430px; width: 100%; margin: 0 auto; } .tray { width: 100%; height: auto; overflow: visible; }
+.st { transition: transform .42s cubic-bezier(.5, 0, .8, .4); } .st.out { transform: translateY(78px); }
+.asking { display: grid; gap: 0; } .asking .boxed { margin-bottom: -4px; } .quiz { min-height: 330px; display: grid; align-content: start; gap: 14px; } .quiz .spread { margin-top: 8px; }
+
+/* A scholarship: the label, its striker strip, then the facts */
+.art { background: var(--paper); } .label { width: 100%; height: auto; } .deck { display: grid; transition: transform .22s ease-in, opacity .22s; } .deck.up { transform: translateY(-46px); opacity: 0; } .deck.off { transform: translateX(-60px) rotate(-3deg); opacity: 0; }
+.boxtop { position: relative; } .pay { font: 700 20px/1.3 'National Park', sans-serif; }
+.strip { --heat: 0; position: relative; height: 66px; overflow: hidden; background: radial-gradient(circle at 2px 2px, #7a4d50 1.2px, transparent 1.6px) 0 0 / 7px 7px, var(--strip); border: 3px solid var(--ink); border-width: 3px 0; color: var(--paper); cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.strip::after { content: ''; position: absolute; inset: 0; background: #ff7a1f; opacity: calc(var(--heat) * .42); pointer-events: none; }
+.strip-text { position: absolute; z-index: 1; inset: 0 22px 0 auto; display: grid; place-items: center; font: 400 22px/1 'Vazifa Label', Impact, sans-serif; letter-spacing: .02em; transition: opacity .15s; } .strip.held .strip-text, .strip.lit .strip-text { opacity: 0; } .strip.held { cursor: grabbing; }
+.stick { position: absolute; z-index: 2; left: 8px; top: -14px; width: 142px; transition: transform .25s ease-out; } .strip.held .stick { transition: none; } .stick .flame { opacity: 0; } .strip.lit .flame { opacity: 1; } .strip.lit { overflow: visible; }
+.when { display: grid; gap: 2px; } .burn { width: 100%; max-width: 320px; height: auto; margin: -8px 0 0 -6px; overflow: visible; } .when p { display: flex; flex-wrap: wrap; gap: 0 14px; }
+.fits { display: flex; gap: 10px; align-items: flex-start; } .fits .icon { flex: none; width: 24px; height: 24px; margin-top: 1px; }
+.acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px; } .acts .btn { flex: 1 1 auto; }
+.tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } .tile { display: grid; align-content: start; background: var(--paper); color: var(--ink); text-decoration: none; height: 100%; } .tile .cap { display: grid; gap: 3px; padding: 4px 12px 14px; font-size: 15px; line-height: 1.35; } .tile strong { overflow-wrap: anywhere; } .tile:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.item { display: grid; grid-template-rows: 1fr auto; } .item select { border-width: 2.5px 0 0; border-color: var(--ink); border-radius: 0; font-weight: 700; }
+
+/* Lists and results */
+.checks, .signs, .copies { list-style: none; display: grid; } .checks { gap: 14px; } .checks li { display: grid; grid-template-columns: 30px 1fr; gap: 12px; } .checks i { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--good); color: var(--paper); } .checks i .icon { width: 19px; height: 19px; } .checks .fail i { background: var(--alarm); } .checks .unknown i { background: var(--marigold); color: var(--ink); } .checks div > * { display: block; } .host { overflow-wrap: anywhere; }
+.dots { padding-left: 22px; display: grid; gap: 8px; } .dots li::marker { font-weight: 700; }
+.fold { padding-block: 10px; } .fold > summary { display: grid; grid-template-columns: 1fr 24px; align-items: center; gap: 0 12px; padding: 12px 0; cursor: pointer; list-style: none; } .fold > summary::-webkit-details-marker { display: none; } .fold > summary::after { content: ''; grid-area: 1 / 2 / span 2; width: 13px; height: 13px; border: solid var(--ink); border-width: 0 3px 3px 0; transform: rotate(45deg); transition: transform .15s; } .fold[open] > summary::after { transform: rotate(225deg); } .fold > .stack { padding: 4px 0 14px; } .fold .soft { font-size: 16px; } details:not(.fold) summary { min-height: 44px; display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 700; } details:not(.fold) summary::before { content: ''; flex: none; border: 6px solid transparent; border-left-color: var(--ink); } details[open]:not(.fold) summary::before { transform: rotate(90deg) translateX(2px); }
+.note-text { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.65; background: var(--wash); padding: 14px 16px; }
+.nextup h2 { font: 400 27px/1.12 'Vazifa Label', Impact, sans-serif; }
+.verdict h2 { font: 400 clamp(25px, 7vw, 34px)/1.08 'Vazifa Label', Impact, sans-serif; } .verdict.danger h2 { color: var(--alarm); } .signs { gap: 16px; } .signs q { quotes: '“' '”'; font-weight: 700; background: var(--marigold); padding: 1px 5px; box-decoration-break: clone; -webkit-box-decoration-break: clone; overflow-wrap: anywhere; } .signs p { margin-top: 5px; }
+.sheet h2 { margin-bottom: 2px; } .copies li + li { border-top: 1.5px solid #d6d1e3; } .copies button, .blank { width: 100%; min-height: 52px; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 12px; align-items: center; padding: 8px 6px; border: 0; background: none; color: inherit; font: inherit; text-align: left; } .copies button { cursor: pointer; } .copies button:hover { background: var(--wash); } .copies strong { overflow-wrap: anywhere; } .gap { height: 26px; border-bottom: 2px solid var(--line); }
+#toast { position: fixed; z-index: 8; left: 50%; bottom: calc(80px + env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; align-items: center; gap: 6px 18px; max-width: calc(100vw - 28px); width: max-content; background: var(--ink); color: var(--paper); padding: 6px 18px; min-height: 48px; border-radius: 3px; } #toast:empty { display: none; } #toast button { min-height: 44px; border: 0; background: none; color: var(--marigold); font: 700 17px 'National Park', sans-serif; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+
+@media (max-width: 619px) { .sortword { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } .seg button { padding: 0 13px; } .tools { flex-wrap: nowrap; gap: 10px; } .tools label { min-width: 0; } .tools select { width: 100%; padding-left: 11px; } }
+@media (min-width: 620px) { .two { grid-template-columns: 1fr 1fr; } .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; } .panel { padding: 30px; } .fold { padding-block: 14px; } }
+@media (min-width: 900px) {
+  .top { padding: 20px 24px 8px; } .brand { font-size: 32px; } .tabs { position: static; display: flex; gap: 6px; background: none; color: inherit; border: 0; padding: 0; margin-left: auto; } .tabs a { min-height: 46px; padding: 0 14px; font-size: 17px; } .tabs .icon { display: none; } .tabs a[aria-current]::before { top: auto; bottom: 3px; left: 14px; right: 14px; height: 4px; background: currentColor; } #count { position: static; display: inline-block; margin-left: 7px; background: var(--ink); } .tabs a { display: flex; align-items: center; gap: 0; } [data-flood=blue] #count, [data-flood=red] #count, [data-flood=green] #count { background: var(--marigold); color: var(--ink); }
+  main { padding: 26px 24px 80px; gap: 28px; } .hero { grid-template-columns: 1.1fr 1fr; align-items: center; gap: 56px; min-height: min(calc(100dvh - 210px), 640px); } .boxed { max-width: 500px; } .album { padding-top: 18px; } .hero .stack { gap: 22px; }
+  .deck { grid-template-columns: 1.06fr 1fr; } .deck > .panel { align-content: center; } .boxtop { background: var(--paper); display: grid; grid-template-rows: 1fr auto; align-items: center; } .strip { height: 74px; } .strip-text { font-size: 26px; inset-inline-end: 30px; } .stick { width: 158px; }
+  .asking { grid-template-columns: 1fr 1.15fr; gap: 34px; align-items: center; } .quizzing { min-height: min(calc(100dvh - 210px), 560px); } .split { grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; } .more { display: block; columns: 2; column-gap: 22px; margin-bottom: -22px; } .more > * { break-inside: avoid; margin-bottom: 22px; } .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } #toast { bottom: 28px; }
+}
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+/* Windows high contrast: the system picks the colours, so edges and icons need real lines */
+@media (forced-colors: active) { .panel, .tile, #toast { border: 1.5px solid CanvasText; } select { appearance: auto; background-image: none; } .tabs .icon path[stroke] { stroke: currentColor; } .chip[aria-pressed=true], .seg [aria-pressed=true], .checks i { forced-color-adjust: none; } }
+@media print { @page { margin: 14mm; } body, body::before { background: none; color: #000; } .top, .tabs, .no-print, #toast, #notice, .jump { display: none !important; } main { display: block; padding: 0; } h1 { font-size: 26px; margin-bottom: 10px; } .panel { box-shadow: none; padding: 0; margin-bottom: 14px; break-inside: avoid; } .soft { color: #333; } .copies li { border-top: 1px solid #999 !important; } .copies button, .blank { min-height: 0; padding: 5px 0; } }

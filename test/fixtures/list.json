@@ -1,0 +1,1557 @@
+{
+ "updated": "2026-12-22",
+ "scholarships": [
+  {
+   "id": "nsp-pragati-degree",
+   "name": "Pragati Scholarship for girls, technical degree",
+   "short": "Pragati",
+   "provider": "AICTE",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf",
+   "nspName": "AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Degree) (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 50000,
+   "amountText": "₹50,000 a year",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "years": [
+     1
+    ],
+    "lateral": true,
+    "genders": [
+     "female"
+    ],
+    "courses": [
+     "engineering",
+     "computer",
+     "management",
+     "pharmacy",
+     "architecture",
+     "design",
+     "hotel"
+    ],
+    "incomeMax": 800000
+   },
+   "notes": [
+    "Your college and course must be AICTE-approved.",
+    "At most two girls per family."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "red",
+    "emblem": "gear"
+   },
+   "find": [
+    "pragati"
+   ]
+  },
+  {
+   "id": "nsp-pragati-diploma",
+   "name": "Pragati Scholarship for girls, technical diploma",
+   "short": "Pragati Diploma",
+   "provider": "AICTE",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_G.pdf",
+   "nspName": "AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Diploma) (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 50000,
+   "amountText": "₹50,000 a year",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "diploma"
+    ],
+    "years": [
+     1
+    ],
+    "lateral": true,
+    "genders": [
+     "female"
+    ],
+    "incomeMax": 800000
+   },
+   "notes": [
+    "Your college and course must be AICTE-approved.",
+    "At most two girls per family."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "blue",
+    "emblem": "compasses"
+   },
+   "find": [
+    "pragati"
+   ]
+  },
+  {
+   "id": "nsp-saksham-degree",
+   "name": "Saksham Scholarship for students with disabilities, technical degree",
+   "short": "Saksham",
+   "provider": "AICTE",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2012_G.pdf",
+   "nspName": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Degree) (Welfare Based Scheme)",
+   "nspKind": "welfare",
+   "amount": 50000,
+   "amountText": "₹50,000 a year",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "years": [
+     1
+    ],
+    "lateral": true,
+    "courses": [
+     "engineering",
+     "computer",
+     "management",
+     "pharmacy",
+     "architecture",
+     "design",
+     "hotel"
+    ],
+    "disability": 40,
+    "incomeMax": 800000
+   },
+   "notes": [
+    "Your college and course must be AICTE-approved."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Disability certificate or UDID card"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "green",
+    "emblem": "rocket"
+   },
+   "find": [
+    "saksham"
+   ]
+  },
+  {
+   "id": "nsp-saksham-diploma",
+   "name": "Saksham Scholarship for students with disabilities, technical diploma",
+   "short": "Saksham Diploma",
+   "provider": "AICTE",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_G.pdf",
+   "nspName": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Diploma) (Welfare Based Scheme)",
+   "nspKind": "welfare",
+   "amount": 50000,
+   "amountText": "₹50,000 a year",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "diploma"
+    ],
+    "years": [
+     1
+    ],
+    "lateral": true,
+    "disability": 40,
+    "incomeMax": 800000
+   },
+   "notes": [
+    "Your college and course must be AICTE-approved."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Disability certificate or UDID card"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "pink",
+    "emblem": "gear"
+   },
+   "find": [
+    "saksham"
+   ]
+  },
+  {
+   "id": "nsp-swanath-degree",
+   "name": "Swanath Scholarship, technical degree",
+   "short": "Swanath",
+   "provider": "AICTE",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3039_G.pdf",
+   "nspName": "AICTE - Swanath Scholarship Scheme ( Technical Degree) (Welfare Based Scheme)",
+   "nspKind": "welfare",
+   "amount": 50000,
+   "amountText": "₹50,000 a year",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "courses": [
+     "engineering",
+     "computer",
+     "management",
+     "pharmacy",
+     "architecture",
+     "design",
+     "hotel"
+    ],
+    "flagsAny": [
+     "orphan",
+     "martyrWard"
+    ],
+    "incomeMax": 800000
+   },
+   "notes": [
+    "Your college and course must be AICTE-approved.",
+    "You cannot hold another central, state or AICTE scholarship with this one."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Parent’s death or disability certificate"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "sky",
+    "emblem": "boat"
+   },
+   "find": [
+    "swanath"
+   ]
+  },
+  {
+   "id": "nsp-swanath-diploma",
+   "name": "Swanath Scholarship, technical diploma",
+   "short": "Swanath Diploma",
+   "provider": "AICTE",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3038_G.pdf",
+   "nspName": "AICTE - Swanath Scholarship Scheme (Technical Diploma) (Welfare Based Scheme)",
+   "nspKind": "welfare",
+   "amount": 50000,
+   "amountText": "₹50,000 a year",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "diploma"
+    ],
+    "flagsAny": [
+     "orphan",
+     "martyrWard"
+    ],
+    "incomeMax": 800000
+   },
+   "notes": [
+    "Your college and course must be AICTE-approved.",
+    "You cannot hold another central, state or AICTE scholarship with this one."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Parent’s death or disability certificate"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "green",
+    "emblem": "boat"
+   },
+   "find": [
+    "swanath"
+   ]
+  },
+  {
+   "id": "nsp-pmsss-jk",
+   "name": "PM USP Special Scholarship Scheme for Jammu and Kashmir and Ladakh",
+   "short": "PMSSS J&K",
+   "provider": "AICTE",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/PM_USPY(SSSJKL)SchemeSpecifications.pdf",
+   "nspName": "PM USP Special Scholarship Scheme For Jammu Kashmir And Ladakh (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 100000,
+   "amountText": "₹1,00,000 a year for living costs, plus college fees",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "states": [
+     "Jammu and Kashmir",
+     "Ladakh"
+    ],
+    "incomeMax": 800000
+   },
+   "notes": [
+    "For students admitted through the scheme’s own counselling, outside J&K and Ladakh.",
+    "Not with any other government scholarship."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Domicile certificate"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "green",
+    "emblem": "plane"
+   },
+   "find": [
+    "pmsss"
+   ]
+  },
+  {
+   "id": "nsp-ishan-uday",
+   "name": "Ishan Uday Special Scholarship Scheme for the North East",
+   "short": "Ishan Uday",
+   "provider": "UGC",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_ISHAN%20UDAY_2324.pdf",
+   "nspName": "Ishan Uday Special Scholarship Scheme For NER (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 80000,
+   "amountText": "₹8,000 a month for 10 months",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "years": [
+     1
+    ],
+    "states": [
+     "Arunachal Pradesh",
+     "Assam",
+     "Manipur",
+     "Meghalaya",
+     "Mizoram",
+     "Nagaland",
+     "Sikkim",
+     "Tripura"
+    ],
+    "incomeMax": 450000,
+    "incomeStrict": true
+   },
+   "notes": [
+    "Class 12 must be from a school in the North East.",
+    "Regular, full-time first degree only."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Domicile certificate",
+    "Class 12 marksheet"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "blue",
+    "emblem": "bird"
+   },
+   "find": [
+    "ishan uday"
+   ]
+  },
+  {
+   "id": "nsp-pg-studies",
+   "name": "National Scholarship for Post Graduate Studies",
+   "short": "PG Studies",
+   "provider": "UGC",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_NATIONAL_SCHOLARSHIP_FOR_POSTGRADUATE_STUDIES_UGC_2324.pdf",
+   "nspName": "National Scholarship For Post Graduate Studies (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 150000,
+   "amountText": "₹15,000 a month for 10 months",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "pg"
+    ],
+    "years": [
+     1
+    ],
+    "ageMax": 30
+   },
+   "notes": [
+    "Age is counted on the day you joined. Regular, full-time first PG degree only."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Degree marksheet",
+    "Bonafide certificate",
+    "Admission letter"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "night",
+    "emblem": "telescope"
+   }
+  },
+  {
+   "id": "nsp-yasasvi-school",
+   "name": "PM YASASVI Top Class Education in Schools for OBC, EBC and DNT students",
+   "short": "Yasasvi Schools",
+   "provider": "Ministry of Social Justice",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/3061_G.pdf",
+   "nspName": "PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 125000,
+   "amountText": "Up to ₹75,000 (Class 9–10) or ₹1,25,000 (Class 11–12) a year",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "class9",
+     "class10",
+     "class11",
+     "class12"
+    ],
+    "categories": [
+     "OBC",
+     "EBC",
+     "DNT"
+    ],
+    "incomeMax": 250000,
+    "incomeStrict": true
+   },
+   "notes": [
+    "Your school must be on the scheme’s “Top Class School” list."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Caste certificate"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "red",
+    "emblem": "satchel"
+   },
+   "find": [
+    "yasasvi",
+    "top class education in schools"
+   ]
+  },
+  {
+   "id": "nsp-icar-nts-ug",
+   "name": "ICAR National Talent Scholarship, degree",
+   "short": "ICAR Talent",
+   "provider": "ICAR",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/GuidelinesforICAR_NTS_Scholarship_3103_3104.pdf",
+   "nspName": "Icar National Talent Scholarship(Nts-Ug) (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 24000,
+   "amountText": "₹2,000 a month",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "courses": [
+     "agriculture",
+     "veterinary"
+    ]
+   },
+   "notes": [
+    "For approved courses at an agricultural university outside your home state.",
+    "Not with any other scholarship."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Admission letter",
+    "Domicile certificate",
+    "Last marksheet"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "green",
+    "emblem": "bee"
+   },
+   "find": [
+    "icar"
+   ]
+  },
+  {
+   "id": "nsp-icar-nts-pg",
+   "name": "ICAR National Talent Scholarship, postgraduate",
+   "short": "ICAR Talent PG",
+   "provider": "ICAR",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/GuidelinesforICAR_NTS_Scholarship_3103_3104.pdf",
+   "nspName": "Icar National Talent Scholarship(Nts-Pg) (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 36000,
+   "amountText": "₹3,000 a month",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "pg"
+    ],
+    "courses": [
+     "agriculture",
+     "veterinary"
+    ]
+   },
+   "notes": [
+    "For approved courses at an agricultural university outside your home state.",
+    "Not with any other scholarship."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Admission letter",
+    "Domicile certificate",
+    "Degree marksheet"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "pink",
+    "emblem": "bee"
+   },
+   "find": [
+    "icar"
+   ]
+  },
+  {
+   "id": "nsp-disability-post-matric",
+   "name": "Post-Matric Scholarship for Students with Disabilities",
+   "short": "Post-Matric",
+   "provider": "Dept. of Empowerment of Persons with Disabilities",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/DEPDGuidelines_1.pdf",
+   "nspName": "Post Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
+   "nspKind": "welfare",
+   "amount": null,
+   "amountText": "Fees refunded up to a limit, plus allowances",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "class11",
+     "class12",
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "disability": 40,
+    "incomeMax": 250000
+   },
+   "notes": [
+    "Half the places are kept for girls."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Disability certificate or UDID card"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "pink",
+    "emblem": "rocket"
+   }
+  },
+  {
+   "id": "nsp-disability-top-class",
+   "name": "Top Class Education for Students with Disabilities",
+   "short": "Top Class",
+   "provider": "Dept. of Empowerment of Persons with Disabilities",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/DEPDGuidelines_1.pdf",
+   "nspName": "Scholarship For Top Class Education For Students With Disabilities (Welfare Based Scheme)",
+   "nspKind": "welfare",
+   "amount": null,
+   "amountText": "College fees and allowances, up to a limit",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "disability": 40,
+    "incomeMax": 800000
+   },
+   "notes": [
+    "Your institute must be on the department’s list of institutes of excellence. 300 places."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Disability certificate or UDID card"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "night",
+    "emblem": "telescope"
+   }
+  },
+  {
+   "id": "nsp-nmms",
+   "name": "National Means-cum-Merit Scholarship",
+   "short": "NMMS",
+   "provider": "Ministry of Education",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/NMMSSGuidelines.pdf",
+   "nspName": "National Means Cum Merit Scholarship (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 12000,
+   "amountText": "₹12,000 a year",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "class9",
+     "class10",
+     "class11",
+     "class12"
+    ],
+    "flagsAny": [
+     "nmmsExam"
+    ],
+    "incomeMax": 350000
+   },
+   "notes": [
+    "For government, aided and local-body schools. Not for Kendriya or Navodaya Vidyalayas."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "red",
+    "emblem": "bell"
+   },
+   "find": [
+    "nmms",
+    "means cum merit",
+    "means-cum-merit"
+   ]
+  },
+  {
+   "id": "nsp-csss",
+   "name": "PM-USP Central Sector Scheme of Scholarship for College and University Students",
+   "short": "CSSS",
+   "provider": "Ministry of Education",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+   "nspName": "PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 12000,
+   "amountText": "₹12,000 a year (₹20,000 at PG level)",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "incomeMax": 450000
+   },
+   "notes": [
+    "You must be in the top 20% of your board’s Class 12 results in your stream.",
+    "New applicants usually apply in first year; later years are renewals.",
+    "Not with any other merit scholarship or fee waiver."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Class 12 marksheet"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "blue",
+    "emblem": "pencil"
+   },
+   "find": [
+    "csss",
+    "central sector scheme",
+    "pm-usp",
+    "pm usp"
+   ]
+  },
+  {
+   "id": "nsp-st-top-class",
+   "name": "National Scholarship for Higher Education of ST Students",
+   "short": "ST Higher Study",
+   "provider": "Ministry of Tribal Affairs",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/tribalfellowshipguideline.pdf",
+   "nspName": "National Fellowship And Scholarship For Higher Education Of ST Students - Scholarship (Formally Top Class Education For Schedule Tribe Students) (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 250000,
+   "amountText": "Tuition fees (private institutes up to ₹2,50,000 a year), plus ₹3,000 a month",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "categories": [
+     "ST"
+    ],
+    "incomeMax": 600000
+   },
+   "notes": [
+    "Your institute and course must be on the ministry’s notified list.",
+    "Not with any other government scholarship for the same course."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Caste certificate"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "red",
+    "emblem": "plane"
+   }
+  },
+  {
+   "id": "nsp-railway-pmss",
+   "name": "Prime Minister’s Scholarship Scheme, Railway Protection Force families",
+   "short": "Rail PM Scholar",
+   "provider": "Railway Protection Force",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/MORB_GL.pdf",
+   "nspName": "Prime Minister'S Scholarship Scheme For Ministry Of Railways (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 36000,
+   "amountText": "₹3,000 a month for girls, ₹2,500 for boys",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "years": [
+     1
+    ],
+    "flagsAny": [
+     "railwayWard"
+    ],
+    "marks": {
+     "c12": 60
+    }
+   },
+   "notes": [
+    "Professional degrees only. At PG level, only MBA and MCA."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Parent’s service certificate"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "sky",
+    "emblem": "signal"
+   }
+  },
+  {
+   "id": "nsp-capf-pmss",
+   "name": "Prime Minister’s Scholarship Scheme, CAPF and Assam Rifles families",
+   "short": "CAPF PM Scholar",
+   "provider": "Ministry of Home Affairs",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/warb/PMSS_Guidelines_1197_3001-2023-24.pdf",
+   "nspName": "Prime Minister'S Scholarship Scheme For Central Armed Police Forces And Assam Rifles (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": null,
+   "amountText": "See the official guideline",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "flagsAny": [
+     "capfWard"
+    ],
+    "levels": [
+     "ug",
+     "pg"
+    ]
+   },
+   "notes": [
+    "We could not open the official guideline. Read the conditions on the portal before you apply."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Parent’s service certificate"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "sun",
+    "emblem": "medal"
+   }
+  },
+  {
+   "id": "nsp-police-pmss",
+   "name": "Prime Minister’s Scholarship Scheme, families of martyred state police",
+   "short": "Police PM Scholar",
+   "provider": "Ministry of Home Affairs",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/warb/PMSS_Guidelines_1197_3001-2023-24.pdf",
+   "nspName": "Prime Minister'S Scholarship Scheme For Wards Of States/UTs Police Personnel Martyred During Terror/Naxal Attacks (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": null,
+   "amountText": "See the official guideline",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "flagsAny": [
+     "policeMartyrWard"
+    ],
+    "levels": [
+     "ug",
+     "pg"
+    ]
+   },
+   "notes": [
+    "We could not open the official guideline. Read the conditions on the portal before you apply."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Parent’s service certificate"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "blue",
+    "emblem": "medal"
+   }
+  },
+  {
+   "id": "nsp-labour-post-matric",
+   "name": "Education assistance for children of beedi, cinema and mine workers, after Class 10",
+   "short": "Workers’ Children",
+   "provider": "Ministry of Labour",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips%20schemes.pdf",
+   "nspName": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Post Matric (Welfare Based Scheme)",
+   "nspKind": "welfare",
+   "amount": null,
+   "amountText": "See the official guideline",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "flagsAny": [
+     "labourWard"
+    ],
+    "levels": [
+     "class11",
+     "class12",
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
+    ]
+   },
+   "notes": [
+    "We could not open the official guideline. Read the conditions on the portal before you apply."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Parent’s worker identity card"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "sun",
+    "emblem": "tiffin"
+   }
+  },
+  {
+   "id": "apf-girls",
+   "name": "Azim Premji Scholarship for girls",
+   "short": "Azim Premji",
+   "provider": "Azim Premji Foundation",
+   "source": "Azim Premji Foundation",
+   "url": "https://azimpremjifoundation.org/what-we-do/education/azim-premji-scholarship/applications/",
+   "amount": 30000,
+   "amountText": "₹30,000 a year until you finish the degree or diploma",
+   "opens": "2027-01-10",
+   "deadline": "2027-01-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug",
+     "diploma"
+    ],
+    "years": [
+     1
+    ],
+    "genders": [
+     "female"
+    ],
+    "school": [
+     "government"
+    ],
+    "states": [
+     "Andhra Pradesh",
+     "Arunachal Pradesh",
+     "Assam",
+     "Bihar",
+     "Chhattisgarh",
+     "Delhi",
+     "Jharkhand",
+     "Karnataka",
+     "Madhya Pradesh",
+     "Manipur",
+     "Meghalaya",
+     "Mizoram",
+     "Nagaland",
+     "Odisha",
+     "Puducherry",
+     "Rajasthan",
+     "Sikkim",
+     "Telangana",
+     "Tripura",
+     "Uttar Pradesh",
+     "Uttarakhand"
+    ]
+   },
+   "notes": [
+    "This is the second round for 2026–27. You can register and upload documents now, then submit between 10 and 31 January.",
+    "The state is where you passed Class 10 and 12, as a regular student.",
+    "Marks, caste and income are not considered. There is no fee."
+   ],
+   "docs": [
+    "Photo",
+    "Aadhaar card",
+    "Bank passbook",
+    "Class 10 marksheet",
+    "Class 12 marksheet",
+    "Bonafide certificate"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "pink",
+    "emblem": "bird"
+   },
+   "find": [
+    "azim premji"
+   ]
+  },
+  {
+   "id": "ksb-pmss",
+   "name": "Prime Minister’s Scholarship Scheme, children and widows of ex-servicemen",
+   "short": "PM Scholar",
+   "provider": "Kendriya Sainik Board, Ministry of Defence",
+   "source": "Kendriya Sainik Board",
+   "url": "https://ksb.gov.in/introduction-pmss.htm",
+   "guideline": "https://ksb.gov.in/eligible-courses.htm",
+   "amount": 36000,
+   "amountText": "₹3,000 a month for girls, ₹2,500 for boys, paid once a year",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "years": [
+     1
+    ],
+    "flagsAny": [
+     "exServiceFamily"
+    ],
+    "marks": {
+     "qual": 60
+    }
+   },
+   "notes": [
+    "Professional degrees only, such as BTech, MBBS, BEd, BBA, BCA and BPharma. At PG level, only MBA and MCA.",
+    "Not for families of civilians or paramilitary forces. Not for lateral entry or distance learning.",
+    "5,500 places a year. Families of those killed or disabled in service come first."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Ex-serviceman’s discharge book or identity card",
+    "Class 10 marksheet",
+    "Last marksheet",
+    "Bonafide certificate"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "blue",
+    "emblem": "medal"
+   },
+   "find": [
+    "kendriya sainik",
+    "ksb"
+   ]
+  },
+  {
+   "id": "federal-hormis",
+   "name": "Federal Bank Hormis Memorial Foundation Scholarship",
+   "short": "Hormis",
+   "provider": "Federal Bank",
+   "source": "Federal Bank",
+   "url": "https://www.federal.bank.in/corporate-social-responsibility",
+   "guideline": "https://www.federal.bank.in/documents/d/guest/federalbankhormismemorialfoundation_scholarship_announcement_2026-27_website",
+   "amount": 100000,
+   "amountText": "College fees and study costs, up to ₹1,00,000 a year",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "years": [
+     1
+    ],
+    "states": [
+     "Andhra Pradesh",
+     "Gujarat",
+     "Karnataka",
+     "Kerala",
+     "Maharashtra",
+     "Tamil Nadu",
+     "Telangana"
+    ],
+    "courses": [
+     "mbbs",
+     "dental",
+     "veterinary",
+     "engineering",
+     "architecture",
+     "nursing",
+     "agriculture",
+     "management"
+    ],
+    "incomeMax": 300000,
+    "incomeFree": {
+     "flag": "martyrWard",
+     "text": "No limit for children of armed forces martyrs"
+    }
+   },
+   "notes": [
+    "At PG level, only full-time MBA or PGDM.",
+    "Students with a speech, sight or hearing disability can apply from any degree course."
+   ],
+   "docs": [
+    "Photo",
+    "Admission letter",
+    "Fee structure",
+    "Last marksheet",
+    "Income certificate",
+    "Domicile certificate",
+    "Identity proof",
+    "Address proof"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "blue",
+    "emblem": "stethoscope"
+   },
+   "find": [
+    "hormis",
+    "federal bank"
+   ]
+  },
+  {
+   "id": "vidyadhan-mathura",
+   "name": "Shrimati Sadhana Khaitan Vidyadhan Scholarship for Women in STEM, Mathura",
+   "short": "Vidyadhan",
+   "provider": "Sarojini Damodaran Foundation",
+   "source": "Vidyadhan",
+   "url": "https://www.vidyadhan.org/apply",
+   "amount": 75000,
+   "amountText": "₹15,000 to ₹75,000 a year, depending on the course",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "years": [
+     1
+    ],
+    "genders": [
+     "female"
+    ],
+    "states": [
+     "Uttar Pradesh"
+    ],
+    "courses": [
+     "science",
+     "engineering",
+     "computer",
+     "mbbs",
+     "dental",
+     "nursing",
+     "pharmacy",
+     "ayush",
+     "alliedhealth",
+     "agriculture",
+     "veterinary"
+    ],
+    "marks": {
+     "c12": 70
+    },
+    "incomeMax": 300000,
+    "incomeStrict": true
+   },
+   "notes": [
+    "Only for Mathura district: you passed Class 12 there, or study there now.",
+    "Students with disabilities need 60% in Class 12.",
+    "There is a test and an interview, 5 to 15 January 2027."
+   ],
+   "docs": [
+    "Photo",
+    "Class 10 marksheet",
+    "Class 12 marksheet",
+    "Income certificate"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "green",
+    "emblem": "flask"
+   },
+   "find": [
+    "vidyadhan"
+   ]
+  },
+  {
+   "id": "ffe",
+   "name": "Foundation for Excellence Scholarship",
+   "short": "Excellence",
+   "provider": "Foundation for Excellence",
+   "source": "Foundation for Excellence",
+   "url": "https://ffe.org/scholarships/",
+   "amount": null,
+   "amountText": "Help with fees each year. See their page for the amount",
+   "deadline": null,
+   "dateNote": "Last date not given on their page",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "years": [
+     1
+    ],
+    "courses": [
+     "engineering",
+     "mbbs",
+     "law"
+    ],
+    "incomeMax": 400000,
+    "incomeStrict": true
+   },
+   "notes": [
+    "Their page gives no last date. Other websites say 31 December 2026, so apply before then.",
+    "Your entrance exam rank must be within their limit for your state. Check the table on their page.",
+    "You passed Class 12 in 2024 or later. Not for lateral entry, BArch or BDS."
+   ],
+   "docs": [
+    "Class 12 marksheet",
+    "Entrance exam rank card",
+    "Admission letter",
+    "Income certificate",
+    "Aadhaar card",
+    "Fee receipt",
+    "Bank passbook",
+    "Bonafide certificate",
+    "Fee structure"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "night",
+    "emblem": "gear"
+   },
+   "find": [
+    "foundation for excellence",
+    "ffe"
+   ]
+  },
+  {
+   "id": "sc-pre-matric",
+   "name": "Pre-Matric Scholarship for SC students, Class 9 and 10",
+   "short": "Class 9–10 SC",
+   "provider": "Ministry of Social Justice and Empowerment",
+   "source": "Ministry of Social Justice and Empowerment",
+   "stateRun": true,
+   "url": "https://scholarships.gov.in/",
+   "guideline": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346743",
+   "amount": 7000,
+   "amountText": "₹3,500 a year, or ₹7,000 if you live in a hostel",
+   "deadline": null,
+   "dateNote": "Your state sets the last date",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "class9",
+     "class10"
+    ],
+    "categories": [
+     "SC"
+    ],
+    "incomeMax": 250000
+   },
+   "notes": [
+    "Apply on your home state’s scholarship portal. Your state sets the last date, and some have already closed."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Caste certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Domicile certificate"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "blue",
+    "emblem": "bell"
+   }
+  },
+  {
+   "id": "sc-post-matric",
+   "name": "Post-Matric Scholarship for SC students",
+   "short": "After 10th SC",
+   "provider": "Ministry of Social Justice and Empowerment",
+   "source": "Ministry of Social Justice and Empowerment",
+   "stateRun": true,
+   "url": "https://scholarships.gov.in/",
+   "guideline": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346743",
+   "amount": null,
+   "amountText": "College fees that are not refundable, plus a yearly allowance",
+   "deadline": null,
+   "dateNote": "Your state sets the last date",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "class11",
+     "class12",
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "categories": [
+     "SC"
+    ],
+    "incomeMax": 250000
+   },
+   "notes": [
+    "Apply on your home state’s scholarship portal. Your state sets the last date, and some have already closed.",
+    "The ministry has proposed raising the income limit to ₹4.5 lakh, but it was not in force when we checked."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Caste certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Domicile certificate"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "red",
+    "emblem": "pencil"
+   }
+  },
+  {
+   "id": "st-pre-matric",
+   "name": "Pre-Matric Scholarship for ST students, Class 9 and 10",
+   "short": "Class 9–10 ST",
+   "provider": "Ministry of Tribal Affairs",
+   "source": "Ministry of Tribal Affairs",
+   "stateRun": true,
+   "url": "https://scholarships.gov.in/",
+   "guideline": "https://tribal.nic.in/uploads/2026/10/60128ae9-4bce-44d5-a063-0ef539b447f6.pdf",
+   "amount": 6250,
+   "amountText": "₹3,000 a year, or ₹6,250 if you live in a hostel",
+   "deadline": null,
+   "dateNote": "Your state sets the last date",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "class9",
+     "class10"
+    ],
+    "categories": [
+     "ST"
+    ],
+    "incomeMax": 250000,
+    "incomeFree": {
+     "flag": "orphan",
+     "text": "No limit for an orphan with a guardian"
+    }
+   },
+   "notes": [
+    "Apply on your home state’s scholarship portal. Your state sets the last date, and some have already closed.",
+    "You cannot hold any other scholarship at the same time.",
+    "With a disability you get ₹7,200 more a year, or ₹9,600 if you live in a hostel."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Caste certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Domicile certificate"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "sky",
+    "emblem": "satchel"
+   }
+  },
+  {
+   "id": "st-post-matric",
+   "name": "Post-Matric Scholarship for ST students",
+   "short": "After 10th ST",
+   "provider": "Ministry of Tribal Affairs",
+   "source": "Ministry of Tribal Affairs",
+   "stateRun": true,
+   "url": "https://scholarships.gov.in/",
+   "guideline": "https://tribal.nic.in/uploads/2026/10/506c2397-b863-47a1-b263-910e5affc246.pdf",
+   "amount": null,
+   "amountText": "College fees that are not refundable, plus a monthly stipend",
+   "deadline": null,
+   "dateNote": "Your state sets the last date",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "class11",
+     "class12",
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "categories": [
+     "ST"
+    ],
+    "incomeMax": 250000,
+    "incomeFree": {
+     "flag": "orphan",
+     "text": "No limit for an orphan with a guardian"
+    }
+   },
+   "notes": [
+    "Apply on your home state’s scholarship portal. Your state sets the last date, and some have already closed.",
+    "You can hold only one scholarship at a time. If you win two, you choose which to keep.",
+    "Not for students at the top institutes on the ministry’s list. They apply for the Top Class scholarship instead."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Caste certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Domicile certificate"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "green",
+    "emblem": "plane"
+   }
+  },
+  {
+   "id": "obc-pre-matric",
+   "name": "PM YASASVI Pre-Matric Scholarship for OBC, EBC and DNT students",
+   "short": "Class 9–10 OBC",
+   "provider": "Ministry of Social Justice and Empowerment",
+   "source": "Ministry of Social Justice and Empowerment",
+   "stateRun": true,
+   "url": "https://scholarships.gov.in/",
+   "guideline": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2067373",
+   "amount": 4000,
+   "amountText": "₹4,000 a year",
+   "deadline": null,
+   "dateNote": "Your state sets the last date",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "class9",
+     "class10"
+    ],
+    "categories": [
+     "OBC",
+     "EBC",
+     "DNT"
+    ],
+    "incomeMax": 250000
+   },
+   "notes": [
+    "Apply on your home state’s scholarship portal. Your state sets the last date, and some have already closed.",
+    "For government schools only."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Caste certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Domicile certificate"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "pink",
+    "emblem": "tiffin"
+   },
+   "find": [
+    "yasasvi"
+   ]
+  },
+  {
+   "id": "obc-post-matric",
+   "name": "PM YASASVI Post-Matric Scholarship for OBC, EBC and DNT students",
+   "short": "After 10th OBC",
+   "provider": "Ministry of Social Justice and Empowerment",
+   "source": "Ministry of Social Justice and Empowerment",
+   "stateRun": true,
+   "url": "https://scholarships.gov.in/",
+   "guideline": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2067373",
+   "amount": 20000,
+   "amountText": "₹5,000 to ₹20,000 a year, depending on the course",
+   "deadline": null,
+   "dateNote": "Your state sets the last date",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "class11",
+     "class12",
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "categories": [
+     "OBC",
+     "EBC",
+     "DNT"
+    ],
+    "incomeMax": 250000
+   },
+   "notes": [
+    "Apply on your home state’s scholarship portal. Your state sets the last date, and some have already closed."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Caste certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Domicile certificate"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "sun",
+    "emblem": "rocket"
+   },
+   "find": [
+    "yasasvi"
+   ]
+  }
+ ]
+}

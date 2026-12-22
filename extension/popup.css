@@ -1,0 +1,10 @@
+@font-face { font-family: 'Vazifa Label'; src: url(fonts/vazifa-label.woff2) format('woff2'); }
+@font-face { font-family: 'National Park'; src: url(fonts/national-park-400.woff2) format('woff2'); font-weight: 400; }
+@font-face { font-family: 'National Park'; src: url(fonts/national-park-700.woff2) format('woff2'); font-weight: 700; }
+* { box-sizing: border-box; } [hidden] { display: none !important; }
+body { width: 330px; margin: 0; padding: 14px; background: #ffc21a; color: #1b1236; font: 400 16px/1.45 'National Park', 'Nirmala UI', system-ui, sans-serif; }
+header { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; } h1 { margin: 0; font: 400 26px/1 'Vazifa Label', Impact, sans-serif; text-transform: uppercase; letter-spacing: .02em; }
+main { display: grid; gap: 12px; padding: 20px 18px; background: #fff; box-shadow: inset 0 0 0 5px #fff, inset 0 0 0 6.5px #1b1236; } p, h2 { margin: 0; } h2 { font: 700 17px/1.3 'National Park', sans-serif; } #answers, #list { display: grid; gap: 8px; }
+button { width: 100%; min-height: 44px; padding: 9px 12px; border: 2px solid #1b1236; border-radius: 3px; background: #c5e6ee; color: inherit; font: 700 16px/1.25 'National Park', system-ui, sans-serif; text-align: left; cursor: pointer; }
+.main { min-height: 50px; background: #ffc21a; font-size: 18px; text-align: center; } .plain { border-color: transparent; background: none; font-weight: 400; text-align: center; text-decoration: underline; text-underline-offset: 3px; }
+button:hover { filter: brightness(.96); } button:focus-visible { outline: 3px solid #1b1236; outline-offset: 2px; }

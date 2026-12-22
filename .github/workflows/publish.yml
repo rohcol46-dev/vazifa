@@ -1,0 +1,65 @@
+# Publishes Vazifa on GitHub Pages: after every change, when you press "Run workflow",
+# and once a day to pick up new last dates from the National Scholarship Portal.
+name: Publish Vazifa
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '40 1 * * *' # 7:10 in the morning in India
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # saves new last dates in the repository
+      pages: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - name: Read new last dates
+        if: github.event_name != 'push'
+        shell: bash
+        run: node scripts/refresh.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Test
+        run: node --test
+      - name: Save new last dates
+        if: github.event_name != 'push'
+        run: |
+          if git diff --quiet -- public/data; then echo "Nothing new"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update last dates" -- public/data
+          git push
+      - name: Look up the address of the site
+        id: pages
+        uses: actions/configure-pages@v6
+      - name: Build
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+          REPORT_URL: https://github.com/${{ github.repository }}/issues/new
+          EXTENSION_URL: ${{ vars.EXTENSION_URL }}
+        run: node scripts/build.mjs
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

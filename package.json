@@ -1,0 +1,14 @@
+{
+  "name": "vazifa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shows students in India which scholarships fit them, and why. Free, no account, works offline.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "build": "node scripts/build.mjs",
+    "refresh": "node scripts/refresh.mjs"
+  }
+}

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en-IN"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Practice form | Vazifa</title><meta name="theme-color" content="#0b7a5a"><link rel="icon" href="icons/icon.svg"><link rel="stylesheet" href="styles.css">
+<script src="ext/fields.js" defer></script><script src="ext/fill.js" defer></script><script src="practice.js" type="module"></script></head>
+<body data-flood="green"><header class="top"><a class="brand" href="./"><img src="icons/icon.svg" alt="" width="40" height="40"><span>Vazifa</span></a></header>
+<main id="view"><p><a href="./#profile">Back</a></p><div class="stack head"><h1>Practice form</h1><p class="lead">This is not a real scholarship. Nothing you type here is sent anywhere.</p></div>
+<div class="row"><button class="btn main" id="fill" type="button"><span>Fill it from my profile</span></button></div><p id="result" role="status"></p>
+<form class="panel stack" id="f"><div class="two">
+<label>Full Name of Applicant * <input name="appName"></label><label>Date of Birth (DD/MM/YYYY) <input name="dob"></label>
+<label>Father's Name <input name="father"></label><label>Mother's Name <input name="mother"></label>
+<label>Father's Occupation <input name="fatherOcc"></label><label>Category/Caste <select name="cat"><option>--Select--</option><option>General</option><option>OBC</option><option>Scheduled Caste (SC)</option><option>Scheduled Tribe (ST)</option></select></label>
+<fieldset><legend>Gender</legend><div class="row"><label class="tick"><input type="radio" name="gender" value="M">Male</label><label class="tick"><input type="radio" name="gender" value="F">Female</label><label class="tick"><input type="radio" name="gender" value="T">Transgender</label></div></fieldset>
+<label>State of Domicile <select name="st"><option>Select</option><option>KARNATAKA</option><option>MAHARASHTRA</option><option>TAMIL NADU</option><option>UTTAR PRADESH</option></select></label>
+<label>Mobile Number <input type="tel" name="mob" maxlength="10"></label><label>Email ID <input type="email" name="em"></label>
+<label>Annual Family Income (Rs.) <input name="inc"></label><label>12th / HSC % <input name="hsc"></label>
+<label>Name of Institution <input name="inst"></label><label>Aadhaar Number <input name="uid"></label>
+<label>Bank Account Number <input name="acc"></label><label>Enter OTP <input name="otp"></label></div>
+<label class="tick"><input type="checkbox" name="decl">I declare that the information is true</label>
+<div><button class="btn" type="submit"><span>Submit (does nothing)</span></button></div></form></main></body></html>
