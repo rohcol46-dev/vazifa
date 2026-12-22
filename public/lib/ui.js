@@ -20,6 +20,8 @@ export function redraw(draw) {
   const k = document.activeElement?.getAttribute('data-k'); draw(); if (k) $(`[data-k="${CSS.escape(k)}"]`)?.focus({ preventScroll: true });
   if (document.activeElement === document.body) ($('[data-k=first]') || $('#view')).focus({ preventScroll: true });
 }
+// Goes to one part of a page, for the eyes and for the keyboard.
+export function reveal(el) { el.focus({ preventScroll: true }); el.scrollIntoView({ block: 'start', behavior: calm() ? 'auto' : 'smooth' }); }
 export const btn = (text, onclick, kind = '', more = {}) => h('button', { className: `btn ${kind}`, type: 'button', onclick, ...more }, h('span', {}, text));
 export const go = (text, href, kind = '', more = {}) => h('a', { className: `btn ${kind}`, href, ...more }, h('span', {}, text));
 export const out = (text, href, kind = '') => go(text, href, kind, { target: '_blank', rel: 'noopener noreferrer' });
@@ -37,12 +39,15 @@ const ICONS = {
 };
 export const icon = name => toDOM(['svg', { viewBox: '0 0 24 24', class: 'icon', 'aria-hidden': 'true' }, ...ICONS[name]]);
 
+// A plain message goes by itself. One with a button waits until it is pressed, closed or replaced, so nobody has to hurry.
 let timer;
 export function toast(text, action) {
-  const t = $('#toast'); clearTimeout(timer);
-  t.replaceChildren(h('span', {}, text), ...(action ? [h('button', { type: 'button', onclick: () => { t.replaceChildren(); action.run(); if (document.activeElement === document.body) $('#view').focus({ preventScroll: true }); } }, action.text)] : []));
-  timer = setTimeout(() => t.replaceChildren(), action ? 7000 : 3500);
+  const t = $('#toast'), press = run => () => { t.replaceChildren(); run?.(); if (document.activeElement === document.body) $('#view').focus({ preventScroll: true }); }; clearTimeout(timer);
+  t.replaceChildren(h('span', {}, text), ...(action ? [h('button', { type: 'button', onclick: press(action.run) }, action.text), h('button', { type: 'button', className: 'shut', ariaLabel: 'Close', onclick: press() }, icon('no'))] : []));
+  if (!action) timer = setTimeout(() => t.replaceChildren(), 3500);
 }
+// After moving to another page the message stays a little longer, then goes, unless the keyboard is on it.
+export function settle() { const t = $('#toast'); if (!t.querySelector('button')) return; clearTimeout(timer); timer = setTimeout(() => { if (!t.contains(document.activeElement)) t.replaceChildren(); }, 7000); }
 export function download(name, text, type) { const a = h('a', { href: URL.createObjectURL(new Blob([text], { type })), download: name }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); }
 export async function copy(text, said = 'Copied') {
   try { await navigator.clipboard.writeText(text); toast(said); return true; } catch {

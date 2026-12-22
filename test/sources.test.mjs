@@ -49,3 +49,12 @@ test('when the portal swaps the rules document, the link follows and a person is
   assert.equal(p.guideline, 'https://scholarships.gov.in/a_G.pdf'); assert.deepEqual(report.rules, ['P https://scholarships.gov.in/a_G.pdf']); assert.deepEqual(merge([p], parseNSP(NSP), '2027-01-03').report.rules, []);
   assert.equal(merge(old, [{ name: NAME, deadline: '2027-01-15', guideline: null }], '2027-01-02').scholarships[0].guideline, 'https://scholarships.gov.in/old.pdf');
 });
+test('reads when each scheme opened, and by when the college and the state must verify the forms', () => {
+  const more = NSP.replace('<a href', '<span>Scheme  Open from : 01-06-2026 </span><span>Defective Application Verification  Open till:16-01-2027 </span><span>Institute Verification Open till:15-01-2027 </span><span>DNO/SNO/MNO Verification Open till:31-01-2027 </span><a href'), [s] = parseNSP(more);
+  assert.deepEqual([s.opened, s.fixBy, s.verifyBy, s.finalBy], ['2026-06-01', '2027-01-16', '2027-01-15', '2027-01-31']);
+  const [m] = merge([{ id: 'p', name: 'P', nspName: NAME, deadline: '2026-12-31', verifyBy: '2027-01-02', notes: [], rules: {} }], [s], '2027-01-02').scholarships; assert.equal(m.verifyBy, '2027-01-15'); assert.equal(m.finalBy, '2027-01-31'); assert.equal(m.opened, '2026-06-01');
+});
+test('a state’s date that a person read comes up for another look after thirty days', () => {
+  const s = { id: 'sc-post-matric', name: 'SC scheme', stateRun: true, checked: '2027-02-01', byState: { Karnataka: [{ deadline: '2027-01-31', checked: '2026-12-22' }], Delhi: [{ nsp: 'x', deadline: '2027-02-15' }] } };
+  const d = due([s], '2027-02-01'); assert.equal(d.length, 1); assert.match(d[0].name, /SC scheme.*Karnataka/); assert.match(d[0].url, /ssp\.karnataka\.gov\.in/); assert.deepEqual(due([s], '2027-01-10'), []);
+});

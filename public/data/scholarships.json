@@ -55,7 +55,11 @@
    },
    "find": [
     "pragati"
-   ]
+   ],
+   "opened": "2026-06-01",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-pragati-diploma",
@@ -102,7 +106,11 @@
    },
    "find": [
     "pragati"
-   ]
+   ],
+   "opened": "2026-06-01",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-saksham-degree",
@@ -139,7 +147,8 @@
     "incomeMax": 800000
    },
    "notes": [
-    "Your college and course must be AICTE-approved."
+    "Your college and course must be AICTE-approved.",
+    "First log in to the UDID portal and agree to share your UDID details. Without that, the national portal does not accept your form."
    ],
    "docs": [
     "Aadhaar-linked bank account",
@@ -156,7 +165,11 @@
    },
    "find": [
     "saksham"
-   ]
+   ],
+   "opened": "2026-06-01",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-saksham-diploma",
@@ -184,7 +197,8 @@
     "incomeMax": 800000
    },
    "notes": [
-    "Your college and course must be AICTE-approved."
+    "Your college and course must be AICTE-approved.",
+    "First log in to the UDID portal and agree to share your UDID details. Without that, the national portal does not accept your form."
    ],
    "docs": [
     "Aadhaar-linked bank account",
@@ -201,7 +215,11 @@
    },
    "find": [
     "saksham"
-   ]
+   ],
+   "opened": "2026-06-01",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-swanath-degree",
@@ -255,7 +273,11 @@
    },
    "find": [
     "swanath"
-   ]
+   ],
+   "opened": "2026-06-01",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-swanath-diploma",
@@ -300,7 +322,11 @@
    },
    "find": [
     "swanath"
-   ]
+   ],
+   "opened": "2026-06-01",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-pmsss-jk",
@@ -345,7 +371,11 @@
    },
    "find": [
     "pmsss"
-   ]
+   ],
+   "opened": "2026-10-22",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-ishan-uday",
@@ -401,7 +431,11 @@
    },
    "find": [
     "ishan uday"
-   ]
+   ],
+   "opened": "2026-09-16",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-pg-studies",
@@ -439,7 +473,11 @@
     "layout": "C",
     "inks": "night",
     "emblem": "telescope"
-   }
+   },
+   "opened": "2026-09-16",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-yasasvi-school",
@@ -471,7 +509,8 @@
     "incomeStrict": true
    },
    "notes": [
-    "Your school must be on the scheme’s “Top Class School” list."
+    "Your school must be on the scheme’s “Top Class School” list.",
+    "Students from Rajasthan, Kerala and Karnataka have to wait. The portal has not opened their forms yet."
    ],
    "docs": [
     "Aadhaar-linked bank account",
@@ -489,7 +528,11 @@
    "find": [
     "yasasvi",
     "top class education in schools"
-   ]
+   ],
+   "opened": "2026-10-22",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-icar-nts-ug",
@@ -531,7 +574,11 @@
    },
    "find": [
     "icar"
-   ]
+   ],
+   "opened": "2026-06-01",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-icar-nts-pg",
@@ -573,7 +620,11 @@
    },
    "find": [
     "icar"
-   ]
+   ],
+   "opened": "2026-06-01",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-disability-post-matric",
@@ -602,7 +653,8 @@
     "incomeMax": 250000
    },
    "notes": [
-    "Half the places are kept for girls."
+    "Half the places are kept for girls.",
+    "First log in to the UDID portal and agree to share your UDID details. Without that, the national portal does not accept your form."
    ],
    "docs": [
     "Aadhaar-linked bank account",
@@ -616,7 +668,11 @@
     "layout": "C",
     "inks": "pink",
     "emblem": "rocket"
-   }
+   },
+   "opened": "2026-07-25",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-disability-top-class",
@@ -641,7 +697,8 @@
     "incomeMax": 800000
    },
    "notes": [
-    "Your institute must be on the department’s list of institutes of excellence. 300 places."
+    "Your institute must be on the department’s list of institutes of excellence. 300 places.",
+    "First log in to the UDID portal and agree to share your UDID details. Without that, the national portal does not accept your form."
    ],
    "docs": [
     "Aadhaar-linked bank account",
@@ -655,7 +712,11 @@
     "layout": "A",
     "inks": "night",
     "emblem": "telescope"
-   }
+   },
+   "opened": "2026-06-01",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-nmms",
@@ -702,7 +763,11 @@
     "nmms",
     "means cum merit",
     "means-cum-merit"
-   ]
+   ],
+   "opened": "2026-06-01",
+   "fixBy": "2026-11-30",
+   "verifyBy": "2026-11-30",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-csss",
@@ -748,7 +813,11 @@
     "central sector scheme",
     "pm-usp",
     "pm usp"
-   ]
+   ],
+   "opened": "2026-06-02",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-st-top-class",
@@ -790,7 +859,11 @@
     "layout": "C",
     "inks": "red",
     "emblem": "plane"
-   }
+   },
+   "opened": "2026-06-01",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-railway-pmss",
@@ -836,7 +909,11 @@
     "layout": "A",
     "inks": "sky",
     "emblem": "signal"
-   }
+   },
+   "opened": "2026-06-01",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-capf-pmss",
@@ -876,7 +953,11 @@
     "layout": "D",
     "inks": "sun",
     "emblem": "medal"
-   }
+   },
+   "opened": "2026-06-01",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-police-pmss",
@@ -916,7 +997,11 @@
     "layout": "B",
     "inks": "blue",
     "emblem": "medal"
-   }
+   },
+   "opened": "2026-06-01",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "nsp-labour-post-matric",
@@ -960,7 +1045,11 @@
     "layout": "A",
     "inks": "sun",
     "emblem": "tiffin"
-   }
+   },
+   "opened": "2026-06-01",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31"
   },
   {
    "id": "apf-girls",
@@ -1124,7 +1213,9 @@
     ],
     "incomeMax": 300000,
     "incomeFree": {
-     "flag": "martyrWard",
+     "flags": [
+      "martyrWard"
+     ],
      "text": "No limit for children of armed forces martyrs"
     }
    },
@@ -1269,6 +1360,411 @@
    ]
   },
   {
+   "id": "icai-ca",
+   "name": "ICAI scholarship for CA students",
+   "short": "CA Students",
+   "provider": "Institute of Chartered Accountants of India",
+   "source": "ICAI Board of Studies",
+   "url": "https://eservices.icai.org/",
+   "guideline": "https://bosactivities.icai.org/api/v1.0/downloadflyer?filename=flyerForm_20260312094801.pdf",
+   "amount": 30000,
+   "amountText": "₹2,500 a month in Intermediate and Final, ₹1,500 a month in Foundation",
+   "deadline": null,
+   "dateNote": "Apply at any time",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "professional"
+    ],
+    "only": {
+     "label": "Your course",
+     "text": "For CA students, not for CS or CMA"
+    },
+    "incomeMax": 500000
+   },
+   "notes": [
+    "CS and CMA students should ask their own institutes.",
+    "It is paid for 4 months in Foundation, 8 to 14 months in Intermediate, and up to 24 months in Final, while you are in articleship.",
+    "If you came 11th to 50th in Intermediate you can get ₹4,000 a month in Final. The top 10 get ₹5,000 a month, with no income limit.",
+    "Forms sent by 15 March are decided in April. After that they are decided every three months.",
+    "Your articleship principal has to confirm your parents’ income and recommend you. If you have not started articleship, any CA can do it."
+   ],
+   "docs": [
+    "Income certificate",
+    "Bank passbook"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "night",
+    "emblem": "abacus"
+   },
+   "find": [
+    "icai scholarship",
+    "ca student scholarship"
+   ]
+  },
+  {
+   "id": "odisha-junior-merit",
+   "name": "Odisha Junior Merit Scholarship",
+   "short": "Junior Merit",
+   "provider": "School and Mass Education Department, Odisha",
+   "source": "Odisha State Scholarship Portal",
+   "url": "https://scholarship.odisha.gov.in/",
+   "amount": 3000,
+   "amountText": "₹3,000 a year for Class 11 and 12",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "class11"
+    ],
+    "states": [
+     "Odisha"
+    ],
+    "incomeMax": 600000,
+    "marks": {
+     "c10": 60
+    }
+   },
+   "notes": [
+    "New forms are taken in Class 11 only. In Class 12 you renew it.",
+    "10,000 students are chosen on their Class 10 marks. Half of the places are for girls.",
+    "You cannot hold it together with another state or central scholarship, or in distance learning."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Income certificate",
+    "Domicile certificate",
+    "Bank passbook",
+    "Photo",
+    "School or college identity card",
+    "Class 10 marksheet"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "sun",
+    "emblem": "book"
+   },
+   "find": [
+    "junior merit"
+   ]
+  },
+  {
+   "id": "odisha-pathani-samanta",
+   "name": "Pathani Samanta Mathematics Talent Scholarship, Odisha",
+   "short": "Pathani Samanta",
+   "provider": "School and Mass Education Department, Odisha",
+   "source": "Odisha State Scholarship Portal",
+   "url": "https://scholarship.odisha.gov.in/",
+   "amount": 5000,
+   "amountText": "₹5,000 a year for Class 11 and 12",
+   "deadline": "2027-01-15",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "class11"
+    ],
+    "states": [
+     "Odisha"
+    ]
+   },
+   "notes": [
+    "For Odia-medium higher secondary schools under CHSE Odisha.",
+    "1,000 students are chosen on their total marks plus their Mathematics marks in Class 10.",
+    "You can hold it together with other scholarships."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Bank passbook",
+    "Photo",
+    "School or college identity card",
+    "Class 10 marksheet"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "sky",
+    "emblem": "telescope"
+   },
+   "find": [
+    "pathani samanta"
+   ]
+  },
+  {
+   "id": "odisha-abroad",
+   "name": "Bidesh Sikhyabruti, for SC and ST students of Odisha going abroad",
+   "short": "Study Abroad",
+   "provider": "Higher Education Department, Odisha",
+   "source": "Odisha State Scholarship Portal",
+   "url": "https://scholarship.odisha.gov.in/",
+   "amount": null,
+   "amountText": "Fees, living costs and other study costs",
+   "deadline": "2027-01-20",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg",
+     "phd"
+    ],
+    "states": [
+     "Odisha"
+    ],
+    "categories": [
+     "SC",
+     "ST"
+    ],
+    "incomeMax": 1200000,
+    "marks": {
+     "prev": 65
+    },
+    "flagsAny": [
+     "abroadOffer"
+    ]
+   },
+   "notes": [
+    "For a postgraduate course or a PhD, not for a first degree.",
+    "You need an unconditional offer from a foreign university in the QS top 200.",
+    "The 65% is for the last exam you passed.",
+    "50 students are chosen each year. You cannot take other aid for the same course."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Income certificate",
+    "Caste certificate",
+    "Domicile certificate",
+    "Photo",
+    "Last marksheet",
+    "Degree or provisional certificate",
+    "Admission letter",
+    "Passport and visa"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "red",
+    "emblem": "boat"
+   },
+   "find": [
+    "bidesh sikhyabruti"
+   ]
+  },
+  {
+   "id": "haryana-pose",
+   "name": "POSE scholarship for science students, Haryana",
+   "short": "POSE Science",
+   "provider": "Haryana State Council for Science, Innovation and Technology",
+   "source": "Har Chhatravratti, Haryana",
+   "url": "https://harchhatravratti.highereduhry.ac.in/",
+   "guideline": "https://harchhatravratti.highereduhry.ac.in/Notices/POSEGuidelinesandAnnesures2026.pdf",
+   "amount": 48000,
+   "amountText": "₹4,000 a month for three years, then ₹6,000 a month in years 4 and 5",
+   "opened": "2026-11-12",
+   "deadline": "2027-01-12",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "years": [
+     1
+    ],
+    "courses": [
+     "science"
+    ],
+    "states": [
+     "Haryana"
+    ],
+    "marks": {
+     "c12": 80
+    }
+   },
+   "notes": [
+    "You need 80% in Class 12 from the Haryana board, or 85% from another board. This rule does not apply at an IIT, ISI, IISER, NISER, DAE-CBS or IISc.",
+    "For BSc, BS, BStat, BMath and integrated MSc or MS in basic or natural sciences, anywhere in India.",
+    "Class 10 and 12 should be from a school in Haryana. If yours was in another state, you need a Haryana residence certificate.",
+    "There are 250 places. You also get one mentorship grant of ₹12,000 to ₹22,000.",
+    "You cannot hold another scholarship, and you need 60% in every semester to keep this one.",
+    "Two forms at the end of the rules need the signature of the head of your college."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Class 10 marksheet",
+    "Class 12 marksheet",
+    "Bonafide certificate",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "red",
+    "emblem": "flask"
+   },
+   "find": [
+    "promotion of science education"
+   ]
+  },
+  {
+   "id": "tn-pudhumai-penn",
+   "name": "Pudhumai Penn, for girls in Tamil Nadu",
+   "short": "Pudhumai Penn",
+   "provider": "Social Welfare Department, Tamil Nadu",
+   "source": "Social Welfare Department, Tamil Nadu",
+   "url": "https://www.tnsocialwelfare.tn.gov.in/en/specilisationswoman-welfare/pudhumai-penn",
+   "amount": 12000,
+   "amountText": "₹1,000 a month until you finish your first degree, diploma or ITI course",
+   "deadline": null,
+   "dateNote": "Ask your college for the last date",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "iti",
+     "diploma",
+     "ug"
+    ],
+    "genders": [
+     "female"
+    ],
+    "states": [
+     "Tamil Nadu"
+    ],
+    "school": [
+     "government"
+    ],
+    "schoolMaybe": "Tamil-medium students from aided schools can get it too"
+   },
+   "notes": [
+    "For girls who studied from Class 6 to Class 12 in government schools, or in Tamil medium in government-aided schools.",
+    "You apply on the “Penkalvi” portal and your college confirms that you study there, on 30 June and 31 December.",
+    "You can hold it together with other scholarships. All the girls in a family can get it.",
+    "The official page does not list the papers, so ask your college office."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Class 10 marksheet",
+    "Class 12 marksheet"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "pink",
+    "emblem": "book"
+   },
+   "find": [
+    "pudhumai penn",
+    "pudhumai pen"
+   ]
+  },
+  {
+   "id": "tn-tamil-pudhalvan",
+   "name": "Tamil Pudhalvan, for boys in Tamil Nadu",
+   "short": "Tamil Pudhalvan",
+   "provider": "Social Welfare Department, Tamil Nadu",
+   "source": "Social Welfare Department, Tamil Nadu",
+   "url": "https://www.tnsocialwelfare.tn.gov.in/en/specilisationswoman-welfare/tamil-pudhalvan",
+   "amount": 12000,
+   "amountText": "₹1,000 a month until you finish your first degree, diploma or ITI course",
+   "deadline": null,
+   "dateNote": "Ask your college for the last date",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "iti",
+     "diploma",
+     "ug"
+    ],
+    "genders": [
+     "male"
+    ],
+    "states": [
+     "Tamil Nadu"
+    ],
+    "school": [
+     "government"
+    ],
+    "schoolMaybe": "Tamil-medium students from aided schools can get it too"
+   },
+   "notes": [
+    "For boys who studied from Class 6 to Class 12 in government schools, or in Tamil medium in government-aided schools.",
+    "You apply on the “UMIS” portal and your college confirms that you study there, on 30 June and 31 December.",
+    "You can hold it together with other scholarships.",
+    "The official page does not list the papers, so ask your college office."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Class 10 marksheet",
+    "Class 12 marksheet"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "green",
+    "emblem": "satchel"
+   },
+   "find": [
+    "tamil pudhalvan",
+    "tamil puthalvan"
+   ]
+  },
+  {
+   "id": "wb-kanyaratna",
+   "name": "Kanyaratna, for girls in West Bengal (earlier Kanyashree)",
+   "short": "Kanyaratna",
+   "provider": "Women and Child Development Department, West Bengal",
+   "source": "Kanyashree Prakalpa, West Bengal",
+   "url": "https://kanyashree.wb.gov.in/",
+   "amount": 25000,
+   "amountText": "₹1,000 a year from age 13, then ₹25,000 once at 18",
+   "once": true,
+   "deadline": null,
+   "dateNote": "Ask your school for the last date",
+   "checked": "2026-12-22",
+   "rules": {
+    "levels": [
+     "class9",
+     "class10",
+     "class11",
+     "class12",
+     "iti",
+     "diploma",
+     "ug"
+    ],
+    "genders": [
+     "female"
+    ],
+    "states": [
+     "West Bengal"
+    ],
+    "incomeMax": 120000,
+    "incomeFree": {
+     "flags": [
+      "orphan",
+      "disability"
+     ],
+     "text": "No limit for a girl who has lost both parents, has 40% or more disability or lives in a government children’s home"
+    },
+    "ageMax": 19
+   },
+   "notes": [
+    "For girls who are not married and who go to classes regularly.",
+    "It starts at Class 8 and also covers vocational, technical and sports courses.",
+    "Ask your school or college for the form. It is free, and you hand it in there.",
+    "The ₹25,000 is for girls who are 18 but not yet 19. You need a birth certificate for it."
+   ],
+   "docs": [
+    "Birth certificate",
+    "Income certificate",
+    "Bank passbook",
+    "Photo"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "pink",
+    "emblem": "gem"
+   },
+   "find": [
+    "kanyashree",
+    "kanyaratna"
+   ]
+  },
+  {
    "id": "sc-pre-matric",
    "name": "Pre-Matric Scholarship for SC students, Class 9 and 10",
    "short": "Class 9–10 SC",
@@ -1293,7 +1789,7 @@
     "incomeMax": 250000
    },
    "notes": [
-    "Apply on your home state’s scholarship portal. Your state sets the last date, and some have already closed."
+    "Your home state runs this scheme and sets the last date."
    ],
    "docs": [
     "Aadhaar-linked bank account",
@@ -1307,6 +1803,161 @@
     "layout": "A",
     "inks": "blue",
     "emblem": "bell"
+   },
+   "byState": {
+    "Assam": [
+     {
+      "nsp": "Pre-Matric Scholarship For SC Students (Class Ix And X) - Assam (Welfare Based Scheme)",
+      "deadline": "2026-12-27",
+      "opened": "2026-06-01",
+      "fixBy": "2027-01-10",
+      "verifyBy": "2027-01-10",
+      "finalBy": "2027-01-30"
+     }
+    ],
+    "Chandigarh": [
+     {
+      "nsp": "Pre-Matric Scholarship Scheme For SC Students Of Class Ix And X-Chandigarh (Welfare Based Scheme)",
+      "deadline": "2027-01-15",
+      "opened": "2026-06-01",
+      "fixBy": "2027-01-22",
+      "verifyBy": "2027-01-22",
+      "finalBy": "2027-01-31"
+     }
+    ],
+    "Dadra and Nagar Haveli and Daman and Diu": [
+     {
+      "nsp": "Pre Matric Scholarship To SC Students-Dnhdd (Welfare Based Scheme)",
+      "deadline": "2026-12-30",
+      "opened": "2026-07-29",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-20"
+     }
+    ],
+    "Delhi": [
+     {
+      "nsp": "Pre-Matric Scholarship For SC Students Studying In Classes Ix And X -Delhi (Welfare Based Scheme)",
+      "deadline": "2027-02-15",
+      "opened": "2026-08-21",
+      "fixBy": "2027-03-15",
+      "verifyBy": "2027-03-15",
+      "finalBy": "2027-03-31"
+     }
+    ],
+    "Goa": [
+     {
+      "nsp": "Prematric Scholarship For SC Students Studying In Classes Ix And X -Goa (Welfare Based Scheme)",
+      "deadline": "2026-11-30",
+      "opened": "2026-08-03",
+      "fixBy": "2026-12-05",
+      "verifyBy": "2026-12-05",
+      "finalBy": "2026-12-10"
+     }
+    ],
+    "Himachal Pradesh": [
+     {
+      "nsp": "Centrally Sponsored Pre Matric Scholarship Scheme For SC Students-Himachal Pradesh (Welfare Based Scheme)",
+      "deadline": "2026-12-24",
+      "opened": "2026-06-04",
+      "fixBy": "2026-12-28",
+      "verifyBy": "2026-12-28",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "Jammu and Kashmir": [
+     {
+      "nsp": "Centrally Sponsored Scheme Of Pre Matric Scholarship For SC Students (Class Ix & X) -Jammu And Kashmir (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-07-10",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-29"
+     }
+    ],
+    "Manipur": [
+     {
+      "nsp": "Centrally Sponsored Pre Matric Scholarship For SC Students Studying In Class Ix And X -Manipur (Welfare Based Scheme)",
+      "deadline": "2026-11-15",
+      "opened": "2026-06-02",
+      "fixBy": "2026-11-30",
+      "verifyBy": "2026-11-30",
+      "finalBy": "2026-12-24"
+     }
+    ],
+    "Meghalaya": [
+     {
+      "nsp": "Centrally Sponsored Scheme Of Pre Matric Scholarship For SC Students (Class Ix & X) -Meghalaya (Welfare Based Scheme)",
+      "deadline": "2026-12-15",
+      "opened": "2026-06-15",
+      "fixBy": "2027-01-08",
+      "verifyBy": "2027-01-08",
+      "finalBy": "2027-01-20"
+     }
+    ],
+    "Odisha": [
+     {
+      "deadline": "2027-01-15",
+      "note": "In Odisha your parents give the papers to the school, and the head of the school applies for you.",
+      "checked": "2026-12-22"
+     }
+    ],
+    "Puducherry": [
+     {
+      "nsp": "Centrally Sponsored Scheme Of Pre Matric Scholarship For SC Students (Class Ix & X) -Puducherry (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-06-23",
+      "fixBy": "2027-01-10",
+      "verifyBy": "2027-01-10",
+      "finalBy": "2027-02-15"
+     }
+    ],
+    "Punjab": [
+     {
+      "nsp": "Centrally Sponsored Scheme Of Pre Matric Scholarship For SC Students (Class Ix & X)-Punjab (Welfare Based Scheme)",
+      "deadline": "2026-12-24",
+      "opened": "2026-06-01",
+      "fixBy": "2026-12-29",
+      "verifyBy": "2026-12-29",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "Sikkim": [
+     {
+      "nsp": "Pre Matric Scholarship For SC Students Studying In Class Ix And X-Sikkim (Welfare Based Scheme)",
+      "deadline": "2026-10-31",
+      "opened": "2026-06-01",
+      "fixBy": "2026-12-26",
+      "verifyBy": "2026-12-26",
+      "finalBy": "2027-01-01"
+     }
+    ],
+    "Tripura": [
+     {
+      "nsp": "Pre Matric SC (Class Ix And X)-Tripura (Welfare Based Scheme)",
+      "deadline": "2027-01-10",
+      "opened": "2026-06-02",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-25"
+     }
+    ],
+    "Uttarakhand": [
+     {
+      "nsp": "Pre-Matric Scholarship For SC Students (Center Sector)-Uttarakhand (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-06-02",
+      "fixBy": "2026-12-31",
+      "verifyBy": "2026-12-31",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "West Bengal": [
+     {
+      "nsp": "Centrally Sponsored Pre Matric Scholarship Scheme For SC (Class 9 & 10)- West Bengal (Welfare Based Scheme)",
+      "soon": true
+     }
+    ]
    }
   },
   {
@@ -1338,7 +1989,7 @@
     "incomeMax": 250000
    },
    "notes": [
-    "Apply on your home state’s scholarship portal. Your state sets the last date, and some have already closed.",
+    "Your home state runs this scheme and sets the last date.",
     "The ministry has proposed raising the income limit to ₹4.5 lakh, but it was not in force when we checked."
    ],
    "docs": [
@@ -1354,6 +2005,176 @@
     "layout": "C",
     "inks": "red",
     "emblem": "pencil"
+   },
+   "byState": {
+    "Assam": [
+     {
+      "nsp": "Post Matric Scholarship For SC Students - Assam (Welfare Based Scheme)",
+      "deadline": "2026-10-15",
+      "opened": "2026-06-01",
+      "fixBy": "2027-01-10",
+      "verifyBy": "2027-01-10",
+      "finalBy": "2027-01-30"
+     }
+    ],
+    "Chandigarh": [
+     {
+      "nsp": "Centrally Sponsored Post Matric Scholarship Scheme For SC - Chandigarh (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-06-01",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-31"
+     }
+    ],
+    "Dadra and Nagar Haveli and Daman and Diu": [
+     {
+      "nsp": "Post Matric Scholarship To SC Students -Dnhdd (Welfare Based Scheme)",
+      "deadline": "2026-12-30",
+      "opened": "2026-07-29",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-20"
+     }
+    ],
+    "Delhi": [
+     {
+      "nsp": "Post Matric Scholarship For SC Students - Delhi (Welfare Based Scheme)",
+      "deadline": "2027-02-15",
+      "opened": "2026-08-21",
+      "fixBy": "2027-03-15",
+      "verifyBy": "2027-03-15",
+      "finalBy": "2027-03-31"
+     }
+    ],
+    "Goa": [
+     {
+      "nsp": "Post Matric Scholarship For SC - Goa (Welfare Based Scheme)",
+      "deadline": "2026-11-30",
+      "opened": "2026-08-03",
+      "fixBy": "2026-12-05",
+      "verifyBy": "2026-12-05",
+      "finalBy": "2026-12-10"
+     }
+    ],
+    "Haryana": [
+     {
+      "nsp": "Post Matric Scholarship For SC Students - Haryana (Welfare Based Scheme)",
+      "deadline": "2027-01-31",
+      "opened": "2026-09-09",
+      "fixBy": "2027-02-10",
+      "verifyBy": "2027-02-10",
+      "finalBy": "2027-02-20"
+     }
+    ],
+    "Himachal Pradesh": [
+     {
+      "nsp": "Centrally Sponsored Post Matric Scholarship Scheme For SC Students-Himachal Pradesh (Welfare Based Scheme)",
+      "deadline": "2026-12-24",
+      "opened": "2026-06-04",
+      "fixBy": "2026-12-28",
+      "verifyBy": "2026-12-28",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "Jammu and Kashmir": [
+     {
+      "nsp": "Centrally Sponsored Scheme Of Post Matric Scholarship For SC Students-Jammu And Kashmir (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-07-10",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-29"
+     }
+    ],
+    "Karnataka": [
+     {
+      "deadline": "2027-01-31",
+      "checked": "2026-12-22"
+     }
+    ],
+    "Manipur": [
+     {
+      "nsp": "Centrally Sponsored Post Matric Scholarship For SC Students- Manipur (Welfare Based Scheme)",
+      "deadline": "2026-11-15",
+      "opened": "2026-06-02",
+      "fixBy": "2026-11-30",
+      "verifyBy": "2026-11-30",
+      "finalBy": "2026-12-24"
+     }
+    ],
+    "Meghalaya": [
+     {
+      "nsp": "Centrally Sponsored Scheme Of Post Matric Scholarship For SC Students-Meghalaya (Welfare Based Scheme)",
+      "deadline": "2026-12-15",
+      "opened": "2026-06-15",
+      "fixBy": "2027-01-08",
+      "verifyBy": "2027-01-08",
+      "finalBy": "2027-01-20"
+     }
+    ],
+    "Odisha": [
+     {
+      "deadline": "2026-12-31",
+      "checked": "2026-12-22"
+     }
+    ],
+    "Puducherry": [
+     {
+      "nsp": "Centrally Sponsored Scheme Of Post Matric Scholarship For SC Students-Puducherry (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-06-23",
+      "fixBy": "2027-01-10",
+      "verifyBy": "2027-01-10",
+      "finalBy": "2027-02-15"
+     }
+    ],
+    "Punjab": [
+     {
+      "nsp": "Centrally Sponsored Post Matric Scheme For SC Students-Punjab (Welfare Based Scheme)",
+      "deadline": "2027-01-31",
+      "opened": "2026-07-01",
+      "fixBy": "2027-02-22",
+      "verifyBy": "2027-02-22",
+      "finalBy": "2027-03-10"
+     }
+    ],
+    "Sikkim": [
+     {
+      "nsp": "Centrally Sponsored Post Matric Scholarship For SC Students - Sikkim (Welfare Based Scheme)",
+      "deadline": "2026-10-31",
+      "opened": "2026-06-01",
+      "fixBy": "2026-12-26",
+      "verifyBy": "2026-12-26",
+      "finalBy": "2027-01-01"
+     }
+    ],
+    "Tripura": [
+     {
+      "nsp": "Post Matric Scholarship For SC Students Tripura (Welfare Based Scheme)",
+      "deadline": "2027-01-10",
+      "opened": "2026-06-02",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-25"
+     }
+    ],
+    "Uttarakhand": [
+     {
+      "nsp": "Post-Matric Scholarship For SC Students-Uttarakhand (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-06-02",
+      "fixBy": "2026-12-31",
+      "verifyBy": "2026-12-31",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "West Bengal": [
+     {
+      "nsp": "Centrally Sponsored Post Matric Scholarsip Scheme For SC -West Bengal (Welfare Based Scheme)",
+      "soon": true
+     }
+    ]
    }
   },
   {
@@ -1380,12 +2201,14 @@
     ],
     "incomeMax": 250000,
     "incomeFree": {
-     "flag": "orphan",
+     "flags": [
+      "orphan"
+     ],
      "text": "No limit for an orphan with a guardian"
     }
    },
    "notes": [
-    "Apply on your home state’s scholarship portal. Your state sets the last date, and some have already closed.",
+    "Your home state runs this scheme and sets the last date.",
     "You cannot hold any other scholarship at the same time.",
     "With a disability you get ₹7,200 more a year, or ₹9,600 if you live in a hostel."
    ],
@@ -1401,6 +2224,175 @@
     "layout": "B",
     "inks": "sky",
     "emblem": "satchel"
+   },
+   "byState": {
+    "Andaman and Nicobar Islands": [
+     {
+      "nsp": "Centrally Sponsored Prematric Scholarship Scheme For ST Students(Class Ix,X)-Andaman And Nicobar (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-08-03",
+      "fixBy": "2027-01-01",
+      "verifyBy": "2027-01-01",
+      "finalBy": "2027-01-31"
+     }
+    ],
+    "Arunachal Pradesh": [
+     {
+      "nsp": "Umbrella Scheme For Education Of ST Students-Pre Matric Scholarship (Class Ix & X) For ST Students Arunachal Pradesh (Welfare Based Scheme)",
+      "deadline": "2026-11-30",
+      "opened": "2026-08-21",
+      "fixBy": "2026-12-15",
+      "verifyBy": "2026-12-15",
+      "finalBy": "2026-12-30"
+     }
+    ],
+    "Assam": [
+     {
+      "nsp": "Pre Matric Scholarship To ST Students (Class Ix And X) - Assam (Welfare Based Scheme)",
+      "deadline": "2026-10-06",
+      "opened": "2026-07-06",
+      "fixBy": "2026-11-30",
+      "verifyBy": "2026-11-30",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "Dadra and Nagar Haveli and Daman and Diu": [
+     {
+      "nsp": "Pre Matric Scholarship To ST Students-Dnhdd (Welfare Based Scheme)",
+      "deadline": "2026-12-30",
+      "opened": "2026-07-29",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-20"
+     }
+    ],
+    "Goa": [
+     {
+      "nsp": "Centrally Sponsored Scheme Of Pre Matric Scholarship For Needy ST Students (Class Ix & X) -Goa (Welfare Based Scheme)",
+      "deadline": "2026-10-31",
+      "opened": "2026-07-01",
+      "fixBy": "2026-12-05",
+      "verifyBy": "2026-12-05",
+      "finalBy": "2026-12-18"
+     }
+    ],
+    "Himachal Pradesh": [
+     {
+      "nsp": "Centrally Sponsored Pre Matric Scholarship Scheme For ST Students-Himachal Pradesh (Welfare Based Scheme)",
+      "deadline": "2026-12-24",
+      "opened": "2026-06-04",
+      "fixBy": "2026-12-28",
+      "verifyBy": "2026-12-28",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "Jammu and Kashmir": [
+     {
+      "nsp": "Umbrella Scheme For Education Of ST Students - Pre Matric Scholarship (Class Ix & X) For ST Students-Jammu And Kashmir (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-07-22",
+      "fixBy": "2027-01-10",
+      "verifyBy": "2027-01-10",
+      "finalBy": "2027-01-15"
+     }
+    ],
+    "Ladakh": [
+     {
+      "nsp": "Centrally Sponsored Scheme Of Pre-Matric Scholarship For ST Students(Classes Ix And X)-Ladakh (Welfare Based Scheme)",
+      "deadline": "2026-12-15",
+      "opened": "2026-09-03",
+      "fixBy": "2026-12-20",
+      "verifyBy": "2026-12-20",
+      "finalBy": "2026-12-25"
+     }
+    ],
+    "Manipur": [
+     {
+      "nsp": "Pre-Matric Scholarship For ST Students (For Class Ix And X)-Manipur (Welfare Based Scheme)",
+      "deadline": "2027-01-15",
+      "opened": "2026-08-01",
+      "fixBy": "2027-01-25",
+      "verifyBy": "2027-01-25",
+      "finalBy": "2027-02-05"
+     }
+    ],
+    "Meghalaya": [
+     {
+      "nsp": "Umbrella Scheme For Education Of ST Studets - Pre Matric Scholarship (Class Ix & X) For ST Students-Meghalaya (Welfare Based Scheme)",
+      "deadline": "2026-12-15",
+      "opened": "2026-07-03",
+      "fixBy": "2027-01-08",
+      "verifyBy": "2027-01-08",
+      "finalBy": "2027-01-20"
+     }
+    ],
+    "Mizoram": [
+     {
+      "nsp": "Pre Matric Scholarship To ST Students (Class Ix And X) - Mizoram (Welfare Based Scheme)",
+      "deadline": "2026-10-31",
+      "opened": "2026-07-01",
+      "fixBy": "2026-12-11",
+      "verifyBy": "2026-12-11",
+      "finalBy": "2026-12-30"
+     }
+    ],
+    "Nagaland": [
+     {
+      "nsp": "Pre Matric Scholarship Scheme For ST Students-Nagaland (Welfare Based Scheme)",
+      "deadline": "2026-11-30",
+      "opened": "2026-10-15",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-30"
+     }
+    ],
+    "Odisha": [
+     {
+      "deadline": "2027-01-15",
+      "note": "In Odisha your parents give the papers to the school, and the head of the school applies for you.",
+      "checked": "2026-12-22"
+     }
+    ],
+    "Puducherry": [
+     {
+      "nsp": "Centrally Sponsored Scheme Of Pre Matric Scholarship For Needy ST Students (Class Ix & X) -Puducherry (Welfare Based Scheme)",
+      "deadline": "2026-09-30",
+      "opened": "2026-06-23",
+      "fixBy": "2026-11-30",
+      "verifyBy": "2026-11-30",
+      "finalBy": "2026-11-30"
+     }
+    ],
+    "Sikkim": [
+     {
+      "nsp": "Pre-Matric Scholarships For ST Students Class Ix And Class X-Sikkim (Welfare Based Scheme)",
+      "deadline": "2026-10-31",
+      "opened": "2026-06-01",
+      "fixBy": "2026-12-26",
+      "verifyBy": "2026-12-26",
+      "finalBy": "2027-01-01"
+     }
+    ],
+    "Tripura": [
+     {
+      "nsp": "Umbrella Scheme For Education Of ST Students - Pre Matric Scholarship (Class Ix & X) For ST Students-Tripura (Welfare Based Scheme)",
+      "deadline": "2026-11-30",
+      "opened": "2026-06-01",
+      "fixBy": "2026-12-04",
+      "verifyBy": "2026-12-04",
+      "finalBy": "2026-12-17"
+     }
+    ],
+    "Uttarakhand": [
+     {
+      "nsp": "Pre-Matric Scholarship For ST Students (Center Sector)-Uttarakhand (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-06-02",
+      "fixBy": "2026-12-31",
+      "verifyBy": "2026-12-31",
+      "finalBy": "2026-12-31"
+     }
+    ]
    }
   },
   {
@@ -1431,12 +2423,14 @@
     ],
     "incomeMax": 250000,
     "incomeFree": {
-     "flag": "orphan",
+     "flags": [
+      "orphan"
+     ],
      "text": "No limit for an orphan with a guardian"
     }
    },
    "notes": [
-    "Apply on your home state’s scholarship portal. Your state sets the last date, and some have already closed.",
+    "Your home state runs this scheme and sets the last date.",
     "You can hold only one scholarship at a time. If you win two, you choose which to keep.",
     "Not for students at the top institutes on the ministry’s list. They apply for the Top Class scholarship instead."
    ],
@@ -1453,6 +2447,180 @@
     "layout": "A",
     "inks": "green",
     "emblem": "plane"
+   },
+   "byState": {
+    "Andaman and Nicobar Islands": [
+     {
+      "nsp": "Centrally Sponsored Post Matric Scholarship Scheme For ST Students-Andaman And Nicobar (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-08-03",
+      "fixBy": "2027-01-01",
+      "verifyBy": "2027-01-01",
+      "finalBy": "2027-01-31"
+     }
+    ],
+    "Arunachal Pradesh": [
+     {
+      "nsp": "Umbrella Scheme For Education Of ST Children -Post Matric Scholarship (PMS) For ST Students Arunachal Pradesh (Welfare Based Scheme)",
+      "deadline": "2026-11-06",
+      "opened": "2026-08-07",
+      "fixBy": "2026-12-17",
+      "verifyBy": "2026-12-17",
+      "finalBy": "2026-12-18"
+     }
+    ],
+    "Assam": [
+     {
+      "nsp": "Post Matric Scholarship To ST Students - Assam (Welfare Based Scheme)",
+      "deadline": "2026-10-06",
+      "opened": "2026-07-06",
+      "fixBy": "2026-11-30",
+      "verifyBy": "2026-11-30",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "Dadra and Nagar Haveli and Daman and Diu": [
+     {
+      "nsp": "Post Matric Scholarship To ST Students-Dnhdd (Welfare Based Scheme)",
+      "deadline": "2026-12-30",
+      "opened": "2026-07-29",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-20"
+     }
+    ],
+    "Goa": [
+     {
+      "nsp": "Centrally Sponsored Scheme Of Post Matric Scholarship For ST Students-Goa (Welfare Based Scheme)",
+      "deadline": "2026-11-30",
+      "opened": "2026-07-01",
+      "fixBy": "2027-01-08",
+      "verifyBy": "2027-01-08",
+      "finalBy": "2027-01-22"
+     }
+    ],
+    "Himachal Pradesh": [
+     {
+      "nsp": "Centrally Sponsored Post Matric Scholarship Scheme For ST Students-Himachal Pradesh (Welfare Based Scheme)",
+      "deadline": "2026-12-24",
+      "opened": "2026-06-04",
+      "fixBy": "2026-12-28",
+      "verifyBy": "2026-12-28",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "Jammu and Kashmir": [
+     {
+      "nsp": "Post Matric Scholarship To ST Students -Jammu And Kashmir (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-07-22",
+      "fixBy": "2027-01-10",
+      "verifyBy": "2027-01-10",
+      "finalBy": "2027-01-15"
+     }
+    ],
+    "Karnataka": [
+     {
+      "deadline": "2026-12-31",
+      "checked": "2026-12-22"
+     }
+    ],
+    "Ladakh": [
+     {
+      "nsp": "Centrally Sponsored Scheme Of Post Matric Scholarship For ST Students-Ladakh (Welfare Based Scheme)",
+      "deadline": "2026-12-15",
+      "opened": "2026-09-03",
+      "fixBy": "2026-12-20",
+      "verifyBy": "2026-12-20",
+      "finalBy": "2026-12-25"
+     }
+    ],
+    "Manipur": [
+     {
+      "nsp": "Post Matric Scholarship For ST Students-Manipur (Welfare Based Scheme)",
+      "deadline": "2027-01-15",
+      "opened": "2026-08-01",
+      "fixBy": "2027-01-25",
+      "verifyBy": "2027-01-25",
+      "finalBy": "2027-02-05"
+     }
+    ],
+    "Meghalaya": [
+     {
+      "nsp": "Umbrella Scheme For Education Of ST Childern - Post Matric Scholarship (PMS) For ST Students-Meghalaya (Welfare Based Scheme)",
+      "deadline": "2026-12-15",
+      "opened": "2026-07-03",
+      "fixBy": "2027-01-08",
+      "verifyBy": "2027-01-08",
+      "finalBy": "2027-01-20"
+     }
+    ],
+    "Mizoram": [
+     {
+      "nsp": "Post Matric Scholarship To ST Students - Mizoram (Welfare Based Scheme)",
+      "deadline": "2026-10-31",
+      "opened": "2026-07-01",
+      "fixBy": "2026-12-11",
+      "verifyBy": "2026-12-11",
+      "finalBy": "2026-12-30"
+     }
+    ],
+    "Nagaland": [
+     {
+      "nsp": "Post Matric Scholarship Scheme For ST Students - Nagaland (Welfare Based Scheme)",
+      "deadline": "2026-10-27",
+      "opened": "2026-07-01",
+      "fixBy": "2026-11-25",
+      "verifyBy": "2026-11-25",
+      "finalBy": "2026-12-10"
+     }
+    ],
+    "Odisha": [
+     {
+      "deadline": "2026-12-31",
+      "checked": "2026-12-22"
+     }
+    ],
+    "Puducherry": [
+     {
+      "nsp": "Centrally Sponsored Scheme Of Post Matric Scholarship For ST Students-Puducherry (Welfare Based Scheme)",
+      "deadline": "2026-10-31",
+      "opened": "2026-06-23",
+      "fixBy": "2026-11-15",
+      "verifyBy": "2026-11-15",
+      "finalBy": "2026-12-15"
+     }
+    ],
+    "Sikkim": [
+     {
+      "nsp": "Post Matric Scholarship Scheme For ST Students-Sikkim (Welfare Based Scheme)",
+      "deadline": "2026-10-31",
+      "opened": "2026-06-01",
+      "fixBy": "2026-12-26",
+      "verifyBy": "2026-12-26",
+      "finalBy": "2027-01-01"
+     }
+    ],
+    "Tripura": [
+     {
+      "nsp": "Umbrella Scheme For Education Of ST Childern - Post Matric Scholarship (PMS) For ST Students-Tripura (Welfare Based Scheme)",
+      "deadline": "2026-11-30",
+      "opened": "2026-08-15",
+      "fixBy": "2026-12-05",
+      "verifyBy": "2026-12-05",
+      "finalBy": "2027-01-20"
+     }
+    ],
+    "Uttarakhand": [
+     {
+      "nsp": "Post-Matric Scholarship For ST Students-Uttarakhand (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-06-02",
+      "fixBy": "2026-12-31",
+      "verifyBy": "2026-12-31",
+      "finalBy": "2026-12-31"
+     }
+    ]
    }
   },
   {
@@ -1482,7 +2650,7 @@
     "incomeMax": 250000
    },
    "notes": [
-    "Apply on your home state’s scholarship portal. Your state sets the last date, and some have already closed.",
+    "Your home state runs this scheme and sets the last date.",
     "For government schools only."
    ],
    "docs": [
@@ -1500,7 +2668,176 @@
    },
    "find": [
     "yasasvi"
-   ]
+   ],
+   "byState": {
+    "Andaman and Nicobar Islands": [
+     {
+      "for": [
+       "OBC"
+      ],
+      "nsp": "PM YASASVI Pre Matric Scholarship Scheme For OBC Students (Class Ix And X)-Andaman And Nicobar (Welfare Based Scheme)",
+      "deadline": "2026-10-31",
+      "opened": "2026-07-03",
+      "fixBy": "2026-12-23",
+      "verifyBy": "2026-12-23",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "Assam": [
+     {
+      "for": [
+       "OBC"
+      ],
+      "nsp": "Pre Matric Scholarship To OBC Students (Class 9 And Class 10) -Assam (Welfare Based Scheme)",
+      "deadline": "2026-09-30",
+      "opened": "2026-06-01",
+      "fixBy": "2026-12-15",
+      "verifyBy": "2026-12-15",
+      "finalBy": "2027-01-30"
+     }
+    ],
+    "Chandigarh": [
+     {
+      "nsp": "PM YASASVI Pre Matric Scholarship Scheme For OBC,EBC,DNT Students (Class Ix And X)-Chandigarh (Welfare Based Scheme)",
+      "deadline": "2026-11-30",
+      "opened": "2026-06-01",
+      "fixBy": "2026-12-25",
+      "verifyBy": "2026-12-25",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "Dadra and Nagar Haveli and Daman and Diu": [
+     {
+      "for": [
+       "EBC"
+      ],
+      "nsp": "PM YASASVI Pre Matric Scholarship Scheme For EBC Students (Class Ix And X)-Dnhdd (Welfare Based Scheme)",
+      "deadline": "2026-12-30",
+      "opened": "2026-07-29",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-20"
+     },
+     {
+      "for": [
+       "OBC"
+      ],
+      "nsp": "PM YASASVI Pre Matric Scholarship Scheme For OBC Students (Class Ix And X)-Dnhdd (Welfare Based Scheme)",
+      "deadline": "2026-12-30",
+      "opened": "2026-07-29",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-20"
+     }
+    ],
+    "Delhi": [
+     {
+      "nsp": "PM YASASVI Pre Matric Scholarship Scheme For OBC EBC And DNT - Delhi (Welfare Based Scheme)",
+      "deadline": "2027-02-15",
+      "opened": "2026-08-21",
+      "fixBy": "2027-03-15",
+      "verifyBy": "2027-03-15",
+      "finalBy": "2027-03-31"
+     }
+    ],
+    "Himachal Pradesh": [
+     {
+      "nsp": "PM YASASVI Pre Matric Scholarship Scheme For OBC ,EBC And DNT Students (Class Ix And X)-Himachal Pradesh (Welfare Based Scheme)",
+      "deadline": "2026-12-24",
+      "opened": "2026-06-04",
+      "fixBy": "2026-12-28",
+      "verifyBy": "2026-12-28",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "Jammu and Kashmir": [
+     {
+      "nsp": "PM YASASVI Pre Matric Scholarship Scheme For OBC EBC And DNT - Jammu And Kashmir (Welfare Based Scheme)",
+      "deadline": "2026-10-31",
+      "opened": "2026-07-22",
+      "fixBy": "2026-11-15",
+      "verifyBy": "2026-11-15",
+      "finalBy": "2026-11-30"
+     }
+    ],
+    "Maharashtra": [
+     {
+      "nsp": "PM YASASVI Pre Matric Scholarship Scheme For OBC EBC And DNT - Maharashtra (Welfare Based Scheme)",
+      "deadline": "2027-01-31",
+      "opened": "2026-07-17",
+      "fixBy": "2027-02-15",
+      "verifyBy": "2027-02-15",
+      "finalBy": "2027-02-28"
+     }
+    ],
+    "Manipur": [
+     {
+      "for": [
+       "OBC"
+      ],
+      "nsp": "PM YASASVI Pre Matric Scholarship Scheme For OBC Students (Class Ix And X) Manipur (Welfare Based Scheme)",
+      "deadline": "2026-11-15",
+      "opened": "2026-06-02",
+      "fixBy": "2026-11-30",
+      "verifyBy": "2026-11-30",
+      "finalBy": "2026-12-24"
+     }
+    ],
+    "Odisha": [
+     {
+      "for": [
+       "OBC",
+       "EBC"
+      ],
+      "deadline": "2027-01-15",
+      "note": "In Odisha your parents give the papers to the school, and the head of the school applies for you.",
+      "checked": "2026-12-22"
+     }
+    ],
+    "Punjab": [
+     {
+      "nsp": "PM YASASVI Pre Matric Scholarship Scheme For OBC EBC DNT-Punjab (Welfare Based Scheme)",
+      "deadline": "2026-12-24",
+      "opened": "2026-06-01",
+      "fixBy": "2026-12-29",
+      "verifyBy": "2026-12-29",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "Sikkim": [
+     {
+      "nsp": "PM YASASVI Pre-Matric Scholarships For OBC,EBC,DNT Students-Sikkim (Welfare Based Scheme)",
+      "deadline": "2026-10-31",
+      "opened": "2026-06-01",
+      "fixBy": "2026-12-26",
+      "verifyBy": "2026-12-26",
+      "finalBy": "2027-01-01"
+     }
+    ],
+    "Tripura": [
+     {
+      "for": [
+       "OBC"
+      ],
+      "nsp": "Centrally Sponsored Scheme Of Pre Matric Scholarship For OBC Students - Tripura (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-06-08",
+      "fixBy": "2027-01-20",
+      "verifyBy": "2027-01-20",
+      "finalBy": "2027-02-25"
+     }
+    ],
+    "Uttarakhand": [
+     {
+      "nsp": "PM YASASVI Pre Matric Scholarship Scheme For OBC EBC And DNT -Uttarakhand (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-06-02",
+      "fixBy": "2026-12-31",
+      "verifyBy": "2026-12-31",
+      "finalBy": "2026-12-31"
+     }
+    ]
+   }
   },
   {
    "id": "obc-post-matric",
@@ -1533,7 +2870,7 @@
     "incomeMax": 250000
    },
    "notes": [
-    "Apply on your home state’s scholarship portal. Your state sets the last date, and some have already closed."
+    "Your home state runs this scheme and sets the last date."
    ],
    "docs": [
     "Aadhaar-linked bank account",
@@ -1551,7 +2888,225 @@
    },
    "find": [
     "yasasvi"
-   ]
+   ],
+   "byState": {
+    "Andaman and Nicobar Islands": [
+     {
+      "for": [
+       "EBC"
+      ],
+      "nsp": "Dr Ambedkar Post Matric Scholarship For Economically Backward Class Students-Andaman And Nicobar (Welfare Based Scheme)",
+      "soon": true
+     },
+     {
+      "for": [
+       "OBC"
+      ],
+      "nsp": "PM YASASVI Post Matric Scholarship Scheme For OBC Students - Andaman And Nicobar (Welfare Based Scheme)",
+      "deadline": "2026-10-31",
+      "opened": "2026-07-03",
+      "fixBy": "2026-12-23",
+      "verifyBy": "2026-12-23",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "Assam": [
+     {
+      "for": [
+       "OBC"
+      ],
+      "nsp": "Post Matric Scholarship To OBC Students - Assam (Welfare Based Scheme)",
+      "deadline": "2026-09-30",
+      "opened": "2026-06-01",
+      "fixBy": "2026-12-15",
+      "verifyBy": "2026-12-15",
+      "finalBy": "2027-01-30"
+     }
+    ],
+    "Chandigarh": [
+     {
+      "nsp": "PM YASASVI Post Matric Scholarship Scheme For OBC,EBC And DNT Students-Chandigarh (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-06-01",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-31"
+     }
+    ],
+    "Dadra and Nagar Haveli and Daman and Diu": [
+     {
+      "for": [
+       "EBC"
+      ],
+      "nsp": "PM YASASVI Post Matric Scholarship Scheme For EBC Students -Dnhdd (Welfare Based Scheme)",
+      "deadline": "2026-12-30",
+      "opened": "2026-07-29",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-20"
+     },
+     {
+      "for": [
+       "OBC"
+      ],
+      "nsp": "PM YASASVI Post Matric Scholarship Scheme For OBC Students-Dnhdd (Welfare Based Scheme)",
+      "deadline": "2026-12-30",
+      "opened": "2026-07-29",
+      "fixBy": "2027-01-15",
+      "verifyBy": "2027-01-15",
+      "finalBy": "2027-01-20"
+     }
+    ],
+    "Delhi": [
+     {
+      "nsp": "PM YASASVI Post Matric Scholarship Scheme For OBC EBC And DNT - Delhi (Welfare Based Scheme)",
+      "deadline": "2027-02-15",
+      "opened": "2026-08-21",
+      "fixBy": "2027-03-15",
+      "verifyBy": "2027-03-15",
+      "finalBy": "2027-03-31"
+     }
+    ],
+    "Haryana": [
+     {
+      "nsp": "PM YASASVI Post Matric Scholarship Scheme For OBC EBC And DNT - Haryana (Welfare Based Scheme)",
+      "deadline": "2027-01-31",
+      "opened": "2026-09-09",
+      "fixBy": "2027-02-10",
+      "verifyBy": "2027-02-10",
+      "finalBy": "2027-02-20"
+     }
+    ],
+    "Himachal Pradesh": [
+     {
+      "nsp": "PM YASASVI Post Matric Scholarship For OBC,EBC And DNT Students-Himachal Pradesh (Welfare Based Scheme)",
+      "deadline": "2026-12-24",
+      "opened": "2026-06-04",
+      "fixBy": "2026-12-28",
+      "verifyBy": "2026-12-28",
+      "finalBy": "2026-12-31"
+     }
+    ],
+    "Jammu and Kashmir": [
+     {
+      "nsp": "PM YASASVI Post Matric Scholarship Scheme For OBC EBC And DNT - Jammu And Kashmir (Welfare Based Scheme)",
+      "deadline": "2026-10-31",
+      "opened": "2026-07-22",
+      "fixBy": "2026-11-15",
+      "verifyBy": "2026-11-15",
+      "finalBy": "2026-11-30"
+     }
+    ],
+    "Karnataka": [
+     {
+      "for": [
+       "OBC"
+      ],
+      "deadline": "2026-12-31",
+      "checked": "2026-12-22"
+     }
+    ],
+    "Maharashtra": [
+     {
+      "nsp": "PM YASASVI Post Matric Scholarship Scheme For OBC EBC And DNT - Maharashtra (Welfare Based Scheme)",
+      "deadline": "2027-01-31",
+      "opened": "2026-07-17",
+      "fixBy": "2027-02-15",
+      "verifyBy": "2027-02-15",
+      "finalBy": "2027-02-28"
+     }
+    ],
+    "Manipur": [
+     {
+      "for": [
+       "OBC"
+      ],
+      "nsp": "PM YASASVI Post Matric Scholarship For OBC Students Manipur (Welfare Based Scheme)",
+      "deadline": "2026-11-15",
+      "opened": "2026-06-02",
+      "fixBy": "2026-11-30",
+      "verifyBy": "2026-11-30",
+      "finalBy": "2026-12-24"
+     }
+    ],
+    "Odisha": [
+     {
+      "for": [
+       "OBC",
+       "EBC"
+      ],
+      "deadline": "2026-12-31",
+      "checked": "2026-12-22"
+     }
+    ],
+    "Puducherry": [
+     {
+      "for": [
+       "OBC"
+      ],
+      "nsp": "Centrally Sponsored Scheme Of Post Matric Scholarship To OBC Studetnts -Puducherry (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-07-15",
+      "fixBy": "2027-01-08",
+      "verifyBy": "2027-01-08",
+      "finalBy": "2027-01-29"
+     }
+    ],
+    "Punjab": [
+     {
+      "nsp": "PM YASASVI Post Matric Scholarship Scheme For OBC EBC And DNT - Punjab (Welfare Based Scheme)",
+      "deadline": "2026-11-20",
+      "opened": "2026-07-15",
+      "fixBy": "2026-12-04",
+      "verifyBy": "2026-12-04",
+      "finalBy": "2026-12-21"
+     }
+    ],
+    "Sikkim": [
+     {
+      "nsp": "PM YASASVI Post Matric Scholarship For OBC,EBC And DNT Students-Sikkim (Welfare Based Scheme)",
+      "deadline": "2026-10-31",
+      "opened": "2026-06-01",
+      "fixBy": "2026-12-26",
+      "verifyBy": "2026-12-26",
+      "finalBy": "2027-01-01"
+     }
+    ],
+    "Tripura": [
+     {
+      "for": [
+       "EBC"
+      ],
+      "nsp": "Dr.Ambedkar Post Matric Scholarship For Economically Backward Classes (EBC) -Tripura (Welfare Based Scheme)",
+      "deadline": "2027-01-31",
+      "opened": "2026-12-01",
+      "fixBy": "2027-02-20",
+      "verifyBy": "2027-02-20",
+      "finalBy": "2027-03-10"
+     },
+     {
+      "for": [
+       "OBC"
+      ],
+      "nsp": "Postmatric Scholarship For OBC Students - Tripura (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-06-09",
+      "fixBy": "2027-01-20",
+      "verifyBy": "2027-01-20",
+      "finalBy": "2027-03-25"
+     }
+    ],
+    "Uttarakhand": [
+     {
+      "nsp": "PM YASASVI Post Matric Scholraship Scheme For OBC,EBC And DNT-Uttarakhand (Welfare Based Scheme)",
+      "deadline": "2026-12-31",
+      "opened": "2026-06-02",
+      "fixBy": "2026-12-31",
+      "verifyBy": "2026-12-31",
+      "finalBy": "2026-12-31"
+     }
+    ]
+   }
   }
  ]
 }

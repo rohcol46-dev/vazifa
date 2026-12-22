@@ -1,4 +1,4 @@
-// The two matchsticks: one burns down to a last date, one is struck to save.
+// The matchsticks: one burns down to a last date, one is struck to save, and small ones show how far a form has come.
 import { INK, toDOM } from './label.js';
 const n = v => Math.round(v * 10) / 10, WOOD = '#ffe2a3', RED = '#d8341c', SUN = '#ffc21a', CHAR = '#3b2c33';
 export const LIGHTS_AT = .62;
@@ -23,5 +23,14 @@ export function burnTree(days) {
 }
 export const matchTree = () => ['svg', { viewBox: '0 0 132 60', class: 'match', 'aria-hidden': 'true', xmlns: 'http://www.w3.org/2000/svg' }, flame(116, 36, .95),
   ['path', { d: 'M4 38H112V47H4Z', fill: WOOD }], ['path', { d: 'M4 38H112V47H4Z', fill: 'none', stroke: INK, 'stroke-width': 2, 'stroke-linejoin': 'round' }], ['path', { class: 'tip', d: 'M102 42.5a13 9.5 0 1 0 26 0a13 9.5 0 1 0 -26 0Z', fill: RED, stroke: INK, 'stroke-width': 2 }]];
+// A step that is done is a burnt match, the one under way is lit, and the ones to come are fresh.
+export function stepTree(state) {
+  const wood = y => [['path', { d: `M17.400 ${y}H22.600V60H17.400Z`, fill: WOOD, transform: 'translate(1 .8)' }], ['path', { d: `M17.400 ${y}H22.600V60H17.400Z`, fill: 'none', stroke: INK, 'stroke-width': 1.800, 'stroke-linejoin': 'round' }]];
+  const kids = state === 'later' ? [...wood(20), ['path', { d: 'M20 7a6.500 9 0 1 0 .01 0Z', fill: RED, stroke: INK, 'stroke-width': 1.800 }]]
+    : state === 'now' ? [...wood(32), ['path', { d: 'M17.400 32H22.600V37H17.400Z', fill: CHAR }], flame(20, 32, .72)]
+      : [...wood(49), ['path', { d: 'M20 49C19 40 26 36 22 28S11 22 12 13', fill: 'none', stroke: CHAR, 'stroke-width': 3.600, 'stroke-linecap': 'round' }], ['path', { d: 'M12 9a4 5 0 1 0 .01 0Z', fill: CHAR }]];
+  return ['svg', { viewBox: '0 0 40 62', class: 'step', 'aria-hidden': 'true', xmlns: 'http://www.w3.org/2000/svg' }, ...kids];
+}
+export const stepEl = state => toDOM(stepTree(state));
 export const burnEl = days => toDOM(burnTree(days));
 export const matchEl = () => toDOM(matchTree());

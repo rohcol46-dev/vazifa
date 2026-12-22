@@ -1124,7 +1124,7 @@
     ],
     "incomeMax": 300000,
     "incomeFree": {
-     "flag": "martyrWard",
+     "flags": ["martyrWard"],
      "text": "No limit for children of armed forces martyrs"
     }
    },
@@ -1380,7 +1380,7 @@
     ],
     "incomeMax": 250000,
     "incomeFree": {
-     "flag": "orphan",
+     "flags": ["orphan"],
      "text": "No limit for an orphan with a guardian"
     }
    },
@@ -1431,7 +1431,7 @@
     ],
     "incomeMax": 250000,
     "incomeFree": {
-     "flag": "orphan",
+     "flags": ["orphan"],
      "text": "No limit for an orphan with a guardian"
     }
    },

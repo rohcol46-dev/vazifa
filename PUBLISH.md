@@ -77,9 +77,9 @@ Without `gh`, make an empty repository on GitHub and upload to it. The first run
 
 ### What happens every day
 
-At about 7:10 in the morning in India, GitHub reads the last dates on the National Scholarship Portal, runs the tests and publishes the new dates. Rules and amounts are never changed automatically. Open the newest run in the Actions tab to see its summary. It lists:
+At about 7:10 in the morning in India, GitHub reads two lists on the National Scholarship Portal: the central schemes, and the last dates that states have set for theirs. Then it runs the tests and publishes the new dates. Rules and amounts are never changed automatically. Open the newest run in the Actions tab to see its summary. It lists:
 
-- last dates that changed
+- last dates that changed, for central schemes and for each state
 - schemes on the portal that Vazifa does not have yet
 - schemes whose rules document was replaced
 - listings a person has not read for 30 days
@@ -94,7 +94,7 @@ If the dates have not been read for more than ten days, the run fails on purpose
 
 GitHub [switches off scheduled jobs](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows) in public repositories that have had no activity for 60 days. If that happens, open the Actions tab, choose the workflow and press "Enable workflow".
 
-GitHub Pages is not meant for running an online business, and has a soft limit of 100 GB a month. A first visit to Vazifa needs roughly 0.1 MB, plus pictures the phone asks for when installing.
+GitHub Pages is not meant for running an online business, and has a soft limit of 100 GB a month. A first visit to Vazifa needs roughly 0.15 MB, plus pictures the phone asks for when installing.
 
 ## The app on Cloudflare Pages instead
 
@@ -123,18 +123,19 @@ Until then, anyone can still download the form filler from the app's About page 
 - **Translations.** A machine wrote the note for parents in eight languages. Ask someone who reads each one to check it, in `public/lib/parents.js`. Until then the app tells people so.
 - **Reports.** "Report a mistake" opens your repository's issues page, and people need a GitHub account to write there. To use an online form instead, put its address after `REPORT_URL:` in `.github/workflows/publish.yml`.
 - **Licence.** There is none yet, so people can look at the code but have no permission to reuse it. [Choose a License](https://choosealicense.com/) explains the options. The fonts have their own licence in `public/fonts/OFL.txt`, which has to stay with them.
-- **The list.** 24 of the 32 scholarships close on 31 December 2026, so the app shows far fewer matches in January. Most open again later in the year.
+- **The list.** 24 of its 40 scholarships close on 31 December 2026, so many students see fewer matches in January. Most open again later in the year.
 - **The name.** "Vazifa" means scholarship in Hindi and Urdu. "Wazifa" is also the word for a daily Islamic recitation.
 - **Permission.** The National Scholarship Portal [asks for permission and credit](https://scholarships.gov.in/copyright-policy) when its content is reproduced. Vazifa lists facts in its own words and credits every source. Asking is still the safer choice, and there is a message you can use below. This is not legal advice.
 
-> Hello. I run Vazifa, a free app that helps students in India find scholarships they can apply for. It has no adverts, no accounts and no fees. It lists the names, last dates and main rules of schemes on your website, in its own words, credits you and links to your official pages. Once a day it reads your public list of schemes to keep the last dates right. May I continue to do this? If anything should be shown differently, I will change it. Thank you.
+> Hello. I run Vazifa, a free app that helps students in India find scholarships they can apply for. It has no adverts, no accounts and no fees. It lists the names, last dates and main rules of schemes on your website, in its own words, credits you and links to your official pages. Once a day it reads your two public lists, of central schemes and of schemes that states run, to keep the last dates right. May I continue to do this? If anything should be shown differently, I will change it. Thank you.
 
 ## Keeping the list right
 
-Every scholarship is a record in `public/data/scholarships.json`. Of the 32, 21 come from the National Scholarship Portal and get their last dates automatically. The other 11 are checked by hand.
+Every scholarship is a record in `public/data/scholarships.json`. Of the 40, 21 come from the National Scholarship Portal and get their last dates automatically. Another 6 are run by the states, and the portal gives the dates of most states that use it. The other 13 are checked by hand, and so are the dates of Karnataka and Odisha.
 
 - **To check one,** open its `url` and `guideline`, compare every rule and date, fix what changed, and set `checked` to today's date.
 - **To add one,** copy a similar record and change it. Use the provider's own page, write the facts in your own words and link to that page. Do not copy from other listing sites: [Vidyasaarathi](https://www.vidyasaarathi.co.in/Vidyasaarathi/TermsOfUse) and [Buddy4Study](https://www.buddy4study.com/terms-and-conditions) do not allow it.
+- **Its picture for WhatsApp** goes in `public/share`, named after the `id` of the record, 800 by 420. Without one, shared links show the general picture.
 - **Then run the tests.** They say which field is missing or misspelt:
 
 ```powershell

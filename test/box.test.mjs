@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { QUESTIONS, questionsFor, stillLit } from '../public/lib/box.js';
+import { QUESTIONS, questionsFor, stillLit, countText } from '../public/lib/box.js';
 import { burnt, strikeAt, LIGHTS_AT } from '../public/lib/stick.js';
 import { rank, LEVELS, CATEGORIES, GENDERS } from '../public/lib/match.js';
 const { scholarships: all } = JSON.parse(readFileSync(new URL('./fixtures/list.json', import.meta.url))), TODAY = '2026-12-22';
@@ -32,3 +32,7 @@ test('the quiz asks about disability, so nobody is told that a scholarship for s
   for (const level of Object.keys(LEVELS)) for (const category of CATEGORIES) for (const gender of Object.keys(GENDERS)) for (const r of rank(all, { level, category, gender, year: 1, course: 'engineering', state: 'Karnataka', income: 200000, flags: [] }, TODAY))
     for (const c of r.m.checks) if (c.result === 'unknown') assert.match(c.key, /^(marks|school|age)/, `${r.s.id} asks for ${c.label}`);
 });
+test('only students who could use it are asked about an offer from abroad', () => {
+  const asks = p => questionsFor(p).at(-1).options(p).some(([k]) => k === 'abroadOffer'); assert.equal(asks({ level: 'pg', state: 'Odisha', category: 'SC' }), true); assert.equal(asks({ level: 'class9', state: 'Odisha', category: 'SC' }), false); assert.equal(asks({ level: 'pg', state: 'Odisha', category: 'General' }), false); assert.equal(asks({ level: 'pg', state: 'Goa', category: 'SC' }), false);
+});
+test('the count of questions is only shown once we know how many there are', () => { assert.equal(countText({}, 0), 'Question 1'); assert.equal(countText({ level: 'ug' }, 1), 'Question 2 of 8'); assert.equal(countText({ level: 'class10' }, 1), 'Question 2 of 6'); });

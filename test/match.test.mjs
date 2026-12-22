@@ -1,4 +1,5 @@
 import { test } from 'node:test';
+import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { evaluate, rank, meritConflict, todayInIndia, moneyText, whenText } from '../public/lib/match.js';
 
@@ -149,7 +150,19 @@ test('a disability is answered with one tick, and an exact percentage counts for
   assert.equal(evaluate(any, { ...man, flags: [] }, TODAY).status, 'no'); assert.equal(evaluate(any, { ...man, flags: ['disability'] }, TODAY).status, 'eligible');
 });
 test('an income limit that some students are let off is left open for them, not failed', () => {
-  const s = sch({ incomeMax: 250000, incomeFree: { flag: 'orphan', text: 'No limit for an orphan with a guardian' } }), at = p => evaluate(s, { ...girlBtech, ...p }, TODAY);
+  const s = sch({ incomeMax: 250000, incomeFree: { flags: ['orphan'], text: 'No limit for an orphan with a guardian' } }), at = p => evaluate(s, { ...girlBtech, ...p }, TODAY);
   assert.equal(at({ income: 400000 }).status, 'no'); assert.equal(at({ income: 400000, flags: ['orphan'] }).status, 'check'); assert.equal(at({ income: 200000, flags: ['orphan'] }).status, 'eligible');
   assert.equal(at({}).checks[0].detail, 'Up to ₹2,50,000 a year. No limit for an orphan with a guardian');
+});
+test('an income limit can be lifted for more than one reason, and stays open until we have asked', () => {
+  const s = sch({ incomeMax: 120000, incomeFree: { flags: ['orphan', 'disability'], text: 'No limit for some' } }), at = p => evaluate(s, { ...girlBtech, income: 900000, disability: null, ...p }, TODAY).status;
+  assert.equal(at({ flags: [] }), 'no'); assert.equal(at({ flags: ['orphan'] }), 'check'); assert.equal(at({ flags: ['disability'] }), 'check'); assert.equal(at({ flags: [], disability: 40 }), 'check'); assert.equal(at({ flags: [], disability: 39 }), 'no'); assert.equal(at({ flags: null }), 'check', 'nobody is ruled out before the question is asked');
+});
+test('where the rule about schools has exceptions, a private or aided school is a question and not a no', () => {
+  const s = sch({ school: ['government'], schoolMaybe: 'Tamil medium in an aided school also counts' }), c = school => evaluate(s, { ...girlBtech, school }, TODAY).checks[0]; assert.equal(c('government').result, 'pass'); assert.equal(c('other').result, 'unknown'); assert.match(c('other').detail, /Tamil medium/); assert.equal(c(undefined).result, 'unknown');
+});
+test('a rule that no question covers is left for the student to check, and never called a pass', () => {
+  const s = sch({ levels: ['ug'], only: { label: 'Your institute', text: 'For CA students only' } }), m = evaluate(s, girlBtech, TODAY), c = m.checks.find(x => x.key === 'only');
+  assert.equal(m.status, 'check'); assert.deepEqual([c.result, c.read, c.label, c.detail], ['unknown', true, 'Your institute', 'For CA students only']); assert.deepEqual([m.passed, m.total], [1, 2]);
+  const ca = JSON.parse(readFileSync(new URL('../public/data/scholarships.json', import.meta.url), 'utf8')).scholarships.find(x => x.id === 'icai-ca'); assert.equal(evaluate(ca, { level: 'professional', income: 100000, flags: [] }, TODAY).status, 'check', 'Vazifa does not ask whether someone does CA, CS or CMA');
 });

@@ -1,4 +1,4 @@
-import { h, put, btn, go, out, link, panel, fold, toast, icon, copy, share, whatsapp, dateText, redraw } from '../lib/ui.js';
+import { h, put, btn, go, out, link, panel, fold, toast, icon, copy, share, whatsapp, dateText, redraw, reveal } from '../lib/ui.js';
 import { daysBetween } from '../lib/match.js';
 import { ctx, S, commit, keep, drop, look, byId, today } from '../lib/ctx.js';
 import { STORY, checkDraft, outline, cliches } from '../lib/essay.js';
@@ -7,6 +7,7 @@ import { LANGS, noteFor, spoken, pickVoice, langFor } from '../lib/parents.js';
 import { linkFor } from '../lib/states.js';
 import { reportLink } from '../lib/forms.js';
 import { label, when, fits } from './matches.js';
+import { progress, preview, again } from './after.js';
 
 const WORD = { pass: 'Yes', fail: 'No', unknown: 'Not answered' }, MARK = { pass: 'yes', fail: 'no', unknown: 'ask' };
 export const ticks = (docs, changed) => h('div', {}, docs.map(d => h('label', { className: 'tick' }, h('input', { type: 'checkbox', checked: d.have, onchange: e => { S().have = e.target.checked ? [...new Set([...S().have, d.name])] : S().have.filter(x => x !== d.name); commit(); changed?.(); } }), h('span', {}, d.name, d.count > 1 ? h('small', {}, `Needed for ${d.count}`) : null))));
@@ -14,27 +15,33 @@ export const ticks = (docs, changed) => h('div', {}, docs.map(d => h('label', { 
 export function detail(view, id) {
   const s = byId(id); if (!s) return put(view, h('h1', {}, 'Not in the list any more'), h('p', { className: 'lead' }, 'This scholarship has been taken off the list. It may have closed.'), h('div', { className: 'row' }, go('See my matches', '#matches', 'main')));
   const m = look(s), to = linkFor(s, S().profile), known = S().profile.level, acts = h('div', { className: 'acts' }), write = writer(s, () => redraw(drawActs));
-  const page = ctx.config.ai ? s.url : location.href; document.title = `${s.short} | Vazifa`;
+  // The page made for sharing shows this scholarship in WhatsApp, with its own picture.
+  const page = ctx.config.ai ? s.url : ctx.config.pages ? new URL(`s/${s.id}.html`, location.href).href : location.href; document.title = `${s.short} | Vazifa`;
   const sharing = btn('Share', () => share({ title: s.name, text: `${s.name}. ${s.amountText}.`, url: page })), official = out('Open the official page', to.url, 'main');
   // Only these buttons change when you save, so whatever you are typing further down stays as it is.
+  const sent = h('div'), before = preview(s), draw = () => { drawActs(); drawSteps(); }, taken = back => ({ text: 'Undo', run: () => { back(); if (acts.isConnected) { draw(); write.kept(); } else ctx.render(true); } });
   function drawActs() {
     const mine = S().saved[s.id], off = () => {
       const n = mine.drafts.length; if (n && !confirm(`This also deletes the ${n === 1 ? 'answer' : `${n} answers`} you saved for it. Take it off My list?`)) return;
-      const back = drop(s.id); redraw(drawActs); write.kept(); toast(`${s.short} taken off My list`, { text: 'Undo', run: () => { back(); if (acts.isConnected) { drawActs(); write.kept(); } else ctx.render(true); } });
+      const back = drop(s.id); redraw(draw); write.kept(); toast(`${s.short} taken off My list`, taken(back));
     };
-    put(acts, mine ? btn('Take off My list', off, '', { 'data-k': 'keep' }) : btn('Save', () => { keep(s); toast(`${s.short} saved to My list`); redraw(drawActs); }, '', { 'data-k': 'keep' }), sharing, official);
+    const apply = () => { mine.status = 'applied'; commit(); draw(); toast(`${s.short} marked as applied`, taken(() => { mine.status = 'todo'; commit(); })); reveal(sent.querySelector('h2')); };
+    put(acts, !mine ? btn('Save', () => { keep(s); toast(`${s.short} saved to My list`); redraw(draw); }, '', { 'data-k': 'keep' }) : mine.status === 'todo' ? btn('I have applied', apply, '', { 'data-k': 'keep' }) : null, sharing, official, mine ? btn('Take off My list', off, 'plain') : null);
   }
-  drawActs();
+  // The steps come first once the form is sent. Until then they wait, folded, with the other help.
+  function drawSteps() { const mine = S().saved[s.id], on = !!mine && mine.status !== 'todo'; sent.hidden = !on; before.hidden = on; put(sent, on ? progress(s, () => redraw(draw)) : null); if (on) sent.querySelector('h2').tabIndex = -1; }
+  draw();
   put(view,
     h('p', {}, h('a', { href: '#matches', onclick: e => { if (history.state?.k > 1) { e.preventDefault(); history.back(); } } }, 'Back')),
     h('div', { className: 'deck' }, h('div', { className: 'boxtop' }, label(s)),
-      h('div', { className: 'panel stack' }, h('div', {}, h('h1', { className: 'plain-title' }, s.name), h('p', { className: 'soft' }, s.provider)), h('p', { className: 'pay' }, s.amountText), when(s, m), m.status === 'closed' ? h('p', {}, 'It may open again next year. Save it so you can find it quickly.') : null, known ? m.status === 'no' ? h('p', { className: 'fits' }, icon('no'), h('span', {}, 'You do not meet every rule. See which one below.')) : fits(m) : null,
+      h('div', { className: 'panel stack' }, h('div', {}, h('h1', { className: 'plain-title' }, s.name), h('p', { className: 'soft' }, s.provider)), h('p', { className: 'pay' }, s.amountText), when(s, m), m.status === 'closed' ? again(s) || h('p', {}, 'It may open again next year. Save it so you can find it quickly.') : null, known ? m.status === 'no' ? h('p', { className: 'fits' }, icon('no'), h('span', {}, 'You do not meet every rule. See which one below.')) : fits(m) : null,
         acts,
         h('p', { className: 'soft small' }, `Goes to ${to.name}, ${new URL(to.url).hostname}`))),
-    h('div', { className: 'split' }, h('div', { className: 'stack wide-gap' }, panel('How you match', known ? null : h('p', {}, link('Answer the quick questions', '#start'), ' to see how you match.'), h('ul', { className: 'checks' }, m.checks.map(c => h('li', { className: c.result }, h('i', { role: 'img', ariaLabel: WORD[c.result] }, icon(MARK[c.result])), h('div', {}, h('strong', {}, c.label), h('span', { className: 'soft' }, c.detail))))), known && m.checks.some(c => c.result === 'unknown') ? h('p', {}, link('Answer the missing questions', '#profile')) : null),
+    sent,
+    h('div', { className: 'split' }, h('div', { className: 'stack wide-gap' }, panel('How you match', known ? null : h('p', {}, link('Answer the quick questions', '#start'), ' to see how you match.'), h('ul', { className: 'checks' }, m.checks.map(c => h('li', { className: c.result }, h('i', { role: 'img', ariaLabel: c.read ? 'Check this yourself' : WORD[c.result] }, icon(MARK[c.result])), h('div', {}, h('strong', {}, c.label), h('span', { className: 'soft' }, c.detail))))), known && m.checks.some(c => c.result === 'unknown' && !c.read) ? h('p', {}, link('Answer the missing questions', '#profile')) : null),
     s.notes.length || s.guideline ? panel('Check these yourself', h('ul', { className: 'dots' }, s.notes.map(n => h('li', {}, n))), s.guideline ? h('p', {}, link('Read the official rules', s.guideline)) : null) : null),
     h('div', { className: 'stack wide-gap' }, fold('Papers to keep ready', `${s.docs.length} usually asked for`, h('p', { className: 'soft' }, 'The official page has the final list. Tick what you already have.'), ticks(s.docs.map(name => ({ name, have: S().have.includes(name) })))),
-    write.el, family(s),
+    before, write.el, family(s),
     fold('Fill in the form', 'Copy your details, or print them', h('p', {}, 'Your form sheet has every detail laid out the way forms ask for it. Tap to copy, or print it for a cyber café.'), h('div', { className: 'row' }, go('Open my form sheet', '#sheet'))))),
     h('p', { className: daysBetween(s.checked, today()) > 30 && daysBetween(ctx.updated, today()) <= 14 ? 'notice' : 'small' }, `We last checked this on ${dateText(s.checked)}. Dates and rules can change, so trust the official page. `, ctx.config.report ? link('Report a mistake', reportLink(ctx.config.report, `Mistake in ${s.id}`)) : null));
 }
@@ -108,7 +115,7 @@ function writer(s, changed) {
   }
   const told = STORY.filter(([k]) => S().profile.story?.[k]).length; area.append(waiting, text, report, h('div', { className: 'row' }, save, btn('Copy', () => copy(text.value))));
   const el = fold('Write an answer', 'For the “why do you need this” question',
-    told < 3 ? h('p', { className: 'tip' }, 'An answer is only as good as your story. ', link(`Tell us ${told ? 'the rest of it' : 'yours'}`, '#profile'), ' first. It takes a few minutes.') : null, h('label', {}, 'Question on the form', q), h('div', { className: 'two' }, h('label', {}, 'Length', n), h('label', {}, 'Language', lang)), about, bar, area, list);
+    told < 3 ? h('p', { className: 'tip' }, 'An answer is only as good as your story. ', link(`Tell us ${told ? 'the rest of it' : 'yours'}`, '#profile/story'), ' first. It takes a few minutes.') : null, h('label', {}, 'Question on the form', q), h('div', { className: 'two' }, h('label', {}, 'Length', n), h('label', {}, 'Language', lang)), about, bar, area, list);
   el.classList.add('writer'); kept(); waiting.hidden = true; const left = S().unsaved?.[s.id]; if (left) { q.value = left.q; show(left.text); waiting.hidden = false; el.open = true; }
   return { el, kept };
 }

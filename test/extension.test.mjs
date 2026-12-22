@@ -19,3 +19,4 @@ test('the store listing text is short enough, and every file the popup needs is 
   for (const f of [...readFileSync(at('popup.html'), 'utf8').matchAll(/(?:href|src)="([^"]+)"/g)].map(x => x[1])) assert.ok(readFileSync(at(f)).length, f);
   for (const f of [...readFileSync(at('popup.js'), 'utf8').matchAll(/'([\w./-]+\.js)'/g)].map(x => x[1])) assert.ok(readFileSync(at(f)).length, f);
 });
+test('a guessed income is not typed into a form', () => { const p = x => pick(store({ profile: { name: 'A', income: 300000, ...x } })).profile; assert.ok(!('income' in p({ incomeGuess: true }))); assert.equal(p({}).income, 300000); });

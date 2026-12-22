@@ -92,6 +92,13 @@
       "label": "Check whether a scholarship message is a scam"
     },
     {
+      "src": "screenshots/phone-after.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "See what still has to happen after you apply"
+    },
+    {
       "src": "screenshots/desk-open.png",
       "sizes": "1280x800",
       "type": "image/png",

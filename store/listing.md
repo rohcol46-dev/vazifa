@@ -64,7 +64,7 @@ The student's details stay in the browser and nobody receives them. Choosing "Pe
 
 > No account is needed.
 >
-> 1. Open https://rohcol46-dev.github.io/vazifa/#profile. Choose a class and type a name under "For filling in forms".
+> 1. Open https://rohcol46-dev.github.io/vazifa/#profile/form and type a name.
 > 2. Press the Vazifa icon in the toolbar and choose "Copy my details".
 > 3. Open https://rohcol46-dev.github.io/vazifa/practice.html. Press the icon again and choose "Fill this page".
 >

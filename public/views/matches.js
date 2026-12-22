@@ -1,12 +1,16 @@
-import { h, put, btn, go, link, toast, calm, icon, dateText, redraw } from '../lib/ui.js';
+import { h, put, btn, go, link, panel, toast, calm, icon, dateText, redraw, reveal, $ } from '../lib/ui.js';
 import { ctx, S, keep, drop, skip, unskip, undo, today } from '../lib/ctx.js';
+import { others, who } from '../lib/store.js';
 import { rank, missed, whenText, LEVELS } from '../lib/match.js';
+import { tally } from '../lib/why.js';
 import { labelTree, toDOM } from '../lib/label.js';
 import { burnEl, matchEl, strikeAt, LIGHTS_AT } from '../lib/stick.js';
 import { portalFor } from '../lib/states.js';
 
 let mode = 'one', by = 'deadline';
 const late = m => m.daysLeft !== null && m.daysLeft <= 3 && !m.opensIn;
+// Only shown when this device holds more than one student, so nobody reads somebody else’s matches by mistake.
+export const whose = () => others().length ? h('p', {}, 'For ', h('strong', {}, who(S())), '. ', h('a', { href: '#profile/students', onclick: e => { const here = $('#students'); if (here && location.hash === e.currentTarget.hash) { e.preventDefault(); reveal(here); } } }, 'Change student')) : null;
 export const label = s => h('div', { className: 'art' }, toDOM(labelTree(s)));
 export const when = (s, m, line = true) => h('div', { className: 'when' }, burnEl(m.opensIn ? null : m.daysLeft), h('p', {}, h('strong', { className: late(m) ? 'alarm' : '' }, whenText(s, m)), line && s.deadline ? h('span', { className: 'soft' }, s.opens && m.opensIn ? `${dateText(s.opens)} to ${dateText(s.deadline)}` : `Last date ${dateText(s.deadline)}`) : null));
 export function fits(m) {
@@ -44,13 +48,14 @@ export function matches(view) {
   const p = S().profile, found = rank(ctx.all, p, today(), by), sure = found.filter(r => r.m.status === 'eligible').length, aside = found.filter(r => S().skipped.includes(r.s.id)), queue = found.filter(r => !S().saved[r.s.id] && !S().skipped.includes(r.s.id)), again = () => redraw(() => matches(view));
   const pick = (v, t) => h('button', { type: 'button', 'data-k': `look-${v}`, ariaPressed: String(mode === v), onclick: () => { mode = v; again(); } }, t), portal = portalFor(p.state, p.category), closed = missed(ctx.all, p, today());
   const more = h('div', { className: 'more' },
-    h('div', { className: 'panel stack' }, h('h2', {}, p.state && portal.own ? `${p.state} has its own scholarships` : 'Your state may have its own scholarships'), h('p', {}, portal.own ? 'Vazifa does not list schemes that only one state runs. Look on the state’s own website too.' : 'We could not find a state scholarship website for your answers. Ask your school or college office, and look on the national portal.'), h('p', {}, link(portal.name, portal.url))),
-    h('div', { className: 'panel stack' }, h('h2', {}, 'What opens next'), h('p', {}, 'See which scholarships open when you move to your next class or course.'), h('p', {}, link('Plan ahead', '#ahead'))));
+    panel(p.state && portal.own ? `${p.state} has its own scholarships` : 'Your state may have its own scholarships', h('p', {}, portal.own ? 'Vazifa lists only a few of the schemes that a single state runs. Look on the state’s own website too.' : 'We could not find a state scholarship website for your answers. Ask your school or college office, and look on the national portal.'), h('p', {}, link(portal.name, portal.url))),
+    found.length < ctx.all.length ? panel('The ones that dropped out', h('p', {}, `Vazifa knows ${ctx.all.length} scholarships. See the others too, each with the rule that stopped it.`), h('p', {}, link('See every scholarship', '#all'))) : null,
+    panel('What opens next', h('p', {}, 'See which scholarships open when you move to your next class or course.'), h('p', {}, link('Plan ahead', '#ahead'))));
   put(view, h('div', { className: 'stack head' }, h('h1', {}, found.length ? `${found.length} ${found.length === 1 ? 'fits' : 'fit'} you` : 'Nothing fits right now'),
     h('p', { className: 'lead' }, found.length ? `${sure === found.length ? 'You pass every check we can make.' : sure ? `You pass every check for ${sure}. The other ${found.length - sure} ${found.length - sure === 1 ? 'needs' : 'need'} an answer from you.` : 'Each one needs an answer from you.'}`
-      : `We checked ${ctx.all.length} scholarships. None is open to a ${p.category && p.category !== 'General' ? `${p.category} ` : ''}student in ${LEVELS[p.level]} with your answers.${closed.length ? ' Some that fit you have closed for this year. They are below.' : ' Your state may still have one.'}`)),
-    found.length ? h('div', { className: 'row spread tools' }, h('div', { className: 'seg', role: 'group', ariaLabel: 'How to look' }, pick('one', 'One by one'), pick('all', 'All')), h('label', { className: 'row' }, h('span', { className: 'sortword' }, 'Sort by'), h('select', { 'data-k': 'sort', onchange: e => { by = e.target.value; again(); } }, h('option', { value: 'deadline', selected: by === 'deadline' }, 'Closing first'), h('option', { value: 'amount', selected: by === 'amount' }, 'Biggest first')))) : h('div', { className: 'row' }, go('Check my answers', '#profile', 'main')),
-    !found.length ? '' : mode === 'all' ? h('div', { className: 'tiles' }, found.map(r => tile(r.s, r.m, S().saved[r.s.id] ? 'In My list' : S().skipped.includes(r.s.id) ? 'Put aside' : null)))
+      : `We checked ${ctx.all.length} scholarships. None is open to a ${p.category && p.category !== 'General' ? `${p.category} ` : ''}student in ${LEVELS[p.level]} with your answers.${closed.length ? ' Some that fit you have closed for this year. They are below.' : ' Your state may still have one.'}`), whose()),
+    found.length ? h('div', { className: 'row spread tools' }, h('div', { className: 'seg', role: 'group', ariaLabel: 'How to look' }, pick('one', 'One by one'), pick('all', 'All')), h('label', { className: 'row' }, h('span', { className: 'sortword' }, 'Sort by'), h('select', { 'data-k': 'sort', onchange: e => { by = e.target.value; again(); } }, h('option', { value: 'deadline', selected: by === 'deadline' }, 'Closing first'), h('option', { value: 'amount', selected: by === 'amount' }, 'Biggest first')))) : h('div', { className: 'row' }, go('Check my answers', '#profile', 'main'), go('See every scholarship', '#all')),
+    !found.length ? panel('Why they dropped out', h('ul', { className: 'dots' }, tally(ctx.all, p, today()).slice(0, 5).map(t => h('li', {}, t.text)))) : mode === 'all' ? h('div', { className: 'tiles' }, found.map(r => tile(r.s, r.m, S().saved[r.s.id] ? 'In My list' : S().skipped.includes(r.s.id) ? 'Put aside' : null)))
       : queue.length ? deck(queue[0], queue.length, again) : h('div', { className: 'panel stack' }, h('h2', { tabIndex: -1, 'data-k': 'first' }, 'You have looked at them all'), h('p', {}, `${found.filter(r => S().saved[r.s.id]).length} saved. Next, get your papers together and start applying.`), h('div', { className: 'row' }, go('Open My list', '#list', 'main'))),
     aside.length && mode === 'one' ? h('div', { className: 'row' }, btn(`Bring back ${aside.length} put aside`, () => { unskip(); again(); }, 'plain')) : '',
     closed.length ? h('section', { className: 'stack wide-gap' }, h('div', { className: 'stack' }, h('h2', { className: 'big-title' }, 'Closed for this year'), h('p', { className: 'lead' }, 'These fit your answers, but the last date has passed. Many run every year, so you can get your papers ready now.')), h('div', { className: 'tiles' }, closed.map(r => tile(r.s, null, `Last date was ${dateText(r.s.deadline)}`)))) : '', more);

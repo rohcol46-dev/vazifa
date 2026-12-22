@@ -35,8 +35,8 @@ test('one next step: with three days or less left, apply now', () => {
 test('one next step: an unanswered question comes before the remaining papers', () => {
   const r = nextStep({ list: [item('nsp-csss', 'todo', { income: null })], have: ['Income certificate'] }); assert.equal(r.kind, 'answer');
 });
-test('one next step: papers ready means apply; everything applied means look for more; an empty list says so', () => {
-  const s = by('nsp-csss'); assert.equal(nextStep({ list: [item('nsp-csss')], have: s.docs }).kind, 'apply'); assert.equal(nextStep({ list: [item('nsp-csss', 'applied')], have: [] }).kind, 'done'); assert.equal(nextStep({ list: [], have: [] }).kind, 'find');
+test('one next step: papers ready means apply; a form sent on the portal still has to be verified; elsewhere, look for more; an empty list says so', () => {
+  const s = by('nsp-csss'); assert.equal(nextStep({ list: [item('nsp-csss')], have: s.docs }).kind, 'apply'); assert.equal(nextStep({ list: [item('nsp-csss', 'applied')], have: [] }).kind, 'verify'); assert.equal(nextStep({ list: [item('federal-hormis', 'applied')], have: [] }).kind, 'done'); assert.equal(nextStep({ list: [], have: [] }).kind, 'find');
 });
 test('one next step: a round that is not open yet is not something to apply to today', () => {
   const r = nextStep({ list: [item('apf-girls')], have: by('apf-girls').docs }); assert.equal(r.kind, 'register'); assert.match(r.text, /10 January 2027/);
@@ -99,4 +99,7 @@ test('the text to paste into another AI has the rules, the question and no name 
 test('the form sheet leaves a line for a disability that was ticked, and never makes up the percentage', () => {
   const line = p => sheetRows(p).flatMap(g => g.rows).find(r => r.label === 'Disability');
   assert.equal(line({ flags: [] }), undefined); assert.equal(line({}), undefined); assert.equal(line({ flags: ['disability'] }).value, null); assert.equal(line({ flags: ['disability'], disability: 55 }).value, '55%');
+});
+test('a guessed income is never printed on the form sheet as if it were exact', () => {
+  const rows = p => sheetRows(p).flatMap(g => g.rows).find(r => /income/i.test(r.label)); assert.equal(rows({ income: 300000, incomeGuess: true }).value, null); assert.match(rows({ income: 300000, incomeGuess: true }).label, /certificate/i); assert.equal(rows({ income: 312500 }).copy, '312500'); assert.doesNotMatch(sheetText({ income: 300000, incomeGuess: true }), /3,00,000/);
 });

@@ -1,4 +1,5 @@
 // Matching rules. A check can pass, fail or be "unknown" (we lack the answer); unknown is never treated as a pass.
+import { forStudent } from './states.js';
 export const LEVELS = { class9: 'Class 9', class10: 'Class 10', class11: 'Class 11', class12: 'Class 12', iti: 'ITI', diploma: 'Diploma / Polytechnic', ug: 'Degree (UG)', pg: 'Postgraduate (PG)', phd: 'PhD', professional: 'CA / CS / CMA' };
 export const COURSES = { science: 'Science', commerce: 'Commerce', arts: 'Arts / Humanities', engineering: 'Engineering (BE / BTech / MTech)', computer: 'Computer applications / IT (BCA, MCA)', mbbs: 'MBBS', dental: 'Dental (BDS)', nursing: 'Nursing', pharmacy: 'Pharmacy', ayush: 'Ayurveda / Homeopathy / Unani', alliedhealth: 'Physiotherapy / allied health', agriculture: 'Agriculture', veterinary: 'Veterinary', law: 'Law', architecture: 'Architecture / Planning', design: 'Design / Fine arts', management: 'Management (BBA, MBA)', hotel: 'Hotel management', education: 'Teaching (BEd, DEd)', socialwork: 'Social work', journalism: 'Journalism / Media', cacs: 'CA / CS / CMA', trade: 'Technical trade (ITI)', other: 'Something else' };
 export const STATES = ['Andaman and Nicobar Islands', 'Andhra Pradesh', 'Arunachal Pradesh', 'Assam', 'Bihar', 'Chandigarh', 'Chhattisgarh', 'Dadra and Nagar Haveli and Daman and Diu', 'Delhi', 'Goa', 'Gujarat', 'Haryana', 'Himachal Pradesh', 'Jammu and Kashmir', 'Jharkhand', 'Karnataka', 'Kerala', 'Ladakh', 'Lakshadweep', 'Madhya Pradesh', 'Maharashtra', 'Manipur', 'Meghalaya', 'Mizoram', 'Nagaland', 'Odisha', 'Puducherry', 'Punjab', 'Rajasthan', 'Sikkim', 'Tamil Nadu', 'Telangana', 'Tripura', 'Uttar Pradesh', 'Uttarakhand', 'West Bengal'];
@@ -15,6 +16,7 @@ export const FLAGS = {
   railwayWard: 'My parent serves or served in the Railway Protection Force (RPF or RPSF)',
   labourWard: 'My parent is a beedi, cinema or mine worker',
   nmmsExam: 'I passed my state’s NMMS exam in Class 8',
+  abroadOffer: 'I have an offer from a university abroad',
 };
 export const SCHOOLS = { government: 'Both in a government school or college', other: 'One or both in a private or aided school' };
 export const YEARS = { iti: 2, diploma: 3, ug: 5, pg: 3, phd: 5 };
@@ -40,12 +42,14 @@ function previousMarks(p) {
 const qualifyingMarks = p => p.level === 'pg' ? p.marksPrev : ['diploma', 'iti', 'class11', 'class12'].includes(p.level) ? p.marks10 : p.marks12;
 
 // today = null leaves dates out of it, for planning ahead.
-export function evaluate(s, p, today = todayInIndia()) {
-  const r = s.rules, flags = p.flags || [], checks = [];
+export function evaluate(any, p, today = todayInIndia()) {
+  const s = forStudent(any, p), r = s.rules, flags = p.flags || [], checks = [];
   // The quiz asks with one tick. A percentage typed in the profile is more exact, so it wins.
   const disability = !blank(p.disability) ? p.disability : !p.flags ? null : flags.includes('disability') ? 40 : 0;
-  const add = (key, label, result, detail) => checks.push({ key, label, result, detail });
+  // "read" marks a check that only the student can settle, by reading the rule. There is no answer missing.
+  const add = (key, label, result, detail, read = false) => checks.push({ key, label, result, detail, ...(read && { read }) });
   if (r.levels) add('level', 'Class or course level', inList(p.level, r.levels), `For ${list(r.levels, LEVELS)}`);
+  if (r.only) add('only', r.only.label, 'unknown', r.only.text, true);
   if (r.years) {
     const lateral = r.lateral && p.year === 2 && flags.includes('lateral');
     add('year', 'Year of study', lateral ? 'pass' : inList(p.year, r.years), `For year ${r.years.join(' or ')}${r.lateral ? ', or year 2 if you joined by lateral entry' : ''}`);
@@ -56,8 +60,8 @@ export function evaluate(s, p, today = todayInIndia()) {
   if (r.states) add('state', 'State', inList(p.state, r.states), `For ${list(r.states)}`);
   if (r.incomeMax) {
     // Some students are let off the limit. The tick is broader than the official wording, so they are asked to check, not told yes.
-    const free = r.incomeFree, within = r.incomeStrict ? p.income < r.incomeMax : p.income <= r.incomeMax;
-    add('income', 'Family income', blank(p.income) ? 'unknown' : within ? 'pass' : free && flags.includes(free.flag) ? 'unknown' : 'fail', `${r.incomeStrict ? 'Less than' : 'Up to'} ${rupees(r.incomeMax)} a year${free ? `. ${free.text}` : ''}`);
+    const free = r.incomeFree, within = r.incomeStrict ? p.income < r.incomeMax : p.income <= r.incomeMax, spared = !!free && free.flags.some(f => f === 'disability' ? disability >= 40 : flags.includes(f));
+    add('income', 'Family income', blank(p.income) ? 'unknown' : within ? 'pass' : free && (spared || !p.flags) ? 'unknown' : 'fail', `${r.incomeStrict ? 'Less than' : 'Up to'} ${rupees(r.incomeMax)} a year${free ? `. ${free.text}` : ''}`, !blank(p.income) && spared);
   }
   const m = r.marks || {};
   if (m.c10) add('marks10', 'Class 10 marks', atLeast(p.marks10, m.c10), `At least ${m.c10}%`);
@@ -66,7 +70,7 @@ export function evaluate(s, p, today = todayInIndia()) {
   if (m.prev) add('marksPrev', 'Last class or year marks', atLeast(previousMarks(p), m.prev), `At least ${m.prev}%`);
   if (r.disability) add('disability', 'Disability', atLeast(disability, r.disability), `At least ${r.disability}% disability`);
   if (r.ageMax) add('age', 'Age', blank(p.dob) ? 'unknown' : daysBetween(p.dob, today || todayInIndia()) / 365.25 < r.ageMax ? 'pass' : 'fail', `Under ${r.ageMax} years`);
-  if (r.school) add('school', 'School for Class 10 and 12', inList(p.school, r.school), list(r.school, SCHOOLS));
+  if (r.school) { const got = inList(p.school, r.school), maybe = got === 'fail' && !!r.schoolMaybe; add('school', 'School for Class 10 and 12', maybe ? 'unknown' : got, `${list(r.school, SCHOOLS)}${r.schoolMaybe ? `. ${r.schoolMaybe}` : ''}`, maybe); }
   if (r.flagsAny) add('situation', 'Your situation', !p.flags ? 'unknown' : r.flagsAny.some(f => flags.includes(f)) ? 'pass' : 'fail', r.flagsAny.map(f => FLAGS[f]).join(', or '));
   if (r.anyOf) {
     const a = r.anyOf, got = [], words = [];
@@ -91,12 +95,12 @@ export function whenText(s, m) {
 const later = (a, b) => (a.m.daysLeft ?? Infinity) === (b.m.daysLeft ?? Infinity) ? 0 : (a.m.daysLeft ?? Infinity) - (b.m.daysLeft ?? Infinity);
 export function rank(all, p, today = todayInIndia(), by = 'amount') {
   const sure = r => r.m.status === 'eligible' ? 0 : 1, amount = r => r.s.amount || 0;
-  return all.map(s => ({ s, m: evaluate(s, p, today) })).filter(r => ['eligible', 'check'].includes(r.m.status))
+  return all.map(s => ({ s: forStudent(s, p), m: evaluate(s, p, today) })).filter(r => ['eligible', 'check'].includes(r.m.status))
     .sort((a, b) => by === 'deadline' ? later(a, b) || sure(a) - sure(b) || amount(b) - amount(a) : sure(a) - sure(b) || amount(b) - amount(a) || later(a, b));
 }
 
 // Closed for this year, but they would have fitted. Most schemes run every year, so these are worth getting ready for.
-export const missed = (all, p, today = todayInIndia()) => all.filter(s => s.deadline && s.deadline < today).map(s => ({ s, m: evaluate(s, p, today) })).filter(r => evaluate(r.s, p, null).status !== 'no').sort((a, b) => a.s.deadline < b.s.deadline ? 1 : -1);
+export const missed = (all, p, today = todayInIndia()) => all.map(s => forStudent(s, p)).filter(s => s.deadline && s.deadline < today).map(s => ({ s, m: evaluate(s, p, today) })).filter(r => evaluate(r.s, p, null).status !== 'no').sort((a, b) => a.s.deadline < b.s.deadline ? 1 : -1);
 
 // From 2026-27 the government portal allows one merit scheme plus any number of welfare schemes.
 export function meritConflict(saved) {

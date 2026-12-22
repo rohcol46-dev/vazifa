@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, existsSync, mkdtempSync, rmSync, writeFileSync, cpSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { runInNewContext } from 'node:vm';
 import { inflateRawSync } from 'node:zlib';
 import { build } from '../scripts/build.mjs';
 import { zip } from '../scripts/zip.mjs';
@@ -86,4 +87,49 @@ test('wherever the app says what goes to an AI, it names everything that really 
   const sent = new Set(lines.map(l => { const w = words.find(([r]) => r.test(l)); assert.ok(w, `no word for "${l}"`); return w[1]; }).filter(Boolean));
   let said = 0; for (const f of ['public/privacy.html', 'public/views/detail.js', 'README.md']) for (const [s] of read(f).matchAll(/[^.`'>]*\bmarks and story\b/g)) { said++; for (const w of sent) assert.ok(s.toLowerCase().includes(w), `${f} leaves out ${w}: ${s.trim()}`); }
   assert.ok(said >= 4, String(said));
+});
+
+const DATA = JSON.parse(read('public/data/scholarships.json')).scholarships;
+test('every scholarship gets a page of its own to share, with its own title, words and picture', async () => {
+  const out = mkdtempSync(path.join(tmpdir(), 'vz-build-')); try {
+    await build({ out, siteUrl: 'https://someone.github.io/vazifa' }); const at = p => readFileSync(path.join(out, 'site', p), 'utf8'), meta = (t, k) => t.match(new RegExp(`<meta (?:property|name)="${k}" content="([^"]*)"`))?.[1], titles = new Set();
+    for (const s of DATA) {
+      const t = at(`s/${s.id}.html`), title = meta(t, 'og:title'); titles.add(title); assert.ok(title && meta(t, 'og:description').length > 20 && meta(t, 'description').length <= 200, s.id); assert.equal(meta(t, 'og:url'), `https://someone.github.io/vazifa/s/${s.id}.html`);
+      const pic = meta(t, 'og:image'); assert.match(pic, /^https:\/\/someone\.github\.io\/vazifa\//); assert.ok(existsSync(path.join(out, 'site', pic.replace('https://someone.github.io/vazifa/', ''))), pic);
+      assert.ok(t.includes(`href="../#s/${s.id}"`), s.id); assert.ok(t.includes(s.url.replaceAll('&', '&amp;')), s.id); assert.match(t, /<html lang="en-IN">/); assert.match(t, /http-equiv="Content-Security-Policy"[^>]*default-src 'self'/); assert.doesNotMatch(t, /<script|\son\w+=|undefined|null|NaN|Invalid Date|<!--/);
+      for (const [, u] of t.matchAll(/(?:href|src)="(\.\.\/[^"#]*)"/g)) assert.ok(existsSync(path.join(out, 'site', 's', u)), `${s.id} ${u}`); if (s.deadline) assert.ok(t.includes(String(Number(s.deadline.slice(8)))), s.id);
+    }
+    assert.equal(titles.size, DATA.length); const map = at('sitemap.xml'); for (const s of DATA) assert.ok(map.includes(`<loc>https://someone.github.io/vazifa/s/${s.id}.html</loc>`), s.id); assert.ok(map.includes('<loc>https://someone.github.io/vazifa/</loc>'));
+    const list = JSON.parse(at('sw.js').match(/FILES\s*=\s*(\[[^\]]*\])/)[1]); assert.ok(!list.some(f => /^(s|share)\/|sitemap/.test(f)), 'pages for sharing are not needed offline'); assert.equal(JSON.parse(at('config.json')).pages, true);
+  } finally { rmSync(out, { recursive: true, force: true }); }
+});
+test('text from the list can never run as code on those pages', async () => {
+  const t = mkdtempSync(path.join(tmpdir(), 'vz-build-')); try {
+    const src = path.join(t, 'src'); for (const d of ['public', 'extension']) cpSync(path.join(ROOT, d), path.join(src, d), { recursive: true });
+    const bad = '"><script>alert(1)</script>&'; writeFileSync(path.join(src, 'public/data/scholarships.json'), JSON.stringify({ updated: '2026-12-22', scholarships: [{ ...DATA[0], name: bad, provider: bad, notes: [bad], docs: [bad], amountText: bad }] }));
+    await build({ root: src, out: path.join(t, 'o'), siteUrl: 'https://a.example' }); const page = readFileSync(path.join(t, 'o/site/s', `${DATA[0].id}.html`), 'utf8'); assert.doesNotMatch(page, /<script/); assert.match(page, /&lt;script&gt;/);
+    assert.throws(() => readFileSync(path.join(t, 'o/site/s', `${DATA[1].id}.html`)), 'only what is in the list gets a page');
+  } finally { rmSync(t, { recursive: true, force: true }); }
+});
+test('new dates do not look like a new version of the app', async () => {
+  const t = mkdtempSync(path.join(tmpdir(), 'vz-build-')); try {
+    const src = path.join(t, 'src'); for (const d of ['public', 'extension']) cpSync(path.join(ROOT, d), path.join(src, d), { recursive: true }); const a = await build({ root: src, out: path.join(t, 'a') });
+    writeFileSync(path.join(src, 'public/data/scholarships.json'), JSON.stringify({ updated: '2027-01-01', scholarships: DATA.map(s => s.deadline ? { ...s, deadline: '2027-06-30' } : s) })); assert.equal((await build({ root: src, out: path.join(t, 'b') })).version, a.version);
+  } finally { rmSync(t, { recursive: true, force: true }); }
+});
+test('letters grow when a reader asks their browser for larger text', () => {
+  const css = read('public/styles.css').replace(/@media print[\s\S]*$/, ''), sizes = [...css.matchAll(/font(?:-size)?:\s*([^;}]+)/g)].map(m => m[1]); assert.ok(sizes.length > 25); for (const v of sizes) assert.doesNotMatch(v, /\d(?<!\/)px/, v);
+});
+test('the bar at the bottom never hides what the keyboard is on, and hover looks are only for a mouse', () => {
+  const css = read('public/styles.css'); assert.match(css, /scroll-padding/); const at = css.indexOf('@media (hover: hover)'); assert.ok(at > 0); let depth = 0, end = at; do { const c = css[end++]; if (c === '{') depth++; else if (c === '}') depth--; } while (depth || !css.slice(at, end).includes('{')); assert.doesNotMatch(css.slice(0, at) + css.slice(end), /:hover/);
+});
+test('a message with an Undo button waits for the reader, and can be closed', () => { const t = read('public/lib/ui.js'); assert.match(t, /ariaLabel: 'Close'/); assert.doesNotMatch(t, /action \? 7000/); });
+test('the guides say how many scholarships there really are', () => { for (const f of ['README.md', 'PUBLISH.md']) for (const [, n] of read(f).matchAll(/\b(\d+) scholarships\b/g)) assert.equal(Number(n), DATA.length, f); assert.match(read('README.md'), new RegExp(`\\b${DATA.length} scholarships\\b`)); });
+
+test('with no internet a shared page opens in the app instead', async () => {
+  const on = {}, box = { match: async u => u === 'https://example.org/vazifa/' ? new Response('home') : undefined }, scope = 'https://example.org/vazifa/';
+  const world = { self: { addEventListener: (k, f) => { on[k] = f; } }, caches: { open: async () => box }, registration: { scope }, fetch: async () => { throw new TypeError('no internet'); }, Response, Request, URL };
+  runInNewContext(read('public/sw.js'), world);
+  const visit = async p => { let answer; on.fetch({ request: { url: scope + p, method: 'GET', mode: 'navigate' }, respondWith: r => { answer = r; }, waitUntil() {} }); const r = await answer; return r.headers.get('location') ?? await r.text(); };
+  assert.equal(await visit('s/nsp-csss.html?fbclid=1'), `${scope}#s/nsp-csss`); assert.equal(await visit('s/index.html'), `${scope}#all`); assert.equal(await visit('s/'), `${scope}#all`); assert.equal(await visit(''), 'home');
 });

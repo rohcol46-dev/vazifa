@@ -19,9 +19,10 @@ self.addEventListener('fetch', e => {
   e.respondWith(saved(r, url));
 });
 
+// Without internet, a shared page opens in the app instead, which has the same facts on this device.
 async function saved(r, url) {
   const c = await caches.open(CACHE), hit = await c.match(url === at('index.html') ? HOME : url); if (hit) return hit;
-  return r.mode === 'navigate' ? fetch(r).catch(() => c.match(HOME)) : fetch(r);
+  return r.mode === 'navigate' ? fetch(r).catch(() => { const page = url.slice(HOME.length).match(/^s\/(?:([a-z0-9-]+)\.html)?$/); return page ? Response.redirect(at((page[1] ?? 'index') === 'index' ? './#all' : `./#s/${page[1]}`), 302) : c.match(HOME); }) : fetch(r);
 }
 // Opens with the copy on this device, so it is quick on slow internet, and gets newer dates in the background.
 async function quickThenFresh(e, url) {

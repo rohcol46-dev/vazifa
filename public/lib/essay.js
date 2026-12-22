@@ -14,7 +14,7 @@ export function facts({ profile: p, scholarship: s }) {
     has(p.level) && `Studying: ${LEVELS[p.level]}${p.year ? `, year ${p.year}` : ''}${p.course ? `, ${COURSES[p.course]}` : ''}`,
     has(p.gender) && `Gender, for grammar only: ${GENDERS[p.gender]}`,
     has(p.state) && `Home state: ${p.state}`,
-    has(p.income) && `Family income: ${rupees(p.income)} a year`,
+    has(p.income) && `Family income: ${p.incomeGuess ? 'about ' : ''}${rupees(p.income)} a year`,
     has(p.marks10) && `Class 10 marks: ${p.marks10}%`, has(p.marks12) && `Class 12 marks: ${p.marks12}%`, has(p.marksPrev) && `Last year's marks: ${p.marksPrev}%`,
     ...STORY.map(([k, q]) => has(st[k]) && `${q} ${st[k]}`),
     `Scholarship: ${s.name}, from ${s.provider}. Award: ${s.amountText}`,

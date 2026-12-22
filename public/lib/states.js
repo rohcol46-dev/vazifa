@@ -21,4 +21,11 @@ export function portalFor(state, category) {
   const all = SITES[state] || [], hit = all.find(s => s[2]?.includes(category)) || all.find(s => !s[2]);
   return hit ? { name: hit[0], url: hit[1], own: true } : NATIONAL;
 }
-export const linkFor = (s, p) => s.stateRun ? portalFor(p.state, p.category) : { name: s.source, url: s.url, own: false };
+// A scheme that the states run has a date for each state, and sometimes one for each category. This gives a student their own.
+export function forStudent(s, p) {
+  if (!s.byState) return s; const { byState, ...rest } = s, e = byState[p?.state]?.find(x => !x.for || x.for.includes(p.category)); if (!e) return rest;
+  const { deadline = null, opened, fixBy, verifyBy, finalBy, soon, note, checked = s.checked, nsp } = e;
+  return { ...rest, deadline, opened, fixBy, verifyBy, finalBy, checked, onPortal: !!nsp, ...(soon && { soon, dateNote: 'Not open yet in your state' }), notes: note ? [note, ...s.notes] : s.notes };
+}
+// Some states take these forms on the national portal and not on their own.
+export const linkFor = (s, p) => !s.stateRun ? { name: s.source, url: s.url, own: false } : forStudent(s, p).onPortal ? NATIONAL : portalFor(p.state, p.category);
