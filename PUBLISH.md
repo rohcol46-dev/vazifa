@@ -123,7 +123,7 @@ Until then, anyone can still download the form filler from the app's About page 
 - **Translations.** A machine wrote the note for parents in eight languages. Ask someone who reads each one to check it, in `public/lib/parents.js`. Until then the app tells people so.
 - **Reports.** "Report a mistake" opens your repository's issues page, and people need a GitHub account to write there. To use an online form instead, put its address after `REPORT_URL:` in `.github/workflows/publish.yml`.
 - **Licence.** There is none yet, so people can look at the code but have no permission to reuse it. [Choose a License](https://choosealicense.com/) explains the options. The fonts have their own licence in `public/fonts/OFL.txt`, which has to stay with them.
-- **The list.** 24 of its 40 scholarships close on 31 December 2026, so many students see fewer matches in January. Most open again later in the year.
+- **The list.** Half of its 105 scholarships close between 28 and 31 December 2026, so many students see fewer matches in January. Most open again later in the year.
 - **The name.** "Vazifa" means scholarship in Hindi and Urdu. "Wazifa" is also the word for a daily Islamic recitation.
 - **Permission.** The National Scholarship Portal [asks for permission and credit](https://scholarships.gov.in/copyright-policy) when its content is reproduced. Vazifa lists facts in its own words and credits every source. Asking is still the safer choice, and there is a message you can use below. This is not legal advice.
 
@@ -131,7 +131,9 @@ Until then, anyone can still download the form filler from the app's About page 
 
 ## Keeping the list right
 
-Every scholarship is a record in `public/data/scholarships.json`. Of the 40, 21 come from the National Scholarship Portal and get their last dates automatically. Another 6 are run by the states, and the portal gives the dates of most states that use it. The other 13 are checked by hand, and so are the dates of Karnataka and Odisha.
+Every scholarship is a record in `public/data/scholarships.json`. Of the 105, 30 come from the National Scholarship Portal and get their last dates automatically. Another 6 are run by the states, and the portal gives the dates of most states that use it. The other 69 are checked by hand, and so are the dates of Andhra Pradesh, Chhattisgarh, Karnataka, Odisha, Rajasthan and Uttar Pradesh.
+
+States often move a last date at the end of the month. Look at the ones that are about to close first: until somebody changes the date here, Vazifa shows them as closed. The daily summary lists every record that nobody has read for 30 days.
 
 - **To check one,** open its `url` and `guideline`, compare every rule and date, fix what changed, and set `checked` to today's date.
 - **To add one,** copy a similar record and change it. Use the provider's own page, write the facts in your own words and link to that page. Do not copy from other listing sites: [Vidyasaarathi](https://www.vidyasaarathi.co.in/Vidyasaarathi/TermsOfUse) and [Buddy4Study](https://www.buddy4study.com/terms-and-conditions) do not allow it.

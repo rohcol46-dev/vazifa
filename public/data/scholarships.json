@@ -1013,9 +1013,53 @@
    "guideline": "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips%20schemes.pdf",
    "nspName": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Post Matric (Welfare Based Scheme)",
    "nspKind": "welfare",
-   "amount": null,
-   "amountText": "See the official guideline",
+   "amount": 3000,
+   "amounts": [
+    {
+     "levels": [
+      "ug",
+      "pg"
+     ],
+     "courses": [
+      "engineering",
+      "computer",
+      "mbbs",
+      "dental",
+      "nursing",
+      "pharmacy",
+      "ayush",
+      "alliedhealth",
+      "agriculture",
+      "veterinary",
+      "architecture",
+      "design",
+      "management",
+      "hotel",
+      "law"
+     ],
+     "amount": 25000
+    },
+    {
+     "levels": [
+      "iti",
+      "diploma",
+      "ug"
+     ],
+     "amount": 6000
+    },
+    {
+     "levels": [
+      "pg"
+     ],
+     "amount": null
+    }
+   ],
+   "amountText": "A year: ₹3,000 in Class 11 and 12, ₹6,000 in an ITI, polytechnic or general degree, and ₹25,000 in a professional course",
+   "opened": "2026-06-01",
    "deadline": "2026-12-31",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31",
    "checked": "2026-12-23",
    "rules": {
     "flagsAny": [
@@ -1031,7 +1075,10 @@
     ]
    },
    "notes": [
-    "We could not open the official guideline. Read the conditions on the portal before you apply."
+    "Your parent must have worked for at least 6 months in beedi work, a listed mine or the cinema.",
+    "There are income limits for the worker: ₹10,000 a month in beedi work, for example. Miners who do manual or clerical work have none.",
+    "You must have passed your last exam at the first attempt. Not for distance courses.",
+    "From 2026–27 you can hold it together with one merit scholarship."
    ],
    "docs": [
     "Aadhaar-linked bank account",
@@ -1046,10 +1093,558 @@
     "inks": "sun",
     "emblem": "tiffin"
    },
+   "find": [
+    "bidi",
+    "cine",
+    "iron ore",
+    "limestone"
+   ]
+  },
+  {
+   "id": "nsp-renewable-energy",
+   "name": "National Renewable Energy Fellowship, for MTech and PhD",
+   "short": "Green Energy",
+   "provider": "Ministry of New and Renewable Energy",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://hrd.mnre.gov.in/hrd-file/hrd/notification/HRD_Scheme_2026_2031.pdf",
+   "nspName": "National Renewable Energy Fellowship Scheme (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 148800,
+   "amounts": [
+    {
+     "levels": [
+      "phd"
+     ],
+     "amount": 464000
+    }
+   ],
+   "amountText": "MTech: ₹12,400 a month. PhD: ₹37,000 a month and more after two years, plus house rent and ₹20,000 a year",
+   "rare": true,
    "opened": "2026-06-01",
+   "deadline": "2026-12-31",
    "fixBy": "2027-01-15",
    "verifyBy": "2027-01-15",
-   "finalBy": "2027-01-31"
+   "finalBy": "2027-01-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "pg",
+     "phd"
+    ],
+    "courses": [
+     "engineering",
+     "science"
+    ],
+    "coursesLess": {
+     "pg": [
+      "science"
+     ]
+    },
+    "only": {
+     "label": "Your course and institute",
+     "text": "Only for renewable energy courses at institutes that the ministry has chosen. Ask your department"
+    }
+   },
+   "notes": [
+    "You need a valid GATE, CSIR, NET or AICTE score.",
+    "There are only about 33 new fellowships a year.",
+    "An MTech fellowship lasts up to two years. A PhD fellowship lasts up to five."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Entrance exam rank card",
+    "Degree marksheet",
+    "Admission letter",
+    "Bonafide certificate"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "sky",
+    "emblem": "compasses"
+   },
+   "find": [
+    "nref",
+    "solar",
+    "wind",
+    "mnre"
+   ]
+  },
+  {
+   "id": "nsp-isi-stipend",
+   "name": "Stipend for students of the Indian Statistical Institute",
+   "short": "ISI Stipend",
+   "provider": "Ministry of Statistics and Programme Implementation",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/STIPEND_STATICAL_GUIDLLINES.pdf",
+   "nspName": "Stipend Scheme For Under Graduate And Post Graduate Studies In Indian Statistical Institute-Kolkata (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 60000,
+   "amounts": [
+    {
+     "levels": [
+      "pg"
+     ],
+     "courses": [
+      "engineering",
+      "computer"
+     ],
+     "amount": 148800
+    },
+    {
+     "levels": [
+      "pg"
+     ],
+     "amount": 96000
+    }
+   ],
+   "amountText": "₹5,000 a month in a degree, ₹8,000 in a master’s and ₹12,400 in an MTech, plus a yearly grant",
+   "rare": true,
+   "opened": "2026-06-01",
+   "deadline": "2026-12-31",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "courses": [
+     "science",
+     "engineering",
+     "computer",
+     "other"
+    ],
+    "coursesLess": {
+     "ug": [
+      "engineering",
+      "computer",
+      "other"
+     ]
+    },
+    "only": {
+     "label": "Your institute",
+     "text": "Only for students of the Indian Statistical Institute (ISI)"
+    }
+   },
+   "notes": [
+    "You need 75% attendance. With 60% marks you get all of it, and with 45% to 60% you get half.",
+    "Not with another government scholarship.",
+    "The yearly grant is ₹3,000 to ₹8,000. The postgraduate diploma at the North East centre pays ₹3,000 a month."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Last marksheet",
+    "School or college identity card"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "night",
+    "emblem": "abacus"
+   },
+   "find": [
+    "isi",
+    "bstat",
+    "bmath",
+    "mstat",
+    "statistics",
+    "maths"
+   ]
+  },
+  {
+   "id": "nsp-icar-pg",
+   "name": "ICAR Postgraduate Scholarship",
+   "short": "ICAR PG",
+   "provider": "ICAR",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
+   "nspName": "Icar Post Graduate Scholarship(Pgs) (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 157680,
+   "amountText": "₹12,640 a month, plus ₹6,000 a year for study costs",
+   "opened": "2026-06-01",
+   "deadline": "2026-12-31",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "pg"
+    ],
+    "courses": [
+     "agriculture",
+     "veterinary"
+    ],
+    "marks": {
+     "qual": 60,
+     "lower": {
+      "categories": [
+       "SC",
+       "ST"
+      ],
+      "disability": 40,
+      "qual": 55
+     }
+    },
+    "only": {
+     "label": "How you got your seat",
+     "text": "Only if you joined through ICAR’s all-India entrance exam, on an All India Quota seat"
+    }
+   },
+   "notes": [
+    "There is no separate form for the award. You need the award letter from ICAR.",
+    "600 new scholarships are given each year."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Admission letter",
+    "Entrance exam rank card",
+    "Degree marksheet"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "sun",
+    "emblem": "bee"
+   },
+   "find": [
+    "icar",
+    "farming",
+    "aieea"
+   ]
+  },
+  {
+   "id": "nsp-icar-jrf",
+   "name": "ICAR Junior and Senior Research Fellowship, for a PhD in agriculture",
+   "short": "ICAR Fellowship",
+   "provider": "ICAR",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
+   "nspName": "Icar Junior Research Fellowships(Jrf) And Senior Research Fellowships(Srf) (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 454000,
+   "amountText": "₹37,000 a month for two years, then ₹42,000 a month, plus ₹10,000 a year",
+   "opened": "2026-06-01",
+   "deadline": "2026-12-31",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "phd"
+    ],
+    "courses": [
+     "agriculture",
+     "veterinary"
+    ],
+    "marks": {
+     "qual": 60,
+     "lower": {
+      "categories": [
+       "SC",
+       "ST"
+      ],
+      "disability": 40,
+      "qual": 50
+     }
+    },
+    "only": {
+     "label": "How you got your seat",
+     "text": "Only if you were chosen through ICAR’s all-India entrance exam for a PhD"
+    }
+   },
+   "notes": [
+    "300 new fellowships are given each year, for up to three years."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Admission letter",
+    "Entrance exam rank card",
+    "Degree marksheet"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "sky",
+    "emblem": "flask"
+   },
+   "find": [
+    "icar",
+    "jrf",
+    "srf",
+    "farming"
+   ]
+  },
+  {
+   "id": "nsp-free-coaching",
+   "name": "Free coaching for SC and OBC students",
+   "short": "Free Coaching",
+   "provider": "Ministry of Social Justice",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/guid_3108.pdf",
+   "nspName": "Free Coaching For Scs OBCs And Beneficiaries Of PM Cares Children Scheme (Welfare Based Scheme)",
+   "nspKind": "welfare",
+   "amount": 48000,
+   "amountText": "Coaching fees up to ₹75,000, and ₹4,000 a month for up to a year",
+   "opened": "2026-08-03",
+   "deadline": "2026-12-31",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class12",
+     "ug",
+     "pg"
+    ],
+    "categories": [
+     "SC",
+     "OBC"
+    ],
+    "incomeMax": 800000,
+    "only": {
+     "label": "Your stage and marks",
+     "text": "For exams after Class 12, you must be in Class 12 or have passed it, with 50% in Class 10. For exams after a degree, you must be in the last year or have the degree, with 50% in Class 12"
+    }
+   },
+   "notes": [
+    "The coaching is at central universities, in their Dr Ambedkar Centres of Excellence. 3,500 students are chosen each year, and 30% of the places are for girls.",
+    "You can use it twice at most, and not together with other coaching paid by the government.",
+    "Children under the PM CARES scheme have no income limit."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Caste certificate",
+    "Income certificate",
+    "Class 10 marksheet",
+    "Class 12 marksheet",
+    "Photo"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "night",
+    "emblem": "rocket"
+   },
+   "find": [
+    "upsc",
+    "neet",
+    "jee",
+    "civil services",
+    "dace",
+    "exam"
+   ]
+  },
+  {
+   "id": "nsp-yasasvi-college",
+   "name": "PM YASASVI Top Class Education in Colleges for OBC, EBC and DNT students",
+   "short": "Yasasvi Colleges",
+   "provider": "Ministry of Social Justice",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/ApprovedmodifieddraftofTopClassCollege.pdf",
+   "nspName": "PM YASASVI Central Sector Scheme Of Top Class Education In College For OBC, EBC And DNT Students (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 41000,
+   "amountText": "Full tuition fees (private colleges up to ₹2 lakh a year), ₹3,000 a month and ₹5,000 a year for books",
+   "opened": "2026-06-01",
+   "deadline": "2026-12-11",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "categories": [
+     "OBC",
+     "EBC",
+     "DNT"
+    ],
+    "incomeMax": 250000,
+    "only": {
+     "label": "Your college",
+     "text": "Only for the colleges and courses on the scheme’s “Top Class” list"
+    }
+   },
+   "notes": [
+    "You can also get up to ₹45,000 once for a computer.",
+    "Two children in a family at most."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Caste certificate"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "sun",
+    "emblem": "satchel"
+   },
+   "find": [
+    "yasasvi",
+    "top class education in college"
+   ]
+  },
+  {
+   "id": "nsp-sc-top-class",
+   "name": "Top Class Education for SC students",
+   "short": "SC Top Class",
+   "provider": "Ministry of Social Justice",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/Top_Class_Education_Scheme_2018.pdf",
+   "nspName": "Central Sector Scholarship Of Top Class Education For SC Students (Merit Based Scheme)",
+   "nspKind": "merit",
+   "amount": 86000,
+   "amountText": "Full tuition fees (private institutes up to ₹2 lakh a year), plus ₹86,000 in the first year and ₹41,000 a year after that",
+   "opened": "2026-06-01",
+   "deadline": "2026-12-11",
+   "fixBy": "2027-01-15",
+   "verifyBy": "2027-01-15",
+   "finalBy": "2027-01-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "years": [
+     1
+    ],
+    "categories": [
+     "SC"
+    ],
+    "incomeMax": 800000,
+    "only": {
+     "label": "Your institute",
+     "text": "Only for institutes on the scheme’s list, such as IITs, IIMs, NITs and AIIMS"
+    }
+   },
+   "notes": [
+    "New forms are taken only in the first year. After that you renew it."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Fee receipt",
+    "Caste certificate"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "sky",
+    "emblem": "medal"
+   },
+   "find": [
+    "top class"
+   ]
+  },
+  {
+   "id": "nsp-disability-pre-matric",
+   "name": "Pre-Matric Scholarship for students with disabilities",
+   "short": "Disability 9–10",
+   "provider": "Department of Empowerment of Persons with Disabilities",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/DEPDGuidelines_1.pdf",
+   "nspName": "Pre Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
+   "nspKind": "welfare",
+   "amount": null,
+   "amountText": "₹500 a month, or ₹800 in a hostel, plus ₹1,000 a year for books and a yearly disability allowance of ₹2,000 to ₹4,000",
+   "opened": "2026-07-25",
+   "deadline": "2026-10-31",
+   "fixBy": "2026-11-15",
+   "verifyBy": "2026-11-15",
+   "finalBy": "2026-11-30",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class9",
+     "class10"
+    ],
+    "disability": 40,
+    "incomeMax": 250000
+   },
+   "notes": [
+    "Two children in a family at most. If the second is a twin, both twins can get it.",
+    "If you get another scholarship, you have to choose one of them."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Aadhaar card",
+    "Disability certificate or UDID card",
+    "Income certificate",
+    "Last marksheet",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "night",
+    "emblem": "bird"
+   },
+   "find": [
+    "class 9",
+    "class 10"
+   ]
+  },
+  {
+   "id": "nsp-labour-pre-matric",
+   "name": "Education assistance for children of beedi, cinema and mine workers, Class 9 and 10",
+   "short": "Worker Kids 9–10",
+   "provider": "Ministry of Labour",
+   "source": "National Scholarship Portal",
+   "url": "https://scholarships.gov.in/ApplicationForm/",
+   "guideline": "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips%20schemes.pdf",
+   "nspName": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Pre Matric (Welfare Based Scheme)",
+   "nspKind": "welfare",
+   "amount": 2000,
+   "amountText": "₹2,000 a year",
+   "opened": "2026-06-01",
+   "deadline": "2026-10-31",
+   "fixBy": "2026-12-15",
+   "verifyBy": "2026-12-15",
+   "finalBy": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class9",
+     "class10"
+    ],
+    "flagsAny": [
+     "labourWard"
+    ]
+   },
+   "notes": [
+    "Your parent must have worked for at least 6 months in beedi work, a listed mine or the cinema.",
+    "You must have passed your last exam at the first attempt."
+   ],
+   "docs": [
+    "Aadhaar-linked bank account",
+    "Parent’s worker identity card",
+    "Income certificate",
+    "Last marksheet"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "sun",
+    "emblem": "tiffin"
+   },
+   "find": [
+    "bidi"
+   ]
   },
   {
    "id": "apf-girls",
@@ -1574,11 +2169,15 @@
      "Haryana"
     ],
     "marks": {
-     "c12": 80
+     "c12": 85,
+     "lower": {
+      "c12": 80,
+      "ask": "students of the Haryana board"
+     }
     }
    },
    "notes": [
-    "You need 80% in Class 12 from the Haryana board, or 85% from another board. This rule does not apply at an IIT, ISI, IISER, NISER, DAE-CBS or IISc.",
+    "The marks rule does not apply at an IIT, ISI, IISER, NISER, DAE-CBS or IISc.",
     "For BSc, BS, BStat, BMath and integrated MSc or MS in basic or natural sciences, anywhere in India.",
     "Class 10 and 12 should be from a school in Haryana. If yours was in another state, you need a Haryana residence certificate.",
     "There are 250 places. You also get one mentorship grant of ₹12,000 to ₹22,000.",
@@ -1765,6 +2364,3405 @@
    ]
   },
   {
+   "id": "mh-shahu-fees",
+   "name": "Rajarshi Shahu Maharaj fee scholarship, Maharashtra",
+   "short": "Shahu Fees",
+   "provider": "Higher and Technical Education Department, Maharashtra",
+   "source": "MahaDBT, Government of Maharashtra",
+   "url": "https://mahadbt2.maharashtra.gov.in/",
+   "guideline": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A7F4D327BDEB7125DE0BA4AE1C51180C272281017EBEF6F7C",
+   "amount": null,
+   "amountText": "Tuition and exam fees. Girls get all of them back. Boys get half in professional courses and all in other courses",
+   "opened": "2026-06-01",
+   "deadline": null,
+   "dateNote": "Open now. The site shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "categories": [
+     "General",
+     "EWS",
+     "EBC"
+    ],
+    "incomeMax": 800000,
+    "only": {
+     "label": "Your college seat",
+     "text": "Only if you joined through the central admission process, and not at a private or deemed university"
+    },
+    "states": [
+     "Maharashtra"
+    ]
+   },
+   "notes": [
+    "If you have an SEBC certificate, choose General in Vazifa. This scheme is for you too.",
+    "Not with any other scholarship or stipend. Two children in a family can get it.",
+    "You need 50% attendance in the last semester."
+   ],
+   "docs": [
+    "Class 10 marksheet",
+    "Class 12 marksheet",
+    "Domicile certificate",
+    "Income certificate",
+    "Admission letter",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "red",
+    "emblem": "book"
+   },
+   "find": [
+    "ebc",
+    "sebc",
+    "maratha",
+    "shikshan shulk",
+    "girls"
+   ]
+  },
+  {
+   "id": "mh-hostel-allowance",
+   "name": "Dr Panjabrao Deshmukh hostel allowance, Maharashtra",
+   "short": "Deshmukh Hostel",
+   "provider": "Higher and Technical Education Department, Maharashtra",
+   "source": "MahaDBT, Government of Maharashtra",
+   "url": "https://mahadbt2.maharashtra.gov.in/",
+   "guideline": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A3D30C2CB15631E4E31F4E2AFF5E4258B33E89887D583052E",
+   "amount": 38000,
+   "amountText": "₹38,000 to ₹60,000 a year for food, a room and daily costs. Mumbai, Pune and other big cities pay the most",
+   "opened": "2026-06-01",
+   "deadline": null,
+   "dateNote": "Open now. The site shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "courses": [
+     "engineering",
+     "computer",
+     "mbbs",
+     "dental",
+     "nursing",
+     "pharmacy",
+     "ayush",
+     "alliedhealth",
+     "agriculture",
+     "veterinary",
+     "architecture",
+     "design",
+     "management",
+     "hotel",
+     "law",
+     "education"
+    ],
+    "categories": [
+     "General",
+     "EWS",
+     "EBC"
+    ],
+    "incomeMax": 800000,
+    "only": {
+     "label": "Where you live",
+     "text": "Only if you live in a hostel or a rented room for your studies"
+    },
+    "states": [
+     "Maharashtra"
+    ]
+   },
+   "notes": [
+    "Children of small farmers and registered labourers come first. For others the places in each district are limited.",
+    "You must have joined through the central admission process (CAP). Private and deemed universities are left out.",
+    "If you have an SEBC certificate, choose General in Vazifa. This scheme is for you too.",
+    "Keep your hostel receipt or rent agreement ready. Two children in a family can get it."
+   ],
+   "docs": [
+    "Class 10 marksheet",
+    "Domicile certificate",
+    "Income certificate",
+    "Admission letter",
+    "Address proof",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "blue",
+    "emblem": "tiffin"
+   },
+   "find": [
+    "vastigruh",
+    "panjabrao",
+    "mess",
+    "rent",
+    "hostel"
+   ]
+  },
+  {
+   "id": "mh-shahu-merit",
+   "name": "Rajarshi Shahu Maharaj Merit Scholarship for Class 11 and 12, Maharashtra",
+   "short": "Shahu Merit",
+   "provider": "Social Justice Department, Maharashtra",
+   "source": "MahaDBT, Government of Maharashtra",
+   "url": "https://mahadbt2.maharashtra.gov.in/",
+   "guideline": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ADF0B5B3136AAAD4C06BEFD7079D45EBAADC7F5BA9DCAA1F3",
+   "amount": 3000,
+   "amountText": "₹300 a month for ten months, which is ₹3,000 a year",
+   "opened": "2026-06-01",
+   "deadline": null,
+   "dateNote": "Open now. The site shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class11",
+     "class12"
+    ],
+    "categories": [
+     "SC",
+     "DNT"
+    ],
+    "marks": {
+     "c10": 75
+    },
+    "states": [
+     "Maharashtra"
+    ]
+   },
+   "notes": [
+    "There is no income limit, and you can hold it together with the post-matric scholarship.",
+    "Students of a Special Backward Class (SBC) can get it too."
+   ],
+   "docs": [
+    "Caste certificate",
+    "Class 10 marksheet",
+    "Fee receipt",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "green",
+    "emblem": "medal"
+   },
+   "find": [
+    "vjnt",
+    "sbc",
+    "rajarshi"
+   ]
+  },
+  {
+   "id": "mh-minority",
+   "name": "State minority scholarship, Maharashtra",
+   "short": "MH Minority",
+   "provider": "Minority Development Department, Maharashtra",
+   "source": "MahaDBT, Government of Maharashtra",
+   "url": "https://mahadbt2.maharashtra.gov.in/",
+   "guideline": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A2C489D8FEE1DE79D3D179EC97AB141825125A9561892EF10",
+   "amount": 5000,
+   "amounts": [
+    {
+     "courses": [
+      "engineering",
+      "computer",
+      "mbbs",
+      "dental",
+      "nursing",
+      "pharmacy",
+      "ayush",
+      "alliedhealth",
+      "agriculture",
+      "veterinary",
+      "architecture",
+      "design",
+      "management",
+      "hotel"
+     ],
+     "amount": 50000
+    }
+   ],
+   "amountText": "Your yearly fees, up to ₹50,000 in professional and technical courses and ₹5,000 in arts, commerce, science, law and education",
+   "opened": "2026-06-01",
+   "deadline": null,
+   "dateNote": "Open now. The site shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "incomeMax": 800000,
+    "only": {
+     "label": "Your community",
+     "text": "For Muslim, Buddhist, Christian, Sikh, Parsi, Jain and Jewish students"
+    },
+    "states": [
+     "Maharashtra"
+    ]
+   },
+   "notes": [
+    "The number of places is limited.",
+    "In professional courses you cannot hold another scholarship with it.",
+    "For arts, commerce, science, law and education, your college must be in Maharashtra."
+   ],
+   "docs": [
+    "Class 10 marksheet",
+    "Class 12 marksheet",
+    "Domicile certificate",
+    "Income certificate",
+    "Fee receipt",
+    "Bonafide certificate"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "pink",
+    "emblem": "gem"
+   },
+   "find": [
+    "muslim",
+    "jain",
+    "christian",
+    "sikh",
+    "buddhist",
+    "parsi"
+   ]
+  },
+  {
+   "id": "mh-iti-stipend",
+   "name": "Stipend for government ITI trainees, Maharashtra",
+   "short": "ITI Stipend",
+   "provider": "Skill Development Department, Maharashtra",
+   "source": "MahaDBT, Government of Maharashtra",
+   "url": "https://mahadbt2.maharashtra.gov.in/",
+   "guideline": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A8D6E1E4E8866EE600571B0A841AF768C93C24C5AEB049B3D",
+   "amount": 6000,
+   "amountText": "₹500 a month",
+   "opened": "2026-06-01",
+   "deadline": null,
+   "dateNote": "Open now. The site shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "iti"
+    ],
+    "incomeMax": 800000,
+    "only": {
+     "label": "Your ITI",
+     "text": "Only for trainees of a government ITI, not of a private one"
+    },
+    "states": [
+     "Maharashtra"
+    ]
+   },
+   "notes": [
+    "You need 80% attendance.",
+    "Two children in a family can get it."
+   ],
+   "docs": [
+    "Income certificate",
+    "Last marksheet",
+    "Aadhaar card",
+    "Domicile certificate",
+    "Caste certificate",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "sky",
+    "emblem": "gear"
+   },
+   "find": [
+    "craftsman training"
+   ]
+  },
+  {
+   "id": "mh-iti-fees",
+   "name": "ITI fee refund, Maharashtra",
+   "short": "ITI Fees",
+   "provider": "Skill Development Department, Maharashtra",
+   "source": "MahaDBT, Government of Maharashtra",
+   "url": "https://mahadbt2.maharashtra.gov.in/",
+   "guideline": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A6CA0A2358C3CEC1D64ECE777FC5CDB517A5E9878CFC6ACBD",
+   "amount": null,
+   "amountText": "80% of the extra fee that a private ITI charges over a government ITI, or all of it if your family earns up to ₹2.5 lakh",
+   "opened": "2026-06-01",
+   "deadline": null,
+   "dateNote": "Open now. The site shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "iti"
+    ],
+    "incomeMax": 800000,
+    "only": {
+     "label": "Your seat",
+     "text": "Only if you joined a private ITI, or a PPP seat in a government ITI, through the central online admission"
+    },
+    "states": [
+     "Maharashtra"
+    ]
+   },
+   "notes": [
+    "Not for management quota seats.",
+    "Two children in a family can get it."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Class 10 marksheet",
+    "Domicile certificate",
+    "Income certificate",
+    "Caste certificate",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "night",
+    "emblem": "compasses"
+   },
+   "find": [
+    "vocational training",
+    "private iti"
+   ]
+  },
+  {
+   "id": "mh-ex-servicemen",
+   "name": "Fee concession for families of ex-servicemen, Maharashtra",
+   "short": "Ex-service Fees",
+   "provider": "Directorate of Higher Education, Maharashtra",
+   "source": "MahaDBT, Government of Maharashtra",
+   "url": "https://mahadbt2.maharashtra.gov.in/",
+   "guideline": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A7909EC2FB46546FC0ADC6852AEB8D3556C79D437D47E3A55",
+   "amount": null,
+   "amountText": "Admission, semester, library and laboratory fees in full",
+   "opened": "2026-06-01",
+   "deadline": null,
+   "dateNote": "Open now. The site shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "flagsAny": [
+     "exServiceFamily"
+    ],
+    "only": {
+     "label": "Your college",
+     "text": "Only for government and aided colleges in Maharashtra"
+    },
+    "states": [
+     "Maharashtra"
+    ]
+   },
+   "notes": [
+    "For a son, daughter, wife or widow of an ex-serviceman.",
+    "You need an eligibility certificate from the district Sainik welfare board."
+   ],
+   "docs": [
+    "Ex-serviceman’s discharge book or identity card",
+    "Fee receipt",
+    "Domicile certificate"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "sun",
+    "emblem": "signal"
+   },
+   "find": [
+    "sainik",
+    "army"
+   ]
+  },
+  {
+   "id": "mh-eklavya",
+   "name": "Eklavya Scholarship for postgraduates, Maharashtra",
+   "short": "Eklavya PG",
+   "provider": "Directorate of Higher Education, Maharashtra",
+   "source": "MahaDBT, Government of Maharashtra",
+   "url": "https://mahadbt2.maharashtra.gov.in/",
+   "guideline": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A1655B141877065672B6A562E1EC5891E6D5A884AC6702F5D",
+   "amount": 5000,
+   "amountText": "₹5,000",
+   "opened": "2026-06-01",
+   "deadline": null,
+   "dateNote": "Open now. The site shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "pg"
+    ],
+    "courses": [
+     "arts",
+     "commerce",
+     "law",
+     "science"
+    ],
+    "incomeMax": 75000,
+    "marks": {
+     "qual": 60
+    },
+    "states": [
+     "Maharashtra"
+    ]
+   },
+   "notes": [
+    "Science graduates need 70%.",
+    "Students are chosen on merit. You must not have a job, not even a part-time one.",
+    "Only for study in Maharashtra."
+   ],
+   "docs": [
+    "Income certificate",
+    "Degree marksheet",
+    "Domicile certificate",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "red",
+    "emblem": "telescope"
+   },
+   "find": [
+    "eklavya",
+    "ma",
+    "mcom",
+    "msc",
+    "llm"
+   ]
+  },
+  {
+   "id": "up-general-school",
+   "name": "Scholarship for General category students in Class 9 and 10, Uttar Pradesh",
+   "short": "UP General 9–10",
+   "provider": "Social Welfare Department, Uttar Pradesh",
+   "source": "UP Scholarship",
+   "url": "https://scholarship.up.gov.in/",
+   "guideline": "https://scholarship.up.gov.in/pdfs/go/202324/Adobe%20Scan%2028-Sept-2023%20gen%20pre.pdf",
+   "amount": 3000,
+   "amountText": "₹3,000 a year",
+   "opened": "2026-08-11",
+   "deadline": "2026-09-21",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class9",
+     "class10"
+    ],
+    "incomeMax": 250000,
+    "categories": [
+     "General",
+     "EWS"
+    ],
+    "states": [
+     "Uttar Pradesh"
+    ]
+   },
+   "notes": [
+    "You must be 12 to 20 years old on 1 July, and in a government, aided or UP Board school.",
+    "Students of minority communities apply through the Minority Welfare Department on the same website.",
+    "Not with any other scholarship."
+   ],
+   "docs": [
+    "Income certificate",
+    "Last marksheet",
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Photo"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "blue",
+    "emblem": "bell"
+   },
+   "find": [
+    "purvdasham",
+    "samanya",
+    "up scholarship"
+   ]
+  },
+  {
+   "id": "up-general-inter",
+   "name": "Scholarship for General category students in Class 11 and 12, Uttar Pradesh",
+   "short": "UP General 11–12",
+   "provider": "Social Welfare Department, Uttar Pradesh",
+   "source": "UP Scholarship",
+   "url": "https://scholarship.up.gov.in/",
+   "amount": null,
+   "amountText": "Fees that are not refundable, plus an allowance",
+   "opened": "2026-08-11",
+   "deadline": "2026-09-21",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class11",
+     "class12"
+    ],
+    "only": {
+     "label": "Income limit",
+     "text": "The rules leave the income limit to a separate order that we could not find. Check the number on the website"
+    },
+    "categories": [
+     "General",
+     "EWS"
+    ],
+    "states": [
+     "Uttar Pradesh"
+    ]
+   },
+   "notes": [
+    "You need 75% attendance.",
+    "Students of minority communities apply through the Minority Welfare Department on the same website.",
+    "Not with any other scholarship."
+   ],
+   "docs": [
+    "Income certificate",
+    "Domicile certificate",
+    "Class 10 marksheet",
+    "Fee receipt",
+    "Aadhaar-linked bank account",
+    "Photo"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "green",
+    "emblem": "pencil"
+   },
+   "find": [
+    "dashmottar",
+    "samanya",
+    "intermediate",
+    "up scholarship"
+   ]
+  },
+  {
+   "id": "up-general-college",
+   "name": "Scholarship for General category students after Class 12, Uttar Pradesh",
+   "short": "UP General Degree",
+   "provider": "Social Welfare Department, Uttar Pradesh",
+   "source": "UP Scholarship",
+   "url": "https://scholarship.up.gov.in/",
+   "amount": null,
+   "amountText": "Your fees, up to ₹10,000 to ₹50,000 a year depending on the course, plus an allowance",
+   "opened": "2026-09-15",
+   "deadline": "2026-10-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "only": {
+     "label": "Income limit",
+     "text": "The rules leave the income limit to a separate order that we could not find. Check the number on the website"
+    },
+    "categories": [
+     "General",
+     "EWS"
+    ],
+    "states": [
+     "Uttar Pradesh"
+    ]
+   },
+   "notes": [
+    "For a professional course at a private college you need 60% in Class 12, or 55% in your degree if the course comes after a degree.",
+    "Not for management quota or spot admission seats, or for distance courses. You need 75% attendance.",
+    "Students of minority communities apply through the Minority Welfare Department on the same website.",
+    "Not with any other scholarship."
+   ],
+   "docs": [
+    "Income certificate",
+    "Domicile certificate",
+    "Last marksheet",
+    "Fee receipt",
+    "Aadhaar-linked bank account",
+    "Photo"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "pink",
+    "emblem": "boat"
+   },
+   "find": [
+    "dashmottar",
+    "samanya",
+    "fee reimbursement",
+    "up scholarship"
+   ]
+  },
+  {
+   "id": "bihar-inter-girls",
+   "name": "Mukhyamantri Kanya Utthan Yojana, for girls who passed Class 12 in Bihar",
+   "short": "Kanya Utthan 12th",
+   "provider": "Education Department, Bihar",
+   "source": "Medhasoft, Government of Bihar",
+   "url": "https://medhasoft.bihar.gov.in/",
+   "guideline": "https://medhasoft.bihar.gov.in/Inter2627/Notification.pdf",
+   "amount": 25000,
+   "amountText": "₹25,000, once",
+   "once": true,
+   "opened": "2026-05-25",
+   "deadline": null,
+   "dateNote": "Open now. The site shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "iti",
+     "diploma",
+     "ug"
+    ],
+    "years": [
+     1
+    ],
+    "genders": [
+     "female"
+    ],
+    "states": [
+     "Bihar"
+    ],
+    "only": {
+     "label": "Your Class 12",
+     "text": "Only if you passed Class 12 in Bihar in 2026 and were not married when the result came out"
+    }
+   },
+   "notes": [
+    "The bank account must be your own, in a branch in Bihar, and linked to your Aadhaar.",
+    "Type your details exactly as they are on your marksheet."
+   ],
+   "docs": [
+    "Class 12 marksheet",
+    "Aadhaar card",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "sky",
+    "emblem": "medal"
+   },
+   "find": [
+    "inter pass",
+    "intermediate",
+    "balika protsahan",
+    "medhasoft"
+   ]
+  },
+  {
+   "id": "bihar-matric",
+   "name": "Award for students who passed Class 10 in Bihar in 2026",
+   "short": "Bihar Matric 2026",
+   "provider": "Education Department, Bihar",
+   "source": "Medhasoft, Government of Bihar",
+   "url": "https://medhasoft.bihar.gov.in/",
+   "amount": null,
+   "amountText": "A one-time award. The official site does not show the amount",
+   "once": true,
+   "opened": "2026-05-25",
+   "deadline": null,
+   "dateNote": "Open now. The site shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class11",
+     "iti",
+     "diploma"
+    ],
+    "states": [
+     "Bihar"
+    ],
+    "only": {
+     "label": "Your Class 10",
+     "text": "Only if you passed Class 10 from the Bihar board in 2026 and were not married when the result came out"
+    }
+   },
+   "notes": [
+    "The bank account must be your own and linked to your Aadhaar. Type your details exactly as they are on your marksheet.",
+    "The site names both boys and girls, but not which division you need. Its help desk can tell you."
+   ],
+   "docs": [
+    "Class 10 marksheet",
+    "Aadhaar card",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "night",
+    "emblem": "bell"
+   },
+   "find": [
+    "matric",
+    "balak",
+    "balika protsahan",
+    "medhasoft",
+    "10th pass"
+   ]
+  },
+  {
+   "id": "bihar-inter-sc-st",
+   "name": "Award for SC and ST girls who passed Class 12 in Bihar",
+   "short": "Bihar SC ST 12th",
+   "provider": "Education Department, Bihar",
+   "source": "Medhasoft, Government of Bihar",
+   "url": "https://medhasoft.bihar.gov.in/",
+   "amount": null,
+   "amountText": "A one-time award. The official site does not show the amount",
+   "once": true,
+   "opened": "2026-05-25",
+   "deadline": null,
+   "dateNote": "Open now. The site shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "iti",
+     "diploma",
+     "ug"
+    ],
+    "years": [
+     1
+    ],
+    "genders": [
+     "female"
+    ],
+    "categories": [
+     "SC",
+     "ST"
+    ],
+    "states": [
+     "Bihar"
+    ],
+    "only": {
+     "label": "Your Class 12",
+     "text": "Only if you passed Class 12 from the Bihar board in 2026 in the first or second division"
+    }
+   },
+   "notes": [
+    "The bank account must be your own and linked to your Aadhaar. Type your details exactly as they are on your marksheet."
+   ],
+   "docs": [
+    "Class 12 marksheet",
+    "Caste certificate",
+    "Aadhaar card",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "sun",
+    "emblem": "gem"
+   },
+   "find": [
+    "medhavriti",
+    "intermediate",
+    "medhasoft"
+   ]
+  },
+  {
+   "id": "jh-savitribai",
+   "name": "Savitribai Phule Kishori Samriddhi Yojana, Jharkhand",
+   "short": "Savitribai Phule",
+   "provider": "Government of Jharkhand",
+   "source": "Savitribai Phule Kishori Samriddhi Yojana",
+   "url": "https://savitribaipksy.jharkhand.gov.in/",
+   "guideline": "https://savitribaipksy.jharkhand.gov.in/about",
+   "amount": 2500,
+   "amounts": [
+    {
+     "levels": [
+      "class10",
+      "class11",
+      "class12"
+     ],
+     "amount": 5000
+    }
+   ],
+   "amountText": "₹2,500 a year in Class 8 and 9, ₹5,000 a year in Class 10, 11 and 12, and ₹20,000 once at 18",
+   "deadline": null,
+   "dateNote": "Ask your school for the last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class9",
+     "class10",
+     "class11",
+     "class12"
+    ],
+    "genders": [
+     "female"
+    ],
+    "states": [
+     "Jharkhand"
+    ],
+    "only": {
+     "label": "Your family",
+     "text": "For the first two daughters. Your parents must not have a government job or pension, or pay income tax"
+    }
+   },
+   "notes": [
+    "Your school or anganwadi sends the form. It is for girls in government and aided schools.",
+    "You get the ₹20,000 after you turn 18 and before you turn 19, with a voter card.",
+    "Some of these limits are lifted for girls with a disability."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Birth certificate",
+    "School or college identity card"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "red",
+    "emblem": "bird"
+   },
+   "find": [
+    "kishori",
+    "sukanya",
+    "ladli"
+   ]
+  },
+  {
+   "id": "wb-svmcm",
+   "name": "Swami Vivekananda Merit-cum-Means Scholarship, West Bengal",
+   "short": "Vivekananda SVMCM",
+   "provider": "Government of West Bengal",
+   "source": "SVMCM portal, West Bengal",
+   "url": "https://svmcm.wb.gov.in/",
+   "guideline": "https://svmcm.wb.gov.in/page/about.php",
+   "amount": 12000,
+   "amounts": [
+    {
+     "levels": [
+      "diploma"
+     ],
+     "amount": 18000
+    },
+    {
+     "levels": [
+      "ug"
+     ],
+     "courses": [
+      "engineering",
+      "architecture",
+      "pharmacy",
+      "mbbs",
+      "dental"
+     ],
+     "amount": 60000
+    },
+    {
+     "levels": [
+      "ug"
+     ],
+     "courses": [
+      "computer",
+      "nursing",
+      "ayush",
+      "alliedhealth",
+      "agriculture",
+      "veterinary",
+      "design",
+      "management",
+      "hotel",
+      "science",
+      "law",
+      "education"
+     ],
+     "amount": 18000
+    }
+   ],
+   "amountText": "A month: ₹1,000 in Class 11 and 12 and in arts or commerce, ₹1,500 in science and in a polytechnic, ₹5,000 in engineering and medicine",
+   "deadline": "2026-12-18",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class11",
+     "class12",
+     "diploma",
+     "ug"
+    ],
+    "states": [
+     "West Bengal"
+    ],
+    "incomeMax": 250000,
+    "marks": {
+     "qual": 60
+    },
+    "only": {
+     "label": "Your board and college",
+     "text": "For students of the state’s own boards, at a college or school in West Bengal"
+    }
+   },
+   "notes": [
+    "Students are chosen on marks. New forms are for the first year, and after that you renew it.",
+    "Not with another government scholarship. You must study in West Bengal."
+   ],
+   "docs": [
+    "Class 10 marksheet",
+    "Last marksheet",
+    "Income certificate",
+    "Identity proof",
+    "Bank passbook",
+    "Admission letter"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "blue",
+    "emblem": "boat"
+   },
+   "find": [
+    "swami vivekananda",
+    "bikash bhavan",
+    "svmcm"
+   ]
+  },
+  {
+   "id": "wb-svmcm-pg",
+   "name": "Swami Vivekananda Scholarship for postgraduates, West Bengal",
+   "short": "Vivekananda PG",
+   "provider": "Government of West Bengal",
+   "source": "SVMCM portal, West Bengal",
+   "url": "https://svmcm.wb.gov.in/",
+   "guideline": "https://svmcm.wb.gov.in/page/about.php",
+   "amount": 24000,
+   "amounts": [
+    {
+     "courses": [
+      "engineering",
+      "architecture",
+      "pharmacy"
+     ],
+     "amount": 60000
+    },
+    {
+     "courses": [
+      "science",
+      "computer",
+      "nursing",
+      "ayush",
+      "alliedhealth",
+      "agriculture",
+      "veterinary",
+      "design",
+      "management",
+      "hotel",
+      "law",
+      "education"
+     ],
+     "amount": 30000
+    }
+   ],
+   "amountText": "A month: ₹2,000 in arts and commerce, ₹2,500 in science and professional courses, ₹5,000 in engineering",
+   "deadline": "2026-12-18",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "pg"
+    ],
+    "states": [
+     "West Bengal"
+    ],
+    "incomeMax": 250000,
+    "marks": {
+     "qual": 53
+    },
+    "only": {
+     "label": "Your degree",
+     "text": "The 53% is counted in your honours subject. Engineering and other technical courses need 55%"
+    }
+   },
+   "notes": [
+    "Not with another government scholarship. You must study in West Bengal."
+   ],
+   "docs": [
+    "Class 10 marksheet",
+    "Degree marksheet",
+    "Income certificate",
+    "Identity proof",
+    "Bank passbook",
+    "Admission letter"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "green",
+    "emblem": "telescope"
+   },
+   "find": [
+    "swami vivekananda",
+    "svmcm"
+   ]
+  },
+  {
+   "id": "wb-kanyashree-k3",
+   "name": "Kanyashree K3, for girls in postgraduate courses, West Bengal",
+   "short": "Kanyashree K3",
+   "provider": "Government of West Bengal",
+   "source": "SVMCM portal, West Bengal",
+   "url": "https://svmcm.wb.gov.in/",
+   "guideline": "https://svmcm.wb.gov.in/page/about.php",
+   "amount": 24000,
+   "amounts": [
+    {
+     "courses": [
+      "science"
+     ],
+     "amount": 30000
+    }
+   ],
+   "amountText": "A month: ₹2,000 in arts and commerce, ₹2,500 in science",
+   "deadline": "2026-12-18",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "pg"
+    ],
+    "genders": [
+     "female"
+    ],
+    "courses": [
+     "arts",
+     "commerce",
+     "science"
+    ],
+    "states": [
+     "West Bengal"
+    ],
+    "marks": {
+     "qual": 45
+    },
+    "only": {
+     "label": "The grant you had",
+     "text": "Only if you got the Kanyashree K2 grant, with no gap year before your postgraduate course"
+    }
+   },
+   "notes": [
+    "There is no income limit.",
+    "Not with another government scholarship. You must study in West Bengal."
+   ],
+   "docs": [
+    "Class 10 marksheet",
+    "Degree marksheet",
+    "Identity proof",
+    "Bank passbook",
+    "Admission letter"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "pink",
+    "emblem": "bird"
+   },
+   "find": [
+    "k3",
+    "svmcm",
+    "kanyashree prakalpa"
+   ]
+  },
+  {
+   "id": "wb-svmcm-research",
+   "name": "Swami Vivekananda support for PhD students without NET, West Bengal",
+   "short": "Vivekananda PhD",
+   "provider": "Government of West Bengal",
+   "source": "SVMCM portal, West Bengal",
+   "url": "https://svmcm.wb.gov.in/",
+   "guideline": "https://svmcm.wb.gov.in/page/about.php",
+   "amount": 96000,
+   "amountText": "₹8,000 a month for a PhD, for up to four years",
+   "deadline": "2026-12-18",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "phd"
+    ],
+    "states": [
+     "West Bengal"
+    ],
+    "only": {
+     "label": "Your fellowship",
+     "text": "Only for full-time PhD students who have no NET fellowship"
+    }
+   },
+   "notes": [
+    "There is no income limit. An MPhil pays ₹5,000 a month for up to two years.",
+    "Not with another government scholarship. You must study in West Bengal."
+   ],
+   "docs": [
+    "Degree marksheet",
+    "Identity proof",
+    "Bank passbook",
+    "Admission letter"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "sky",
+    "emblem": "flask"
+   },
+   "find": [
+    "non net",
+    "svmcm",
+    "mphil"
+   ]
+  },
+  {
+   "id": "mp-medhavi",
+   "name": "Mukhyamantri Medhavi Vidyarthi Yojana, Madhya Pradesh",
+   "short": "MP Medhavi",
+   "provider": "Government of Madhya Pradesh",
+   "source": "MMVY portal, Madhya Pradesh",
+   "url": "https://medhavikalyan.mp.gov.in/MMVY.aspx",
+   "guideline": "https://medhavikalyan.mp.gov.in/MedhaviChhatra/Resources/Files/Consolidated_Order_Latest_2026.pdf",
+   "amount": null,
+   "amountText": "All your fees at a government college, or up to ₹1.5 lakh a year at a private engineering college",
+   "deadline": null,
+   "dateNote": "Open now. The site shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "diploma",
+     "ug"
+    ],
+    "states": [
+     "Madhya Pradesh"
+    ],
+    "incomeMax": 800000,
+    "incomeStrict": true,
+    "marks": {
+     "c12": 85,
+     "lower": {
+      "c12": 70,
+      "ask": "students of the MP Board"
+     }
+    }
+   },
+   "notes": [
+    "For a private engineering college your JEE Main rank must be within 1,50,000.",
+    "If you get another scholarship, this one pays only the difference.",
+    "The order does not list the papers, so ask your college office."
+   ],
+   "docs": [
+    "Domicile certificate",
+    "Income certificate",
+    "Class 10 marksheet",
+    "Class 12 marksheet",
+    "Admission letter",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "night",
+    "emblem": "rocket"
+   },
+   "find": [
+    "mmvy",
+    "medhavi chhatra"
+   ]
+  },
+  {
+   "id": "mp-gaon-ki-beti",
+   "name": "Gaon Ki Beti and Pratibha Kiran, for girls in Madhya Pradesh",
+   "short": "Gaon Ki Beti",
+   "provider": "Higher Education Department, Madhya Pradesh",
+   "source": "Madhya Pradesh State Scholarship Portal",
+   "url": "https://hescholarship.mp.gov.in/",
+   "guideline": "https://highereducation.mp.gov.in/?page=a%2Fl6c0hzsecoQ0GSYBnewA%3D%3D&leftid=ZnGWU%2BxYVl5%2BNBOUmwU4dg%3D%3D",
+   "amount": 5000,
+   "amountText": "₹500 a month for ten months, which is ₹5,000 a year",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "genders": [
+     "female"
+    ],
+    "states": [
+     "Madhya Pradesh"
+    ],
+    "marks": {
+     "c12": 60
+    },
+    "only": {
+     "label": "Your home and school",
+     "text": "Gaon Ki Beti is for girls who live in a village and passed Class 12 there. Pratibha Kiran is for girls from a town, with a family below the poverty line"
+    }
+   },
+   "notes": [
+    "You can hold it together with other scholarships.",
+    "The head of your college approves it. The website does not list the papers, so ask your college office."
+   ],
+   "docs": [
+    "Class 12 marksheet",
+    "Domicile certificate",
+    "School or college identity card",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "sun",
+    "emblem": "satchel"
+   },
+   "find": [
+    "pratibha kiran",
+    "village girls",
+    "bpl"
+   ]
+  },
+  {
+   "id": "mp-jankalyan",
+   "name": "Mukhyamantri Jankalyan Shiksha Protsahan Yojana, Madhya Pradesh",
+   "short": "MP Jankalyan",
+   "provider": "Government of Madhya Pradesh",
+   "source": "Medhavi Kalyan portal, Madhya Pradesh",
+   "url": "https://medhavikalyan.mp.gov.in/sambalscholarship/default.aspx",
+   "guideline": "https://highereducation.mp.gov.in/?page=zm37jeJqrlEi1vT2PvX%2F9Q%3D%3D&leftid=q06iroh787DN%2F4t8EyP82w%3D%3D",
+   "amount": null,
+   "amountText": "All your college fees, except mess fees and caution money",
+   "deadline": null,
+   "dateNote": "Open now. The site shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "states": [
+     "Madhya Pradesh"
+    ],
+    "flagsAny": [
+     "labourCard"
+    ],
+    "only": {
+     "label": "Your parent’s card",
+     "text": "Your mother or father must be registered as an unorganised worker with the state’s labour department (Sambal)"
+    }
+   },
+   "notes": [
+    "For government and aided colleges.",
+    "Take your parent’s registration card with you when you join the college."
+   ],
+   "docs": [
+    "Parent’s worker identity card",
+    "Admission letter",
+    "Last marksheet",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "red",
+    "emblem": "tiffin"
+   },
+   "find": [
+    "sambal",
+    "mmjky",
+    "labour"
+   ]
+  },
+  {
+   "id": "rj-sarvajan",
+   "name": "Mukhyamantri Sarvajan Uchch Shiksha Scholarship, Rajasthan",
+   "short": "Sarvajan Higher",
+   "provider": "Social Justice and Empowerment Department, Rajasthan",
+   "source": "Rajasthan Scholarship Portal",
+   "url": "https://sjmsnew.rajasthan.gov.in/scholarship/",
+   "amount": null,
+   "amountText": "Help with the fees of a national-level institute. The order does not show the amount",
+   "opened": "2026-08-15",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "states": [
+     "Rajasthan"
+    ],
+    "incomeMax": 500000,
+    "incomeStrict": true,
+    "only": {
+     "label": "Your institute",
+     "text": "Only for the national-level institutes on the department’s list"
+    }
+   },
+   "notes": [
+    "It is open to students of every category.",
+    "You sign in with a Rajasthan SSO ID."
+   ],
+   "docs": [
+    "Domicile certificate",
+    "Income certificate",
+    "Last marksheet",
+    "Admission letter",
+    "Fee receipt",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "blue",
+    "emblem": "plane"
+   },
+   "find": [
+    "sso",
+    "iit",
+    "iim",
+    "nit"
+   ]
+  },
+  {
+   "id": "rj-cm-higher",
+   "name": "Chief Minister Higher Education Scholarship, Rajasthan",
+   "short": "CM Higher Study",
+   "provider": "College Education Department, Rajasthan",
+   "source": "College Education Department, Rajasthan",
+   "url": "https://hte.rajasthan.gov.in/GovernmentCollegeKaman/80563",
+   "amount": 5000,
+   "amountText": "₹500 a month for up to ten months a year, or ₹1,000 a month if you are disabled",
+   "deadline": null,
+   "dateNote": "Ask your college for the last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "states": [
+     "Rajasthan"
+    ],
+    "incomeMax": 250000,
+    "marks": {
+     "c12": 60
+    },
+    "only": {
+     "label": "The merit list",
+     "text": "Only if you are among the first 1 lakh students in the Rajasthan Board’s Class 12 merit list"
+    }
+   },
+   "notes": [
+    "Not with any other scholarship. You can get it for up to five years.",
+    "The rules are on a government college’s page. Apply through your own college."
+   ],
+   "docs": [
+    "Class 12 marksheet",
+    "Income certificate",
+    "Domicile certificate",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "green",
+    "emblem": "book"
+   },
+   "find": [
+    "uchch shiksha",
+    "rbse",
+    "mukhyamantri"
+   ]
+  },
+  {
+   "id": "gj-mysy",
+   "name": "Mukhyamantri Yuva Swavalamban Yojana (MYSY), Gujarat",
+   "short": "MYSY Gujarat",
+   "provider": "Education Department, Gujarat",
+   "source": "MYSY portal, Gujarat",
+   "url": "https://mysy.gujarat.gov.in/",
+   "guideline": "https://mysy.gujarat.gov.in/NoticeFile.ashx?f=Important_instruction_2026-27__3__20261007151353.pdf",
+   "amount": 10000,
+   "amounts": [
+    {
+     "levels": [
+      "diploma"
+     ],
+     "amount": 25000
+    },
+    {
+     "levels": [
+      "ug"
+     ],
+     "courses": [
+      "mbbs",
+      "dental"
+     ],
+     "amount": 200000
+    },
+    {
+     "levels": [
+      "ug"
+     ],
+     "courses": [
+      "engineering",
+      "pharmacy",
+      "architecture",
+      "agriculture",
+      "ayush",
+      "nursing",
+      "alliedhealth",
+      "veterinary"
+     ],
+     "amount": 50000
+    }
+   ],
+   "amountText": "Half your tuition fee, up to ₹2 lakh a year in medicine, ₹50,000 in engineering and other professional degrees, ₹25,000 in a diploma and ₹10,000 in other degrees",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "diploma",
+     "ug"
+    ],
+    "states": [
+     "Gujarat"
+    ],
+    "incomeMax": 600000,
+    "only": {
+     "label": "Your result",
+     "text": "You need 80 percentile in Class 12 for a degree, or in Class 10 for a diploma. To join a degree after a diploma you need 65% in the diploma"
+    }
+   },
+   "notes": [
+    "The form closes at 6 pm. Take your papers to a help centre by 7 January 2027.",
+    "You also get ₹12,000 a year if you live away from your home taluka without a place in a government hostel, and ₹3,000 to ₹10,000 once for books and tools.",
+    "If you did not apply in your first year, you can still apply now. You can hold it together with CMSS, but not with another government scholarship."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Class 10 marksheet",
+    "Class 12 marksheet",
+    "Income certificate",
+    "Admission letter",
+    "Fee receipt",
+    "Bonafide certificate",
+    "Bank passbook"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "pink",
+    "emblem": "gear"
+   },
+   "find": [
+    "mysy",
+    "swavlamban",
+    "percentile"
+   ]
+  },
+  {
+   "id": "gj-cmss",
+   "name": "Chief Minister’s Scholarship Scheme (CMSS), Gujarat",
+   "short": "CMSS Gujarat",
+   "provider": "Education Department, Gujarat",
+   "source": "CMSS portal, Gujarat",
+   "url": "https://scholarships.gujarat.gov.in/",
+   "guideline": "https://dte.gujarat.gov.in/Home/dte/CMSS",
+   "amount": 10000,
+   "amounts": [
+    {
+     "levels": [
+      "diploma"
+     ],
+     "amount": 50000
+    },
+    {
+     "levels": [
+      "ug"
+     ],
+     "courses": [
+      "mbbs",
+      "dental"
+     ],
+     "amount": 500000
+    },
+    {
+     "levels": [
+      "ug"
+     ],
+     "courses": [
+      "engineering",
+      "pharmacy",
+      "ayush",
+      "nursing",
+      "alliedhealth"
+     ],
+     "amount": 100000
+    }
+   ],
+   "amountText": "Tuition fees, up to ₹5 lakh a year in medicine, ₹1 lakh in engineering and other professional degrees, ₹50,000 in a diploma and ₹10,000 in other degrees",
+   "deadline": "2026-12-28",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "diploma",
+     "ug"
+    ],
+    "states": [
+     "Gujarat"
+    ],
+    "incomeMax": 450000,
+    "only": {
+     "label": "Your group",
+     "text": "For seven groups: girls from talukas where fewer than half the women can read, orphans, children of a widow, divorced or separated mother, children of workers with a labour card, a 40% disability of the student or a parent, and families of forces or police members who died or were disabled"
+    }
+   },
+   "notes": [
+    "The form closes at 6 pm. Give your papers by 4 January 2027.",
+    "There are 2,500 places a year, given on marks. You can hold it together with MYSY."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Class 10 marksheet",
+    "Class 12 marksheet",
+    "Income certificate",
+    "Admission letter",
+    "Fee receipt",
+    "Bank passbook"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "sky",
+    "emblem": "signal"
+   },
+   "find": [
+    "cmss",
+    "widow",
+    "labour card"
+   ]
+  },
+  {
+   "id": "gj-shodh",
+   "name": "SHODH scholarship for PhD students, Gujarat",
+   "short": "SHODH PhD",
+   "provider": "Education Department, Gujarat",
+   "source": "SHODH portal, Gujarat",
+   "url": "https://shodh.gujarat.gov.in/",
+   "guideline": "https://kcg.gujarat.gov.in/shodh-scheme-developing-high-quality-research",
+   "amount": 200000,
+   "amountText": "₹15,000 a month and ₹20,000 a year, for two years",
+   "opened": "2026-09-01",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "phd"
+    ],
+    "marks": {
+     "qual": 55,
+     "lower": {
+      "categories": [
+       "SC",
+       "ST",
+       "OBC"
+      ],
+      "disability": 40,
+      "qual": 50
+     }
+    },
+    "only": {
+     "label": "Your university",
+     "text": "Only for a full-time PhD at a university or research institute in Gujarat, and not at an institute of national importance"
+    }
+   },
+   "notes": [
+    "The form closes at 6 pm. Your university’s nodal officer checks the papers until 5 January 2027.",
+    "Not if you get any other research fellowship, or have a job or income."
+   ],
+   "docs": [
+    "Degree marksheet",
+    "Admission letter",
+    "Bonafide certificate",
+    "Caste certificate",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "night",
+    "emblem": "telescope"
+   },
+   "find": [
+    "research",
+    "kcg"
+   ]
+  },
+  {
+   "id": "gj-namo-lakshmi",
+   "name": "Namo Lakshmi, for girls in Class 9 to 12, Gujarat",
+   "short": "Namo Lakshmi",
+   "provider": "Education Department, Gujarat",
+   "source": "Education Department, Gujarat",
+   "url": "https://education.gujarat.gov.in/KeyInitiativePageDetails/0oANNpkuj1GNk3F1JWMjGw==",
+   "guideline": "https://egram.gujarat.gov.in/Gallery/grs/GRSsu12072024.pdf",
+   "amount": 5000,
+   "amounts": [
+    {
+     "levels": [
+      "class10"
+     ],
+     "amount": 15000
+    },
+    {
+     "levels": [
+      "class11"
+     ],
+     "amount": 7500
+    },
+    {
+     "levels": [
+      "class12"
+     ],
+     "amount": 22500
+    }
+   ],
+   "amountText": "₹500 a month in Class 9 and 10, ₹750 a month in Class 11 and 12, plus ₹10,000 when you pass Class 10 and ₹15,000 when you pass Class 12",
+   "deadline": null,
+   "dateNote": "Ask your school. It fills in the form",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class9",
+     "class10",
+     "class11",
+     "class12"
+    ],
+    "genders": [
+     "female"
+    ],
+    "states": [
+     "Gujarat"
+    ],
+    "only": {
+     "label": "Your earlier school",
+     "text": "Open to you if you studied up to Class 8 in a government or aided school, or free under RTE. If not, your family income must be ₹6 lakh or less"
+    }
+   },
+   "notes": [
+    "Your school fills in the form. You do not apply anywhere yourself.",
+    "It is ₹50,000 in all over the four years."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Bank passbook",
+    "Income certificate",
+    "Last marksheet"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "sun",
+    "emblem": "medal"
+   },
+   "find": [
+    "namo laxmi",
+    "nly"
+   ]
+  },
+  {
+   "id": "ka-minority",
+   "name": "Fee refund and post-matric scholarship for minority students, Karnataka",
+   "short": "KA Minority",
+   "provider": "Directorate of Minorities, Karnataka",
+   "source": "Karnataka State Scholarship Portal",
+   "url": "https://ssp.karnataka.gov.in/",
+   "amount": null,
+   "amountText": "A refund of fees or a yearly scholarship. The portal does not show how much.",
+   "deadline": "2026-12-30",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class11",
+     "class12",
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "incomeMax": 250000,
+    "marks": {
+     "prev": 50
+    },
+    "only": {
+     "label": "Your community",
+     "text": "For Muslim, Christian, Jain, Buddhist, Sikh and Parsi students"
+    },
+    "states": [
+     "Karnataka"
+    ]
+   },
+   "notes": [
+    "The limit of ₹2.5 lakh is for professional courses. For all other courses it is ₹2 lakh.",
+    "If you asked for a seat in a minority hostel and did not get one, the same portal has Vidyasiri for minorities: ₹1,500 a month for ten months."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "red",
+    "emblem": "gem"
+   },
+   "find": [
+    "muslim",
+    "jain",
+    "christian",
+    "vidyasiri",
+    "arivu"
+   ]
+  },
+  {
+   "id": "ka-vidyasiri",
+   "name": "Vidyasiri food and stay help for backward class students, Karnataka",
+   "short": "Vidyasiri",
+   "provider": "Backward Classes Welfare Department, Karnataka",
+   "source": "Karnataka State Scholarship Portal",
+   "url": "https://ssp.karnataka.gov.in/",
+   "guideline": "https://bcwd.karnataka.gov.in/44/vidyasiri/en",
+   "amount": 15000,
+   "amountText": "₹1,500 a month for ten months, which is ₹15,000 a year",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class11",
+     "class12",
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "categories": [
+     "OBC",
+     "DNT"
+    ],
+    "incomeMax": 250000,
+    "marks": {
+     "prev": 55
+    },
+    "only": {
+     "label": "Your group and home",
+     "text": "Category 1 needs an income of ₹2.5 lakh or less and 55% marks. Categories 2A, 3A and 3B need ₹1 lakh or less and 65%. You must live away from home without a place in a government hostel"
+    },
+    "states": [
+     "Karnataka"
+    ]
+   },
+   "notes": [
+    "Your home should be in a village, at least 5 km from the college, or in another town.",
+    "You can take this or the post-matric scholarship, not both.",
+    "Not for management quota or evening college seats."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Caste certificate",
+    "Income certificate",
+    "Last marksheet",
+    "Domicile certificate"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "blue",
+    "emblem": "tiffin"
+   },
+   "find": [
+    "hostel",
+    "food",
+    "category 1",
+    "2a",
+    "3a",
+    "3b"
+   ]
+  },
+  {
+   "id": "ka-raitha",
+   "name": "Raitha Vidya Nidhi, for children of farmers and farm workers, Karnataka",
+   "short": "Raitha Vidya",
+   "provider": "Agriculture Department, Karnataka",
+   "source": "Karnataka State Scholarship Portal",
+   "url": "https://ssp.karnataka.gov.in/",
+   "guideline": "https://raitamitra.karnataka.gov.in/uploads/2026-27gud_1788854334.pdf",
+   "amount": 2500,
+   "amounts": [
+    {
+     "levels": [
+      "pg"
+     ],
+     "genders": [
+      "female"
+     ],
+     "amount": 11000
+    },
+    {
+     "levels": [
+      "pg"
+     ],
+     "amount": 10000
+    },
+    {
+     "levels": [
+      "ug"
+     ],
+     "courses": [
+      "mbbs",
+      "engineering"
+     ],
+     "genders": [
+      "female"
+     ],
+     "amount": 11000
+    },
+    {
+     "levels": [
+      "ug"
+     ],
+     "courses": [
+      "mbbs",
+      "engineering"
+     ],
+     "amount": 10000
+    },
+    {
+     "levels": [
+      "ug"
+     ],
+     "courses": [
+      "law",
+      "nursing",
+      "pharmacy",
+      "alliedhealth"
+     ],
+     "genders": [
+      "female"
+     ],
+     "amount": 8000
+    },
+    {
+     "levels": [
+      "ug"
+     ],
+     "courses": [
+      "law",
+      "nursing",
+      "pharmacy",
+      "alliedhealth"
+     ],
+     "amount": 7500
+    },
+    {
+     "levels": [
+      "ug"
+     ],
+     "genders": [
+      "female"
+     ],
+     "amount": 5500
+    },
+    {
+     "levels": [
+      "ug"
+     ],
+     "amount": 5000
+    },
+    {
+     "genders": [
+      "female"
+     ],
+     "amount": 3000
+    }
+   ],
+   "amountText": "A year: ₹2,500 in Class 11 and 12, ITI and diploma, ₹5,000 in BA, BSc or BCom, ₹7,500 in law, nursing or pharmacy, ₹10,000 in medicine, engineering and all PG courses. Girls get ₹500 to ₹1,000 more",
+   "deadline": null,
+   "dateNote": "The portal shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class11",
+     "class12",
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "incomeMax": 250000,
+    "flagsAny": [
+     "farmerFamily"
+    ],
+    "states": [
+     "Karnataka"
+    ]
+   },
+   "notes": [
+    "A parent must be in the state’s FRUITS register: with land for farmers, without land for farm workers.",
+    "Not if you get a scholarship from another department.",
+    "The money goes straight to your bank account."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "green",
+    "emblem": "bee"
+   },
+   "find": [
+    "farmer",
+    "raita",
+    "fruits id",
+    "vidya nidhi",
+    "agricultural labour"
+   ]
+  },
+  {
+   "id": "ka-raitha-girls",
+   "name": "Raitha Vidya Nidhi for girls in Class 9 and 10, Karnataka",
+   "short": "Raitha Girls",
+   "provider": "Agriculture Department, Karnataka",
+   "source": "Karnataka State Scholarship Portal",
+   "url": "https://ssp.karnataka.gov.in/",
+   "guideline": "https://raitamitra.karnataka.gov.in/uploads/2026-27gud_1788854334.pdf",
+   "amount": 2000,
+   "amountText": "₹2,000 a year",
+   "deadline": null,
+   "dateNote": "Ask your school for the last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class9",
+     "class10"
+    ],
+    "genders": [
+     "female"
+    ],
+    "incomeMax": 250000,
+    "flagsAny": [
+     "farmerFamily"
+    ],
+    "states": [
+     "Karnataka"
+    ]
+   },
+   "notes": [
+    "For daughters of farmers and farm workers. Girls in Class 8 get it too.",
+    "A parent must be in the state’s FRUITS register: with land for farmers, without land for farm workers."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Income certificate"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "pink",
+    "emblem": "bird"
+   },
+   "find": [
+    "farmer",
+    "raita",
+    "vidya nidhi"
+   ]
+  },
+  {
+   "id": "ka-sanchi-honnamma",
+   "name": "Sanchi Honnamma Scholarship for girls, Karnataka",
+   "short": "Sanchi Honnamma",
+   "provider": "Department of Collegiate Education, Karnataka",
+   "source": "Karnataka State Scholarship Portal",
+   "url": "https://ssp.karnataka.gov.in/",
+   "guideline": "https://dce.karnataka.gov.in/30/student-scholarships/en",
+   "amount": 2000,
+   "amountText": "₹2,000 a year for a three-year degree",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "years": [
+     1
+    ],
+    "genders": [
+     "female"
+    ],
+    "courses": [
+     "arts",
+     "science",
+     "commerce",
+     "management",
+     "computer",
+     "socialwork",
+     "journalism"
+    ],
+    "marks": {
+     "c12": 75,
+     "lower": {
+      "categories": [
+       "SC",
+       "ST"
+      ],
+      "c12": 60
+     }
+    },
+    "only": {
+     "label": "Your college",
+     "text": "Only for a government seat in a government college. The department’s own page names aided colleges too, so ask your office"
+    },
+    "states": [
+     "Karnataka"
+    ]
+   },
+   "notes": [
+    "Category 1 students need 60%, like SC and ST students.",
+    "It goes on in the second and third year if you pass your semester exams."
+   ],
+   "docs": [
+    "Class 12 marksheet",
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Caste certificate",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "sky",
+    "emblem": "pencil"
+   },
+   "find": [
+    "puc",
+    "girls"
+   ]
+  },
+  {
+   "id": "ka-cv-raman",
+   "name": "Sir C V Raman Scholarship for BSc students, Karnataka",
+   "short": "C V Raman",
+   "provider": "Department of Collegiate Education, Karnataka",
+   "source": "Karnataka State Scholarship Portal",
+   "url": "https://ssp.karnataka.gov.in/",
+   "guideline": "https://dce.karnataka.gov.in/30/student-scholarships/en",
+   "amount": 5000,
+   "amountText": "₹5,000 a year for a BSc",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "years": [
+     1
+    ],
+    "courses": [
+     "science"
+    ],
+    "marks": {
+     "c12": 65,
+     "lower": {
+      "categories": [
+       "SC",
+       "ST"
+      ],
+      "c12": 60
+     }
+    },
+    "only": {
+     "label": "Your subjects and college",
+     "text": "You must study two of these: physics, chemistry, maths, botany, zoology or geology, on a government seat in a government college"
+    },
+    "states": [
+     "Karnataka"
+    ]
+   },
+   "notes": [
+    "It goes on in the second and third year if you pass your semester exams.",
+    "The department’s own page names aided colleges too, so ask your office."
+   ],
+   "docs": [
+    "Class 12 marksheet",
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Caste certificate",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "night",
+    "emblem": "flask"
+   },
+   "find": [
+    "bsc",
+    "puc",
+    "physics",
+    "raman"
+   ]
+  },
+  {
+   "id": "ka-girls-fees",
+   "name": "Full fee refund for girls in government colleges, Karnataka",
+   "short": "Girls’ Fees KA",
+   "provider": "Department of Collegiate Education, Karnataka",
+   "source": "Karnataka State Scholarship Portal",
+   "url": "https://ssp.karnataka.gov.in/",
+   "guideline": "https://dce.karnataka.gov.in/30/student-scholarships/en",
+   "amount": 4180,
+   "amounts": [
+    {
+     "levels": [
+      "pg"
+     ],
+     "amount": 7700
+    }
+   ],
+   "amountText": "₹4,180 in the first year of a degree and ₹4,040 a year after that. In a PG course, ₹7,700 and then ₹7,480",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "genders": [
+     "female"
+    ],
+    "courses": [
+     "arts",
+     "science",
+     "commerce",
+     "management",
+     "computer",
+     "socialwork",
+     "journalism"
+    ],
+    "only": {
+     "label": "Your college",
+     "text": "Only for a government seat in a government college, and only if no other welfare department pays you a scholarship"
+    },
+    "states": [
+     "Karnataka"
+    ]
+   },
+   "notes": [
+    "There is no income limit and no marks rule."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Fee receipt",
+    "School or college identity card"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "sun",
+    "emblem": "book"
+   },
+   "find": [
+    "fee reimbursement"
+   ]
+  },
+  {
+   "id": "ka-construction",
+   "name": "Education help for children of construction workers, Class 9 and 10, Karnataka",
+   "short": "Workers’ Kids KA",
+   "provider": "Karnataka construction workers’ welfare board",
+   "source": "Karnataka State Scholarship Portal",
+   "url": "https://ssp.karnataka.gov.in/",
+   "amount": null,
+   "amountText": "A yearly amount that depends on the class. The portal does not show how much.",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class9",
+     "class10"
+    ],
+    "flagsAny": [
+     "labourCard"
+    ],
+    "states": [
+     "Karnataka"
+    ]
+   },
+   "notes": [
+    "Your parent must be registered with the Karnataka building and construction workers’ board.",
+    "You can hold it together with other scholarships. Two children in a family can get it.",
+    "There is help after Class 10 on the same portal, but it shows no last date for that."
+   ],
+   "docs": [
+    "Parent’s worker identity card",
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Last marksheet"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "red",
+    "emblem": "compasses"
+   },
+   "find": [
+    "labour card",
+    "building worker",
+    "kbocwwb"
+   ]
+  },
+  {
+   "id": "ka-sandeepani",
+   "name": "Sandeepani Shishya Vetana for Brahmin students, Karnataka",
+   "short": "Sandeepani",
+   "provider": "Karnataka State Brahmin Development Board",
+   "source": "Karnataka State Scholarship Portal",
+   "url": "https://ssp.karnataka.gov.in/",
+   "guideline": "https://ksbdb.karnataka.gov.in/19/education-and-vedic-studies/en",
+   "amount": null,
+   "amountText": "A refund of fees or a yearly allowance. The portal does not show how much.",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class11",
+     "class12",
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "categories": [
+     "General",
+     "EWS"
+    ],
+    "incomeMax": 800000,
+    "incomeStrict": true,
+    "only": {
+     "label": "Your community",
+     "text": "Only for Brahmin students with an EWS certificate"
+    },
+    "states": [
+     "Karnataka"
+    ]
+   },
+   "notes": [
+    "Not for management quota or COMEDK seats.",
+    "The portal does not list the papers. Have the income and caste certificate numbers ready."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "blue",
+    "emblem": "telescope"
+   },
+   "find": [
+    "brahmin",
+    "ksbdb",
+    "ews"
+   ]
+  },
+  {
+   "id": "ka-arya-vysya",
+   "name": "Fee refund for Arya Vysya students, Karnataka",
+   "short": "Arya Vysya Fees",
+   "provider": "Government of Karnataka",
+   "source": "Karnataka State Scholarship Portal",
+   "url": "https://ssp.karnataka.gov.in/",
+   "amount": null,
+   "amountText": "A refund of fees. The portal does not show how much.",
+   "deadline": "2027-01-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "class11",
+     "class12",
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "categories": [
+     "General",
+     "EWS"
+    ],
+    "incomeMax": 100000,
+    "marks": {
+     "prev": 60,
+     "lower": {
+      "disability": 40,
+      "prev": 50
+     }
+    },
+    "only": {
+     "label": "Your community",
+     "text": "Only for students of the Arya Vysya community, with an EWS or Form G certificate"
+    },
+    "states": [
+     "Karnataka"
+    ]
+   },
+   "notes": [
+    "Not for management quota, COMEDK or evening college seats.",
+    "The portal does not list the papers. Have the income and caste certificate numbers ready."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "green",
+    "emblem": "gem"
+   },
+   "find": [
+    "arya vyshya",
+    "vysya",
+    "ews"
+   ]
+  },
+  {
+   "id": "ka-sc-phd",
+   "name": "PhD stipend for SC students, Karnataka",
+   "short": "SC PhD Karnataka",
+   "provider": "Social Welfare Department, Karnataka",
+   "source": "Karnataka State Scholarship Portal",
+   "url": "https://ssp.karnataka.gov.in/",
+   "amount": null,
+   "amountText": "A stipend. The portal does not show how much.",
+   "deadline": "2027-01-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "phd"
+    ],
+    "categories": [
+     "SC"
+    ],
+    "incomeMax": 1000000,
+    "only": {
+     "label": "Your PhD seat",
+     "text": "Only for a full-time PhD on a government seat, at a university’s main campus or its constituent college"
+    },
+    "states": [
+     "Karnataka"
+    ]
+   },
+   "notes": [
+    "The portal does not list the papers. Have the income and caste certificate numbers ready."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Caste certificate",
+    "Income certificate",
+    "Admission letter",
+    "Degree marksheet"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "pink",
+    "emblem": "telescope"
+   },
+   "find": [
+    "research",
+    "scheduled caste"
+   ]
+  },
+  {
+   "id": "ka-pratibha",
+   "name": "Pratibha Puraskara free fee scheme for engineering, Karnataka",
+   "short": "Pratibha Fees",
+   "provider": "Department of Technical Education, Karnataka",
+   "source": "Karnataka State Scholarship Portal",
+   "url": "https://ssp.karnataka.gov.in/",
+   "amount": null,
+   "amountText": "Your fees, for BE, BTech and BArch",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "courses": [
+     "engineering",
+     "architecture"
+    ],
+    "marks": {
+     "c12": 80
+    },
+    "only": {
+     "label": "Class 12 and admission",
+     "text": "Only if you did Class 12 (PUC) at a government or aided college and joined through KEA"
+    },
+    "states": [
+     "Karnataka"
+    ]
+   },
+   "notes": [
+    "There is no income limit.",
+    "The portal does not list the papers. Have the income and caste certificate numbers ready."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Class 12 marksheet",
+    "Admission letter",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "sky",
+    "emblem": "gear"
+   },
+   "find": [
+    "kea",
+    "kcet",
+    "puc",
+    "prathibha puraskara"
+   ]
+  },
+  {
+   "id": "ka-sc-fees",
+   "name": "Fee refund for SC students with a family income over ₹2.5 lakh, Karnataka",
+   "short": "SC Fees KA",
+   "provider": "Social Welfare Department, Karnataka",
+   "source": "Karnataka State Scholarship Portal",
+   "url": "https://ssp.karnataka.gov.in/",
+   "amount": null,
+   "amountText": "A refund of college fees. The portal does not show how much.",
+   "deadline": "2027-01-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "courses": [
+     "engineering",
+     "computer",
+     "mbbs",
+     "dental",
+     "nursing",
+     "pharmacy",
+     "ayush",
+     "alliedhealth",
+     "agriculture",
+     "veterinary",
+     "architecture",
+     "design",
+     "management",
+     "hotel"
+    ],
+    "categories": [
+     "SC"
+    ],
+    "incomeOver": 250000,
+    "incomeMax": 1000000,
+    "states": [
+     "Karnataka"
+    ]
+   },
+   "notes": [
+    "For diploma, technical and medical courses, MBA and MCA. Management and NRI seats have a scheme of their own on the same portal.",
+    "You have to upload your parent’s salary certificate.",
+    "MBA and MCA students who joined through the state’s entrance test get half their tuition fee."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Caste certificate",
+    "Income certificate",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "night",
+    "emblem": "stethoscope"
+   },
+   "find": [
+    "10 lakh",
+    "scheduled caste"
+   ]
+  },
+  {
+   "id": "ka-st-fees",
+   "name": "Fee refund for ST students with a family income over ₹2.5 lakh, Karnataka",
+   "short": "ST Fees KA",
+   "provider": "Department of Technical Education, Karnataka",
+   "source": "Karnataka State Scholarship Portal",
+   "url": "https://ssp.karnataka.gov.in/",
+   "amount": null,
+   "amountText": "A refund of college fees. The portal does not show how much.",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "courses": [
+     "engineering",
+     "architecture",
+     "management",
+     "computer",
+     "mbbs",
+     "dental",
+     "ayush"
+    ],
+    "categories": [
+     "ST"
+    ],
+    "incomeOver": 250000,
+    "incomeMax": 1000000,
+    "states": [
+     "Karnataka"
+    ]
+   },
+   "notes": [
+    "31 December is for technical courses, MBA and MCA. The date for medical and dental courses is 31 March 2027, and for ayurveda, unani and homeopathy 31 May 2027.",
+    "Not for management quota seats. You have to upload your parent’s salary certificate."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Caste certificate",
+    "Income certificate",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "sun",
+    "emblem": "plane"
+   },
+   "find": [
+    "10 lakh",
+    "scheduled tribe"
+   ]
+  },
+  {
+   "id": "ap-jnanabhumi",
+   "name": "Jnanabhumi fee and living help for EBC, Kapu and minority students, Andhra Pradesh",
+   "short": "Jnanabhumi",
+   "provider": "Government of Andhra Pradesh",
+   "source": "Jnanabhumi",
+   "url": "https://jnanabhumi.ap.gov.in/",
+   "amount": 10000,
+   "amounts": [
+    {
+     "levels": [
+      "diploma"
+     ],
+     "amount": 15000
+    },
+    {
+     "levels": [
+      "ug",
+      "pg"
+     ],
+     "amount": 20000
+    }
+   ],
+   "amountText": "Full fees, plus ₹10,000 a year in an ITI, ₹15,000 in a polytechnic and ₹20,000 in a degree or PG course",
+   "deadline": null,
+   "dateNote": "Ask your college for the last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "categories": [
+     "General",
+     "EWS"
+    ],
+    "states": [
+     "Andhra Pradesh"
+    ],
+    "incomeMax": 250000,
+    "only": {
+     "label": "Your family and seat",
+     "text": "There are also limits on land, a four-wheeler, a government job and income tax. Not for private or deemed universities, or for management, spot and distance seats"
+    }
+   },
+   "notes": [
+    "Your college sends the form, so talk to the office there.",
+    "You need 75% attendance.",
+    "SC, ST and BC students get the same help. Vazifa shows it to them under their own scholarship."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Fee receipt",
+    "Address proof"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "red",
+    "emblem": "boat"
+   },
+   "find": [
+    "vidya deevena",
+    "vasathi deevena",
+    "rtf",
+    "mtf",
+    "kapu",
+    "talliki vandanam"
+   ]
+  },
+  {
+   "id": "tg-ebc",
+   "name": "ePASS fee help for EBC and minority students, Telangana",
+   "short": "ePASS EBC",
+   "provider": "Government of Telangana",
+   "source": "Telangana ePASS",
+   "url": "https://telanganaepass.cgg.gov.in/",
+   "amount": null,
+   "amountText": "College fees, up to the limit that the state sets for your course",
+   "deadline": null,
+   "dateNote": "The website shows no last date",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
+    ],
+    "categories": [
+     "General",
+     "EWS",
+     "EBC"
+    ],
+    "states": [
+     "Telangana"
+    ],
+    "incomeMax": 200000,
+    "only": {
+     "label": "Your seat",
+     "text": "Not for management quota or spot admission seats"
+    }
+   },
+   "notes": [
+    "The limit of ₹2 lakh is for towns. In villages it is ₹1.5 lakh.",
+    "The rules on the website are old, from 2019. Ask your college if they have changed.",
+    "EBC students can apply only after Class 12. Minority students can apply from Class 11."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Aadhaar-linked bank account",
+    "Income certificate",
+    "Last marksheet",
+    "Fee receipt"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "blue",
+    "emblem": "signal"
+   },
+   "find": [
+    "epass",
+    "rtf",
+    "fee reimbursement",
+    "minority"
+   ]
+  },
+  {
+   "id": "kl-higher-education",
+   "name": "Higher Education Scholarship, Kerala",
+   "short": "Kerala Higher Ed",
+   "provider": "Kerala State Higher Education Council",
+   "source": "KSHEC Scholarship Portal, Kerala",
+   "url": "https://scholarship.kshec.kerala.gov.in/",
+   "guideline": "https://kshec.kerala.gov.in/index.php/programmes-initiatives/fellowships-scholarships/higher-education-scholarship-scheme",
+   "amount": 12000,
+   "amountText": "₹12,000, ₹18,000 and ₹24,000 in the three years of a degree, then ₹40,000 and ₹60,000 in a PG course",
+   "soon": true,
+   "deadline": null,
+   "dateNote": "Not open yet. Last time it opened on 31 January",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "years": [
+     1
+    ],
+    "courses": [
+     "arts",
+     "science",
+     "commerce",
+     "management",
+     "socialwork",
+     "journalism"
+    ],
+    "states": [
+     "Kerala"
+    ],
+    "only": {
+     "label": "Your college and marks",
+     "text": "Only for the first year of a general degree at a government or aided college. General category students need 75% in Class 12 for science or business, and 60% for arts. The limit is lower for other groups"
+    }
+   },
+   "notes": [
+    "Professional courses are left out.",
+    "The rules on the website are from an earlier year, so read them again when it opens."
+   ],
+   "docs": [
+    "Class 12 marksheet",
+    "Income certificate",
+    "Caste certificate",
+    "Bank passbook",
+    "School or college identity card"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "green",
+    "emblem": "telescope"
+   },
+   "find": [
+    "kshec",
+    "hescholarship"
+   ]
+  },
+  {
+   "id": "odisha-medhabruti-ug",
+   "name": "e-Medhabruti for degree students, Odisha",
+   "short": "Medhabruti UG",
+   "provider": "Higher Education Department, Odisha",
+   "source": "Odisha State Scholarship Portal",
+   "url": "https://scholarship.odisha.gov.in/",
+   "amount": 10000,
+   "amountText": "₹10,000 a year",
+   "deadline": "2026-12-28",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "courses": [
+     "arts",
+     "science",
+     "commerce",
+     "management",
+     "computer",
+     "journalism"
+    ],
+    "incomeMax": 800000,
+    "marks": {
+     "qual": 55
+    },
+    "states": [
+     "Odisha"
+    ]
+   },
+   "notes": [
+    "Apply in your first year. In a later year you get it only if a place from your first year is still free.",
+    "Not with another state or central scholarship. Not for BEd, diploma or distance courses, or for study abroad.",
+    "You must be 25 or younger. Students are chosen on marks, by district and block."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Income certificate",
+    "Domicile certificate",
+    "Last marksheet",
+    "Aadhaar-linked bank account",
+    "School or college identity card",
+    "Photo"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "pink",
+    "emblem": "book"
+   },
+   "find": [
+    "medhabruti",
+    "medhabi",
+    "plus 3"
+   ]
+  },
+  {
+   "id": "odisha-medhabruti-pg",
+   "name": "e-Medhabruti for postgraduates, Odisha",
+   "short": "Medhabruti PG",
+   "provider": "Higher Education Department, Odisha",
+   "source": "Odisha State Scholarship Portal",
+   "url": "https://scholarship.odisha.gov.in/",
+   "amount": 15000,
+   "amounts": [
+    {
+     "courses": [
+      "management",
+      "computer",
+      "journalism"
+     ],
+     "amount": 20000
+    }
+   ],
+   "amountText": "₹15,000 a year for MA, MCom and MSc. ₹20,000 a year for MBA, MCA and journalism",
+   "deadline": "2026-12-28",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "pg"
+    ],
+    "courses": [
+     "arts",
+     "science",
+     "commerce",
+     "management",
+     "computer",
+     "journalism"
+    ],
+    "incomeMax": 800000,
+    "marks": {
+     "qual": 55
+    },
+    "states": [
+     "Odisha"
+    ]
+   },
+   "notes": [
+    "Apply in your first year. In a later year you get it only if a place from your first year is still free.",
+    "Not with another state or central scholarship. Not for BEd, diploma or distance courses, or for study abroad.",
+    "MBA, MCA and journalism students choose “Technical and Professional” on the portal. You must be 30 or younger."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Income certificate",
+    "Domicile certificate",
+    "Last marksheet",
+    "Aadhaar-linked bank account",
+    "School or college identity card",
+    "Photo"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "sun",
+    "emblem": "telescope"
+   },
+   "find": [
+    "medhabruti",
+    "medhabi"
+   ]
+  },
+  {
+   "id": "odisha-medhabruti-tech",
+   "name": "e-Medhabruti for technical and professional courses, Odisha",
+   "short": "Medhabruti Tech",
+   "provider": "Higher Education Department, Odisha",
+   "source": "Odisha State Scholarship Portal",
+   "url": "https://scholarship.odisha.gov.in/",
+   "amount": 20000,
+   "amountText": "₹20,000 a year",
+   "deadline": "2026-12-28",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "courses": [
+     "engineering",
+     "mbbs",
+     "dental",
+     "nursing",
+     "pharmacy",
+     "ayush",
+     "alliedhealth",
+     "agriculture",
+     "veterinary",
+     "law",
+     "architecture",
+     "design",
+     "hotel",
+     "socialwork"
+    ],
+    "incomeMax": 800000,
+    "marks": {
+     "qual": 55
+    },
+    "states": [
+     "Odisha"
+    ]
+   },
+   "notes": [
+    "Apply in your first year. In a later year you get it only if a place from your first year is still free.",
+    "Not with another state or central scholarship. Not for BEd, diploma or distance courses, or for study abroad.",
+    "You must be 30 or younger. Students are chosen on marks, by district and block."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Income certificate",
+    "Domicile certificate",
+    "Last marksheet",
+    "Aadhaar-linked bank account",
+    "School or college identity card",
+    "Photo"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "sky",
+    "emblem": "gear"
+   },
+   "find": [
+    "medhabruti",
+    "medhabi",
+    "btech"
+   ]
+  },
+  {
+   "id": "odisha-gopabandhu",
+   "name": "Gopabandhu Sikhya Sahayata Yojana, Odisha",
+   "short": "Gopabandhu",
+   "provider": "Higher Education Department, Odisha",
+   "source": "Odisha State Scholarship Portal",
+   "url": "https://scholarship.odisha.gov.in/",
+   "amount": 20000,
+   "amountText": "₹20,000 a year",
+   "deadline": "2026-12-28",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "incomeMax": 250000,
+    "incomeStrict": true,
+    "only": {
+     "label": "Your situation",
+     "text": "For orphans, children of a single mother, transgender students, homeless families, families of manual scavengers or freed bonded labourers, particularly vulnerable tribal groups, families living with HIV, and girls saved from child marriage"
+    },
+    "states": [
+     "Odisha"
+    ]
+   },
+   "notes": [
+    "Only for government and aided colleges in Odisha.",
+    "You can hold it together with other scholarships.",
+    "You need an official certificate that shows your situation. The age limit is 25 for a degree and 30 for PG and professional courses."
+   ],
+   "docs": [
+    "Domicile certificate",
+    "Income certificate",
+    "Bank passbook",
+    "School or college identity card",
+    "Aadhaar card"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "night",
+    "emblem": "bird"
+   },
+   "find": [
+    "widow",
+    "single mother",
+    "orphan",
+    "transgender",
+    "gssy"
+   ]
+  },
+  {
+   "id": "odisha-bhasabruti",
+   "name": "Vyasakabi Fakir Mohan Bhasabruti, for students of Odia",
+   "short": "Bhasabruti Odia",
+   "provider": "Higher Education Department, Odisha",
+   "source": "Odisha State Scholarship Portal",
+   "url": "https://scholarship.odisha.gov.in/",
+   "amount": 20000,
+   "amounts": [
+    {
+     "levels": [
+      "pg"
+     ],
+     "amount": 30000
+    }
+   ],
+   "amountText": "₹20,000 once for a degree in Odia, or ₹30,000 once for an MA in Odia",
+   "once": true,
+   "rare": true,
+   "deadline": "2026-12-28",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "years": [
+     1
+    ],
+    "courses": [
+     "arts"
+    ],
+    "marks": {
+     "qual": 70,
+     "lower": {
+      "levels": [
+       "pg"
+      ],
+      "say": "an MA",
+      "qual": 60
+     }
+    },
+    "only": {
+     "label": "Your subject",
+     "text": "Only for a BA with Odia as the honours subject, or an MA in Odia"
+    },
+    "states": [
+     "Odisha"
+    ]
+   },
+   "notes": [
+    "Students from other states can apply too, if they study Odia. There is no income limit.",
+    "You can hold it together with other scholarships. Not for distance courses.",
+    "The age limit is 25 for a degree and 30 for an MA."
+   ],
+   "docs": [
+    "Domicile certificate",
+    "Last marksheet",
+    "Aadhaar-linked bank account",
+    "School or college identity card",
+    "Photo"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "red",
+    "emblem": "pencil"
+   },
+   "find": [
+    "odia",
+    "oriya",
+    "bhasabrutti",
+    "fakirmohan"
+   ]
+  },
+  {
+   "id": "odisha-krishi-vidya",
+   "name": "Krishi Vidya Nidhi, for children of farmers in Odisha",
+   "short": "Krishi Vidya",
+   "provider": "Agriculture and Farmers’ Empowerment Department, Odisha",
+   "source": "Odisha State Scholarship Portal",
+   "url": "https://scholarship.odisha.gov.in/",
+   "amount": null,
+   "amountText": "Course fees up to ₹1 lakh a year, plus ₹1,000 to ₹1,200 a month for ten months if you live in a hostel",
+   "deadline": "2026-12-28",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "iti",
+     "diploma",
+     "ug",
+     "pg",
+     "phd"
+    ],
+    "flagsAny": [
+     "farmerFamily"
+    ],
+    "marks": {
+     "qual": 55
+    },
+    "only": {
+     "label": "Your family and course",
+     "text": "Your parent must be getting CM-KISAN help now. For ITI, diploma, technical and professional courses, not for BA, BSc or BCom"
+    },
+    "states": [
+     "Odisha"
+    ]
+   },
+   "notes": [
+    "Two children in a family can get it, for one course each.",
+    "Private institutes must be in Odisha. Private colleges have a fee limit for each course.",
+    "Not with another scholarship from the state. Age limits in the first year: 20 for ITI and diploma, 25 for a degree, 30 for PG, 35 for a PhD."
+   ],
+   "docs": [
+    "Aadhaar card",
+    "Caste certificate",
+    "Domicile certificate",
+    "Class 10 marksheet",
+    "Last marksheet",
+    "Bonafide certificate",
+    "Aadhaar-linked bank account",
+    "Photo"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "blue",
+    "emblem": "bee"
+   },
+   "find": [
+    "farmer",
+    "kalia",
+    "cm kisan",
+    "kvny"
+   ]
+  },
+  {
+   "id": "odisha-green-passage",
+   "name": "Green Passage, free higher education for orphans, Odisha",
+   "short": "Green Passage",
+   "provider": "Higher Education Department, Odisha",
+   "source": "Odisha State Scholarship Portal",
+   "url": "https://scholarship.odisha.gov.in/",
+   "amount": null,
+   "amountText": "No college fees, and free food and a room. Private colleges’ fees are paid back, up to ₹5 lakh for the whole course",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg",
+     "phd"
+    ],
+    "incomeMax": 800000,
+    "flagsAny": [
+     "orphan"
+    ],
+    "only": {
+     "label": "Your certificate",
+     "text": "You need a certificate from the District Child Protection Officer. Children who lost a parent to Covid-19 use their special card"
+    },
+    "states": [
+     "Odisha"
+    ]
+   },
+   "notes": [
+    "For students with no parents, or who lost the parent who earned, and for those from child care homes or foster care.",
+    "The income is that of your guardian or living parent.",
+    "At a government or aided college the fees are waived when you join."
+   ],
+   "docs": [
+    "Parent’s death or disability certificate",
+    "Income certificate",
+    "Aadhaar card",
+    "Bank passbook",
+    "School or college identity card",
+    "Last marksheet",
+    "Photo"
+   ],
+   "art": {
+    "layout": "B",
+    "inks": "green",
+    "emblem": "boat"
+   },
+   "find": [
+    "orphan",
+    "covid",
+    "foster",
+    "free education"
+   ]
+  },
+  {
+   "id": "hr-sc-stipend",
+   "name": "Stipend and free books for SC students, Haryana",
+   "short": "SC Stipend HR",
+   "provider": "Directorate of Higher Education, Haryana",
+   "source": "Har Chhatravratti, Haryana",
+   "url": "https://harchhatravratti.highereduhry.ac.in/",
+   "guideline": "https://harchhatravratti.highereduhry.ac.in/Notices/Consolidate%20Stipend%20and%20Free%20Books%20to%20SC%20Students%20Scheme.pdf",
+   "amount": 14000,
+   "amountText": "₹1,000 a month for twelve months, plus ₹2,000 for books",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "categories": [
+     "SC"
+    ],
+    "only": {
+     "label": "Your college",
+     "text": "Only for government colleges in Haryana"
+    },
+    "states": [
+     "Haryana"
+    ]
+   },
+   "notes": [
+    "You can hold it together with the post-matric scholarship.",
+    "You need 60% attendance, and you must have passed your last university exam."
+   ],
+   "docs": [
+    "Caste certificate",
+    "Domicile certificate",
+    "Last marksheet",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "pink",
+    "emblem": "book"
+   },
+   "find": [
+    "consolidated stipend",
+    "free books"
+   ]
+  },
+  {
+   "id": "hr-freedom",
+   "name": "Stipend for grandchildren of freedom fighters, Haryana",
+   "short": "Freedom Fighters",
+   "provider": "Directorate of Higher Education, Haryana",
+   "source": "Har Chhatravratti, Haryana",
+   "url": "https://harchhatravratti.highereduhry.ac.in/",
+   "guideline": "https://harchhatravratti.highereduhry.ac.in/Notices/Stipend%20Scheme%20for%20Grand%20Children%20for%20Freedom%20Fighter.pdf",
+   "amount": 12000,
+   "amountText": "₹1,000 a month for twelve months, plus ₹2,000 once for books",
+   "rare": true,
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "only": {
+     "label": "Your family",
+     "text": "Only for grandchildren of freedom fighters, with a proof from the district administration"
+    },
+    "states": [
+     "Haryana"
+    ]
+   },
+   "notes": [
+    "For government and aided colleges, and for courses at state universities that are not professional.",
+    "You must have passed your last university exam."
+   ],
+   "docs": [
+    "Identity proof",
+    "Domicile certificate",
+    "Class 10 marksheet",
+    "Last marksheet",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "D",
+    "inks": "sky",
+    "emblem": "medal"
+   },
+   "find": [
+    "freedom fighter",
+    "grandchildren"
+   ]
+  },
+  {
+   "id": "hr-girls-merit",
+   "name": "State merit scholarship for girls in a degree course, Haryana",
+   "short": "Girls’ Merit HR",
+   "provider": "Directorate of Higher Education, Haryana",
+   "source": "Har Chhatravratti, Haryana",
+   "url": "https://harchhatravratti.highereduhry.ac.in/",
+   "guideline": "https://harchhatravratti.highereduhry.ac.in/Notices/State%20Merit%20Scholarship%20To%20UG%20Girls.pdf",
+   "amount": 3000,
+   "amountText": "₹3,000 a year for three years",
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug"
+    ],
+    "genders": [
+     "female"
+    ],
+    "courses": [
+     "arts",
+     "science",
+     "commerce",
+     "management",
+     "computer",
+     "socialwork",
+     "journalism"
+    ],
+    "marks": {
+     "c12": 60
+    },
+    "only": {
+     "label": "Your college",
+     "text": "Only for government colleges in Haryana. Ten girls are chosen in each college"
+    },
+    "states": [
+     "Haryana"
+    ]
+   },
+   "notes": [
+    "There is no income limit. You need 55% each year to keep it.",
+    "Not with another scholarship."
+   ],
+   "docs": [
+    "Class 12 marksheet",
+    "Domicile certificate",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "C",
+    "inks": "night",
+    "emblem": "pencil"
+   },
+   "find": [
+    "undergraduate girls",
+    "merit"
+   ]
+  },
+  {
+   "id": "hr-meritorious",
+   "name": "State Meritorious Incentive for college toppers, Haryana",
+   "short": "Topper Haryana",
+   "provider": "Directorate of Higher Education, Haryana",
+   "source": "Har Chhatravratti, Haryana",
+   "url": "https://harchhatravratti.highereduhry.ac.in/",
+   "guideline": "https://harchhatravratti.highereduhry.ac.in/Notices/Haryana%20State%20Meritorious%20Incentive%20Scheme.pdf",
+   "amount": 2000,
+   "amountText": "₹5,000 for the first place, ₹3,000 for the second and ₹2,000 for the third",
+   "rare": true,
+   "deadline": "2026-12-31",
+   "checked": "2026-12-23",
+   "rules": {
+    "levels": [
+     "ug",
+     "pg"
+    ],
+    "courses": [
+     "arts",
+     "commerce",
+     "science",
+     "education"
+    ],
+    "only": {
+     "label": "Your place",
+     "text": "Only if you came first, second or third in your stream at your government college, in the yearly university exam"
+    },
+    "states": [
+     "Haryana"
+    ]
+   },
+   "notes": [
+    "There is a list for boys, one for girls and one for SC students.",
+    "There is no income limit."
+   ],
+   "docs": [
+    "Last marksheet",
+    "Caste certificate",
+    "Aadhaar-linked bank account"
+   ],
+   "art": {
+    "layout": "A",
+    "inks": "sun",
+    "emblem": "gem"
+   },
+   "find": [
+    "meritorious",
+    "topper",
+    "rank"
+   ]
+  },
+  {
    "id": "sc-pre-matric",
    "name": "Pre-Matric Scholarship for SC students, Class 9 and 10",
    "short": "Class 9–10 SC",
@@ -1875,6 +5873,12 @@
       "finalBy": "2027-01-29"
      }
     ],
+    "Karnataka": [
+     {
+      "deadline": "2026-12-31",
+      "checked": "2026-12-23"
+     }
+    ],
     "Manipur": [
      {
       "nsp": "Centrally Sponsored Pre Matric Scholarship For SC Students Studying In Class Ix And X -Manipur (Welfare Based Scheme)",
@@ -1942,6 +5946,13 @@
       "finalBy": "2027-01-25"
      }
     ],
+    "Uttar Pradesh": [
+     {
+      "opened": "2026-08-11",
+      "deadline": "2026-09-21",
+      "checked": "2026-12-23"
+     }
+    ],
     "Uttarakhand": [
      {
       "nsp": "Pre-Matric Scholarship For SC Students (Center Sector)-Uttarakhand (Welfare Based Scheme)",
@@ -2007,6 +6018,19 @@
     "emblem": "pencil"
    },
    "byState": {
+    "Andhra Pradesh": [
+     {
+      "levels": [
+       "iti",
+       "diploma",
+       "ug",
+       "pg"
+      ],
+      "dateNote": "Ask your college for the last date",
+      "note": "In Andhra Pradesh this is paid through Jnanabhumi: full fees, plus ₹10,000 a year in an ITI, ₹15,000 in a polytechnic and ₹20,000 in a degree or PG course. Your college sends the form.",
+      "checked": "2026-12-23"
+     }
+    ],
     "Assam": [
      {
       "nsp": "Post Matric Scholarship For SC Students - Assam (Welfare Based Scheme)",
@@ -2025,6 +6049,14 @@
       "fixBy": "2027-01-15",
       "verifyBy": "2027-01-15",
       "finalBy": "2027-01-31"
+     }
+    ],
+    "Chhattisgarh": [
+     {
+      "opened": "2026-08-01",
+      "deadline": "2026-12-30",
+      "note": "In Chhattisgarh this is for study inside or outside the state.",
+      "checked": "2026-12-23"
      }
     ],
     "Dadra and Nagar Haveli and Daman and Diu": [
@@ -2090,7 +6122,7 @@
     "Karnataka": [
      {
       "deadline": "2027-01-31",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
      }
     ],
     "Manipur": [
@@ -2100,7 +6132,7 @@
       "opened": "2026-06-02",
       "fixBy": "2026-11-30",
       "verifyBy": "2026-11-30",
-      "finalBy": "2026-12-24"
+      "finalBy": "2027-01-15"
      }
     ],
     "Meghalaya": [
@@ -2139,6 +6171,20 @@
       "finalBy": "2027-03-10"
      }
     ],
+    "Rajasthan": [
+     {
+      "levels": [
+       "iti",
+       "diploma",
+       "ug",
+       "pg"
+      ],
+      "opened": "2026-08-15",
+      "deadline": "2026-12-31",
+      "note": "Rajasthan’s website takes forms only for courses after Class 12, and for ITI and diploma courses. You sign in with a Rajasthan SSO ID.",
+      "checked": "2026-12-23"
+     }
+    ],
     "Sikkim": [
      {
       "nsp": "Centrally Sponsored Post Matric Scholarship For SC Students - Sikkim (Welfare Based Scheme)",
@@ -2157,6 +6203,28 @@
       "fixBy": "2027-01-15",
       "verifyBy": "2027-01-15",
       "finalBy": "2027-01-25"
+     }
+    ],
+    "Uttar Pradesh": [
+     {
+      "levels": [
+       "class11",
+       "class12"
+      ],
+      "opened": "2026-08-11",
+      "deadline": "2026-09-21",
+      "checked": "2026-12-23"
+     },
+     {
+      "levels": [
+       "iti",
+       "diploma",
+       "ug",
+       "pg"
+      ],
+      "opened": "2026-09-15",
+      "deadline": "2026-10-31",
+      "checked": "2026-12-23"
      }
     ],
     "Uttarakhand": [
@@ -2296,14 +6364,20 @@
       "finalBy": "2027-01-15"
      }
     ],
+    "Karnataka": [
+     {
+      "deadline": "2026-12-31",
+      "checked": "2026-12-23"
+     }
+    ],
     "Ladakh": [
      {
       "nsp": "Centrally Sponsored Scheme Of Pre-Matric Scholarship For ST Students(Classes Ix And X)-Ladakh (Welfare Based Scheme)",
-      "deadline": "2026-12-15",
+      "deadline": "2026-12-30",
       "opened": "2026-09-03",
-      "fixBy": "2026-12-20",
-      "verifyBy": "2026-12-20",
-      "finalBy": "2026-12-25"
+      "fixBy": "2027-01-10",
+      "verifyBy": "2027-01-10",
+      "finalBy": "2027-01-15"
      }
     ],
     "Manipur": [
@@ -2383,6 +6457,13 @@
       "finalBy": "2026-12-17"
      }
     ],
+    "Uttar Pradesh": [
+     {
+      "opened": "2026-08-11",
+      "deadline": "2026-09-21",
+      "checked": "2026-12-23"
+     }
+    ],
     "Uttarakhand": [
      {
       "nsp": "Pre-Matric Scholarship For ST Students (Center Sector)-Uttarakhand (Welfare Based Scheme)",
@@ -2459,6 +6540,19 @@
       "finalBy": "2027-01-31"
      }
     ],
+    "Andhra Pradesh": [
+     {
+      "levels": [
+       "iti",
+       "diploma",
+       "ug",
+       "pg"
+      ],
+      "dateNote": "Ask your college for the last date",
+      "note": "In Andhra Pradesh this is paid through Jnanabhumi: full fees, plus ₹10,000 a year in an ITI, ₹15,000 in a polytechnic and ₹20,000 in a degree or PG course. Your college sends the form.",
+      "checked": "2026-12-23"
+     }
+    ],
     "Arunachal Pradesh": [
      {
       "nsp": "Umbrella Scheme For Education Of ST Children -Post Matric Scholarship (PMS) For ST Students Arunachal Pradesh (Welfare Based Scheme)",
@@ -2477,6 +6571,14 @@
       "fixBy": "2026-11-30",
       "verifyBy": "2026-11-30",
       "finalBy": "2026-12-31"
+     }
+    ],
+    "Chhattisgarh": [
+     {
+      "opened": "2026-08-01",
+      "deadline": "2026-12-30",
+      "note": "In Chhattisgarh this is for study inside or outside the state.",
+      "checked": "2026-12-23"
      }
     ],
     "Dadra and Nagar Haveli and Daman and Diu": [
@@ -2522,17 +6624,17 @@
     "Karnataka": [
      {
       "deadline": "2026-12-31",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
      }
     ],
     "Ladakh": [
      {
       "nsp": "Centrally Sponsored Scheme Of Post Matric Scholarship For ST Students-Ladakh (Welfare Based Scheme)",
-      "deadline": "2026-12-15",
+      "deadline": "2026-12-30",
       "opened": "2026-09-03",
-      "fixBy": "2026-12-20",
-      "verifyBy": "2026-12-20",
-      "finalBy": "2026-12-25"
+      "fixBy": "2027-01-10",
+      "verifyBy": "2027-01-10",
+      "finalBy": "2027-01-15"
      }
     ],
     "Manipur": [
@@ -2591,6 +6693,20 @@
       "finalBy": "2026-12-15"
      }
     ],
+    "Rajasthan": [
+     {
+      "levels": [
+       "iti",
+       "diploma",
+       "ug",
+       "pg"
+      ],
+      "opened": "2026-08-15",
+      "deadline": "2026-12-31",
+      "note": "Rajasthan’s website takes forms only for courses after Class 12, and for ITI and diploma courses. You sign in with a Rajasthan SSO ID.",
+      "checked": "2026-12-23"
+     }
+    ],
     "Sikkim": [
      {
       "nsp": "Post Matric Scholarship Scheme For ST Students-Sikkim (Welfare Based Scheme)",
@@ -2609,6 +6725,28 @@
       "fixBy": "2026-12-05",
       "verifyBy": "2026-12-05",
       "finalBy": "2027-01-20"
+     }
+    ],
+    "Uttar Pradesh": [
+     {
+      "levels": [
+       "class11",
+       "class12"
+      ],
+      "opened": "2026-08-11",
+      "deadline": "2026-09-21",
+      "checked": "2026-12-23"
+     },
+     {
+      "levels": [
+       "iti",
+       "diploma",
+       "ug",
+       "pg"
+      ],
+      "opened": "2026-09-15",
+      "deadline": "2026-10-31",
+      "checked": "2026-12-23"
      }
     ],
     "Uttarakhand": [
@@ -2691,8 +6829,8 @@
       "nsp": "Pre Matric Scholarship To OBC Students (Class 9 And Class 10) -Assam (Welfare Based Scheme)",
       "deadline": "2026-09-30",
       "opened": "2026-06-01",
-      "fixBy": "2026-12-15",
-      "verifyBy": "2026-12-15",
+      "fixBy": "2027-01-05",
+      "verifyBy": "2027-01-05",
       "finalBy": "2027-01-30"
      }
     ],
@@ -2760,6 +6898,16 @@
       "finalBy": "2026-11-30"
      }
     ],
+    "Karnataka": [
+     {
+      "for": [
+       "OBC",
+       "DNT"
+      ],
+      "deadline": "2026-09-30",
+      "checked": "2026-12-23"
+     }
+    ],
     "Maharashtra": [
      {
       "nsp": "PM YASASVI Pre Matric Scholarship Scheme For OBC EBC And DNT - Maharashtra (Welfare Based Scheme)",
@@ -2825,6 +6973,16 @@
       "fixBy": "2027-01-20",
       "verifyBy": "2027-01-20",
       "finalBy": "2027-02-25"
+     }
+    ],
+    "Uttar Pradesh": [
+     {
+      "for": [
+       "OBC"
+      ],
+      "opened": "2026-08-11",
+      "deadline": "2026-09-21",
+      "checked": "2026-12-23"
      }
     ],
     "Uttarakhand": [
@@ -2910,6 +7068,19 @@
       "finalBy": "2026-12-31"
      }
     ],
+    "Andhra Pradesh": [
+     {
+      "levels": [
+       "iti",
+       "diploma",
+       "ug",
+       "pg"
+      ],
+      "dateNote": "Ask your college for the last date",
+      "note": "In Andhra Pradesh this is paid through Jnanabhumi: full fees, plus ₹10,000 a year in an ITI, ₹15,000 in a polytechnic and ₹20,000 in a degree or PG course. Your college sends the form.",
+      "checked": "2026-12-23"
+     }
+    ],
     "Assam": [
      {
       "for": [
@@ -2918,8 +7089,8 @@
       "nsp": "Post Matric Scholarship To OBC Students - Assam (Welfare Based Scheme)",
       "deadline": "2026-09-30",
       "opened": "2026-06-01",
-      "fixBy": "2026-12-15",
-      "verifyBy": "2026-12-15",
+      "fixBy": "2027-01-05",
+      "verifyBy": "2027-01-05",
       "finalBy": "2027-01-30"
      }
     ],
@@ -2931,6 +7102,17 @@
       "fixBy": "2027-01-15",
       "verifyBy": "2027-01-15",
       "finalBy": "2027-01-31"
+     }
+    ],
+    "Chhattisgarh": [
+     {
+      "for": [
+       "OBC"
+      ],
+      "opened": "2026-08-01",
+      "deadline": "2026-12-30",
+      "note": "In Chhattisgarh this is for study inside or outside the state.",
+      "checked": "2026-12-23"
      }
     ],
     "Dadra and Nagar Haveli and Daman and Diu": [
@@ -3000,10 +7182,12 @@
     "Karnataka": [
      {
       "for": [
-       "OBC"
+       "OBC",
+       "DNT"
       ],
       "deadline": "2026-12-31",
-      "checked": "2026-12-22"
+      "note": "In Karnataka the income limit is ₹2.5 lakh for Category 1 and ₹1 lakh for the other backward classes, with 50% or 60% marks in the last exam.",
+      "checked": "2026-12-23"
      }
     ],
     "Maharashtra": [
@@ -3026,7 +7210,7 @@
       "opened": "2026-06-02",
       "fixBy": "2026-11-30",
       "verifyBy": "2026-11-30",
-      "finalBy": "2026-12-24"
+      "finalBy": "2027-01-15"
      }
     ],
     "Odisha": [
@@ -3062,6 +7246,20 @@
       "finalBy": "2026-12-21"
      }
     ],
+    "Rajasthan": [
+     {
+      "levels": [
+       "iti",
+       "diploma",
+       "ug",
+       "pg"
+      ],
+      "opened": "2026-08-15",
+      "deadline": "2026-12-31",
+      "note": "Rajasthan’s website takes forms only for courses after Class 12, and for ITI and diploma courses. You sign in with a Rajasthan SSO ID.",
+      "checked": "2026-12-23"
+     }
+    ],
     "Sikkim": [
      {
       "nsp": "PM YASASVI Post Matric Scholarship For OBC,EBC And DNT Students-Sikkim (Welfare Based Scheme)",
@@ -3094,6 +7292,34 @@
       "fixBy": "2027-01-20",
       "verifyBy": "2027-01-20",
       "finalBy": "2027-03-25"
+     }
+    ],
+    "Uttar Pradesh": [
+     {
+      "for": [
+       "OBC"
+      ],
+      "levels": [
+       "class11",
+       "class12"
+      ],
+      "opened": "2026-08-11",
+      "deadline": "2026-09-21",
+      "checked": "2026-12-23"
+     },
+     {
+      "for": [
+       "OBC"
+      ],
+      "levels": [
+       "iti",
+       "diploma",
+       "ug",
+       "pg"
+      ],
+      "opened": "2026-09-15",
+      "deadline": "2026-10-31",
+      "checked": "2026-12-23"
      }
     ],
     "Uttarakhand": [

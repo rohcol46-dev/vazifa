@@ -47,7 +47,7 @@ function emblemFor(s) {
 }
 export function labelSpec(s) {
   const h = hash(s.id), art = s.art || {}, short = (s.short || s.name).toUpperCase();
-  return { name: short.length > 26 ? short.slice(0, 25).trim() + '’' : short, money: s.amount ? '₹' + Number(s.amount).toLocaleString('en-IN') : null, line: /fee/i.test(s.amountText || '') ? 'FEE HELP' : 'SEE PORTAL', emblem: art.emblem || emblemFor(s), inks: art.inks || Object.keys(INKS)[h % 7], layout: art.layout || 'ABCD'[(h >>> 5) % 4], rays: 12 + (h >>> 9) % 4 * 4 };
+  return { name: short.length > 26 ? short.slice(0, 25).trim() + '’' : short, money: s.amount ? `₹${Number(s.amount).toLocaleString('en-IN')}${s.amounts || s.from ? '+' : ''}` : null, line: /fee/i.test(s.amountText || '') ? 'FEE HELP' : 'SEE PORTAL', emblem: art.emblem || emblemFor(s), inks: art.inks || Object.keys(INKS)[h % 7], layout: art.layout || 'ABCD'[(h >>> 5) % 4], rays: 12 + (h >>> 9) % 4 * 4 };
 }
 
 const OFF = 'translate(1.9 1.5)';

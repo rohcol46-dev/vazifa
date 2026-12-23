@@ -1,6 +1,6 @@
 // A plain page for each scholarship. When someone shares a link, WhatsApp and search engines see the scholarship itself, and the page can be read without JavaScript.
 import { labelTree, toMarkup } from '../public/lib/label.js';
-import { evaluate, STATES } from '../public/lib/match.js';
+import { evaluate, STATES, LEVELS } from '../public/lib/match.js';
 import { dateText } from '../public/lib/words.js';
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const cut = (t, max) => t.length <= max ? t : `${t.slice(0, max - 1).replace(/\s+\S*$/, '').replace(/[,.;:]$/, '')}…`;
@@ -25,10 +25,10 @@ function when(s, today) {
   if (s.deadline < today) return `Closed on ${dateText(s.deadline)}. Many scholarships open again every year.`;
   return s.opens > today ? `Open from ${dateText(s.opens)} to ${dateText(s.deadline)}` : `Last date ${dateText(s.deadline)}`;
 }
-const stateDate = (e, today) => e.soon ? 'not open yet' : e.deadline < today ? `closed on ${dateText(e.deadline)}` : `last date ${dateText(e.deadline)}`;
+const stateDate = (e, today) => e.soon ? 'not open yet' : !e.deadline ? e.dateNote : e.deadline < today ? `closed on ${dateText(e.deadline)}` : `last date ${dateText(e.deadline)}`;
 function page(s, { url, has, today }) {
   const rules = evaluate(s, { flags: null }, null).checks, date = when(s, today), picture = has(`share/${s.id}.png`) ? `share/${s.id}.png` : 'og.png', about = cut([s.amountText, date].join('. ').replace(/\.?$/, '.') + ' See if it fits you, free and without an account.', 200);
-  const rows = Object.entries(s.byState || {}).sort(([a], [b]) => STATES.indexOf(a) - STATES.indexOf(b)).flatMap(([state, es]) => es.map(e => `<li><strong>${esc(state)}${e.for ? ` (${esc(e.for.join(', '))})` : ''}</strong>: ${esc(stateDate(e, today))}</li>`));
+  const rows = Object.entries(s.byState || {}).sort(([a], [b]) => STATES.indexOf(a) - STATES.indexOf(b)).flatMap(([state, es]) => es.map(e => `<li><strong>${esc(state)}${e.for || e.levels ? ` (${esc([...(e.for || []), ...(e.levels || []).map(l => LEVELS[l])].join(', '))})` : ''}</strong>: ${esc(stateDate(e, today))}</li>`));
   return shell({ title: s.name, about, path: `s/${s.id}.html`, picture, url },
     `<div class="deck"><div class="boxtop"><div class="art">${toMarkup(labelTree(s))}</div></div><div class="panel stack"><div><h1 class="plain-title">${esc(s.name)}</h1><p class="soft">${esc(s.provider)}</p></div><p class="pay">${esc(s.amountText)}</p><p><strong>${esc(date)}</strong></p><div class="acts">${go('See if it fits you', `../#s/${s.id}`, 'main')}${go('Open the official page', s.url)}</div></div></div>
 <div class="more">${rules.length ? box('Who can apply', list(rules.map(c => `<strong>${esc(c.label)}</strong><br>${esc(c.detail)}`))) : ''}${box('Papers to keep ready', list(s.docs.map(esc)), '<p class="soft">The official page has the final list.</p>')}${s.notes.length || s.guideline ? box('Check these yourself', list(s.notes.map(esc)), s.guideline ? `<p><a href="${esc(s.guideline)}" target="_blank" rel="noopener noreferrer">Read the official rules</a></p>` : '') : ''}${rows.length ? box('Last dates by state', `<p>If your state is not here, ask your school or college office.</p><ul class="dots">${rows.join('')}</ul>`) : ''}</div>

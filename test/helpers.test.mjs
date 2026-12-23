@@ -70,7 +70,7 @@ test('someone who has not been asked about special situations stays "not asked"'
 
 test('every state gets a working place to apply: its own portal or the national one', () => {
   for (const s of STATES) { const p = portalFor(s, 'SC'); assert.match(p.url, /^https:\/\/[a-z0-9.-]+\.(gov|nic|ac)\.in\//, s); assert.ok(p.name, s); }
-  assert.equal(portalFor('Maharashtra').url, 'https://mahadbt.maharashtra.gov.in/'); assert.equal(portalFor('Mizoram').own, false); assert.notEqual(portalFor('West Bengal', 'SC').url, portalFor('West Bengal', 'General').url);
+  assert.equal(portalFor('Maharashtra').url, 'https://mahadbt2.maharashtra.gov.in/'); assert.equal(portalFor('Mizoram').own, false); assert.notEqual(portalFor('West Bengal', 'SC').url, portalFor('West Bengal', 'General').url);
 });
 test('nobody is sent to a state website that only serves other categories', () => {
   const at = (s, c) => portalFor(s, c);

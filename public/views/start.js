@@ -50,7 +50,7 @@ function ask(view, open) {
       const slide = h('input', { type: 'range', min: 0, max: q.max, step: q.step, value: p.income ?? 300000, 'aria-labelledby': 'ask', 'aria-valuetext': has(p.income) ? rupees(p.income) : 'Not chosen yet', oninput: take, onclick: take, onpointerup: take, onkeydown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); take(); } } });
       body = h('div', { className: 'stack' }, say, slide); show(p.income);
     }
-    if (q.type === 'many') body = h('div', {}, q.options(p).map(([v, t]) => h('label', { className: 'tick' }, h('input', { type: 'checkbox', checked: chosen.has(v), onchange: e => { e.target.checked ? chosen.add(v) : chosen.delete(v); const was = p.flags; p.flags = [...chosen]; redraw(); p.flags = was; last.firstChild.textContent = chosen.size ? 'Show my matches' : 'None of these, show my matches'; } }), h('span', {}, t))));
+    if (q.type === 'many') body = h('div', {}, q.options(p, ctx.all).map(([v, t]) => h('label', { className: 'tick' }, h('input', { type: 'checkbox', checked: chosen.has(v), onchange: e => { e.target.checked ? chosen.add(v) : chosen.delete(v); const was = p.flags; p.flags = [...chosen]; redraw(); p.flags = was; last.firstChild.textContent = chosen.size ? 'Show my matches' : 'None of these, show my matches'; } }), h('span', {}, t))));
     const last = btn(chosen.size ? 'Show my matches' : 'None of these, show my matches', () => step(1), 'main');
     next.hidden = !has(p[q.key]);
     put(card, h('p', { className: 'soft row spread' }, h('span', {}, countText(p, at)), fell > 0 ? h('span', {}, `${fell} dropped out`) : null), title, q.hint ? h('p', { className: 'soft' }, q.hint) : '', body,

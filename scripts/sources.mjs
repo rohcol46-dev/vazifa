@@ -14,7 +14,7 @@ const title = b => { const m = b.match(/<h6>([\s\S]*?)<\/h6>/); return m && clea
 export function parseNSP(html) {
   return bare(html).split(ROW).slice(1).flatMap(b => {
     const name = title(b), d = dates(b), g = b.match(/href="([^"]+)"[^>]*>\s*Specifications/);
-    return name && d.deadline ? [{ name, ...d, guideline: g ? new URL(g[1], 'https://scholarships.gov.in/').href : null }] : [];
+    return name && d.deadline ? [{ name, ...d, guideline: g && !/(^|\/)null$/.test(g[1]) ? new URL(g[1], 'https://scholarships.gov.in/').href : null }] : [];
   });
 }
 
@@ -40,7 +40,7 @@ export function parseStates(html) {
 // Half a page must not make the dates of half the states vanish.
 export const believableStates = (existing, rows) => { const known = existing.flatMap(s => Object.values(s.byState || {}).flat().filter(e => e.nsp)).length; return rows.length > 0 && rows.length >= known / 2; };
 export function mergeStates(existing, rows, today) {
-  const changed = [], say = e => e.soon ? 'not open yet' : e.deadline;
+  const changed = [], say = e => e.soon ? 'not open yet' : e.deadline || 'no date';
   const scholarships = existing.map(s => {
     if (!s.stateRun) return s;
     // A date that a person read on the state’s own website stays until a person changes it.

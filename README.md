@@ -40,23 +40,24 @@ node server.mjs
 
 ## What the list covers
 
-40 scholarships, checked on 22 December 2026:
+105 scholarships, checked on 23 December 2026. A scheme with different rules for school, degree and postgraduate students counts once for each:
 
 | Where they come from | How many | How the last dates are kept |
 |---|---|---|
-| National Scholarship Portal | 21 | Read from the portal every day on the published site, or by `node scripts/refresh.mjs` |
-| Schemes that each state runs for SC, ST, OBC, EBC and DNT students | 6 | Each state sets its own. The portal's dates are read every day too, and Karnataka and Odisha are kept by hand. For any other state Vazifa links to the state's website |
-| Schemes that Odisha, Haryana, Tamil Nadu and West Bengal run themselves | 7 | By hand |
+| National Scholarship Portal | 30, which is every central scheme on it | Read from the portal every day on the published site, or by `node scripts/refresh.mjs` |
+| Schemes that each state runs for SC, ST, OBC, EBC and DNT students | 6 | Each state sets its own. The portal's dates are read every day too. Andhra Pradesh, Chhattisgarh, Karnataka, Odisha, Rajasthan and Uttar Pradesh are kept by hand. For any other state Vazifa links to the state's website |
+| Schemes that one state runs for its own students | 63 | By hand. Karnataka 14, Odisha 10, Maharashtra 8, Haryana 5, West Bengal 5, Gujarat 4, Bihar 3, Madhya Pradesh 3, Uttar Pradesh 3, Rajasthan 2, Tamil Nadu 2, and one each in Andhra Pradesh, Jharkhand, Kerala and Telangana |
 | Kendriya Sainik Board, Federal Bank, Azim Premji Foundation, Vidyadhan, Foundation for Excellence and ICAI | 6 | By hand |
 
 Good to know:
 
-- 24 of the 40 close on 31 December 2026. Most open again later in the year. Of the rest, five have a last date in January 2027, six differ from state to state, and five give no last date on their page.
-- **Some students get no match.** Without a disability or a special situation, that is most General and EWS students in Class 9 to 12 or an ITI, and most General and EWS boys in a diploma. The few exceptions live in Odisha, Tamil Nadu or West Bengal. It is also everyone doing a PhD, except SC and ST students of Odisha who go abroad. The app says so and points them to their state's website.
+- **This is not every scholarship in India.** The government's own list, [myScheme](https://www.myscheme.gov.in/), shows more than a thousand schemes for education. Smaller state schemes, the states that are not named above, college funds and most company scholarships are missing.
+- 54 of the 105 close between 28 and 31 December 2026, and 8 in January 2027. For 6 it depends on the state, and 26 give no last date on their page. 11 have closed for this year. They stay in the list, because most open again and their papers can be made ready.
+- **Some students get no match.** Without a disability or a special situation, that is most General and EWS students in Class 9 to 12 or an ITI, and most General and EWS boys in a diploma. The exceptions live in the states named above. The app says so and points them to their state's website.
 - In some states the last date for SC, ST or OBC students has already passed. The app shows those schemes as closed.
-- Most schemes that only one state runs, college funds and most company scholarships are missing.
-- Five central schemes are missing because nobody has read their rules yet: the National Renewable Energy Fellowship, the ISI stipend, the two ICAR postgraduate and research awards, and free coaching for SC and OBC students.
-- The official rules could not be opened for the police, CAPF and labour schemes. Their pages say what to confirm.
+- For ten schemes in Bihar, Karnataka and Rajasthan the official site does not show how much they pay, so Vazifa does not either.
+- The rules for ePASS in Telangana and for the Higher Education Scholarship in Kerala are from an earlier year. Their pages say so.
+- The official rules could not be opened for the police and CAPF schemes. Their pages say what to confirm.
 - The ICAI amounts are from its flyer for the January 2026 quarter.
 
 A match means that you pass the rules Vazifa can check. The provider decides who is selected.

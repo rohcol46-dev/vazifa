@@ -33,6 +33,6 @@ test('the quiz asks about disability, so nobody is told that a scholarship for s
     for (const c of r.m.checks) if (c.result === 'unknown') assert.match(c.key, /^(marks|school|age)/, `${r.s.id} asks for ${c.label}`);
 });
 test('only students who could use it are asked about an offer from abroad', () => {
-  const asks = p => questionsFor(p).at(-1).options(p).some(([k]) => k === 'abroadOffer'); assert.equal(asks({ level: 'pg', state: 'Odisha', category: 'SC' }), true); assert.equal(asks({ level: 'class9', state: 'Odisha', category: 'SC' }), false); assert.equal(asks({ level: 'pg', state: 'Odisha', category: 'General' }), false); assert.equal(asks({ level: 'pg', state: 'Goa', category: 'SC' }), false);
+  const { scholarships: now } = JSON.parse(readFileSync(new URL('../public/data/scholarships.json', import.meta.url))), asks = p => questionsFor(p).at(-1).options(p, now).some(([k]) => k === 'abroadOffer'); assert.equal(asks({ level: 'pg', state: 'Odisha', category: 'SC' }), true); assert.equal(asks({ level: 'class9', state: 'Odisha', category: 'SC' }), false); assert.equal(asks({ level: 'pg', state: 'Odisha', category: 'General' }), false); assert.equal(asks({ level: 'pg', state: 'Goa', category: 'SC' }), false);
 });
 test('the count of questions is only shown once we know how many there are', () => { assert.equal(countText({}, 0), 'Question 1'); assert.equal(countText({ level: 'ug' }, 1), 'Question 2 of 8'); assert.equal(countText({ level: 'class10' }, 1), 'Question 2 of 6'); });

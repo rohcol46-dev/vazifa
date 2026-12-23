@@ -15,6 +15,8 @@ export const FLAGS = {
   policeMartyrWard: 'My parent in the state police was martyred',
   railwayWard: 'My parent serves or served in the Railway Protection Force (RPF or RPSF)',
   labourWard: 'My parent is a beedi, cinema or mine worker',
+  labourCard: 'My parent is a registered construction or unorganised worker',
+  farmerFamily: 'My parent is a farmer or a farm worker',
   nmmsExam: 'I passed my state’s NMMS exam in Class 8',
   abroadOffer: 'I have an offer from a university abroad',
 };
@@ -28,6 +30,7 @@ export const daysBetween = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) 
 const blank = v => v === null || v === undefined || v === '';
 const list = (a, dict) => a.map(x => (dict && dict[x]) || x).join(', ');
 const inList = (value, allowed) => blank(value) ? 'unknown' : allowed.includes(value) ? 'pass' : 'fail';
+const groups = low => { if (low.say || low.ask) return low.say || low.ask; const all = [...(low.categories || []), ...(low.disability ? ['disabled'] : [])]; return `${all.length > 1 ? `${all.slice(0, -1).join(', ')} and ` : ''}${all.at(-1)} students`; };
 const atLeast = (value, min) => blank(value) ? 'unknown' : value >= min ? 'pass' : 'fail';
 
 function previousMarks(p) {
@@ -39,7 +42,7 @@ function previousMarks(p) {
 }
 
 // The exam that got you into this course.
-const qualifyingMarks = p => p.level === 'pg' ? p.marksPrev : ['diploma', 'iti', 'class11', 'class12'].includes(p.level) ? p.marks10 : p.marks12;
+const qualifyingMarks = p => ['pg', 'phd'].includes(p.level) ? p.marksPrev : ['diploma', 'iti', 'class11', 'class12'].includes(p.level) ? p.marks10 : p.marks12;
 
 // today = null leaves dates out of it, for planning ahead.
 export function evaluate(any, p, today = todayInIndia()) {
@@ -54,20 +57,23 @@ export function evaluate(any, p, today = todayInIndia()) {
     const lateral = r.lateral && p.year === 2 && flags.includes('lateral');
     add('year', 'Year of study', lateral ? 'pass' : inList(p.year, r.years), `For year ${r.years.join(' or ')}${r.lateral ? ', or year 2 if you joined by lateral entry' : ''}`);
   }
-  if (r.courses) add('course', 'Course', inList(p.course, r.courses), `For ${list(r.courses, COURSES)}`);
+  // Some courses count only at one level: an MTech, for example, but not a BTech.
+  const courses = r.courses?.filter(c => !r.coursesLess?.[p.level]?.includes(c)); if (courses) add('course', 'Course', inList(p.course, courses), `For ${list(courses, COURSES)}`);
   if (r.genders) add('gender', 'Gender', inList(p.gender, r.genders), `For ${list(r.genders, GENDERS).toLowerCase()} students`);
   if (r.categories) add('category', 'Category', inList(p.category, r.categories), `For ${list(r.categories)}`);
   if (r.states) add('state', 'State', inList(p.state, r.states), `For ${list(r.states)}`);
   if (r.incomeMax) {
     // Some students are let off the limit. The tick is broader than the official wording, so they are asked to check, not told yes.
-    const free = r.incomeFree, within = r.incomeStrict ? p.income < r.incomeMax : p.income <= r.incomeMax, spared = !!free && free.flags.some(f => f === 'disability' ? disability >= 40 : flags.includes(f));
-    add('income', 'Family income', blank(p.income) ? 'unknown' : within ? 'pass' : free && (spared || !p.flags) ? 'unknown' : 'fail', `${r.incomeStrict ? 'Less than' : 'Up to'} ${rupees(r.incomeMax)} a year${free ? `. ${free.text}` : ''}`, !blank(p.income) && spared);
+    const free = r.incomeFree, within = (r.incomeStrict ? p.income < r.incomeMax : p.income <= r.incomeMax) && !(r.incomeOver && p.income <= r.incomeOver), spared = !!free && free.flags.some(f => f === 'disability' ? disability >= 40 : flags.includes(f));
+    add('income', 'Family income', blank(p.income) ? 'unknown' : within ? 'pass' : free && (spared || !p.flags) ? 'unknown' : 'fail', `${r.incomeOver ? `Over ${rupees(r.incomeOver)}, and up to` : r.incomeStrict ? 'Less than' : 'Up to'} ${rupees(r.incomeMax)} a year${free ? `. ${free.text}` : ''}`, !blank(p.income) && spared);
   }
-  const m = r.marks || {};
-  if (m.c10) add('marks10', 'Class 10 marks', atLeast(p.marks10, m.c10), `At least ${m.c10}%`);
-  if (m.c12) add('marks12', 'Class 12 marks', atLeast(p.marks12, m.c12), `At least ${m.c12}%`);
-  if (m.qual) add('marksQual', 'Marks in the exam before this course', atLeast(qualifyingMarks(p), m.qual), `At least ${m.qual}%`);
-  if (m.prev) add('marksPrev', 'Last class or year marks', atLeast(previousMarks(p), m.prev), `At least ${m.prev}%`);
+  // Some groups need fewer marks. If we cannot know whether a student is in that group, a figure between the two limits stays a question.
+  const m = r.marks || {}, low = m.lower, eased = !!low && (low.categories?.includes(p.category) || low.levels?.includes(p.level) || (low.disability && disability >= low.disability)), either = !!low && !eased && !!(low.ask || (low.categories && blank(p.category)) || (low.disability && disability === null));
+  const marks = (k, key, label, value) => {
+    if (!m[k]) return; const less = low?.[k], full = atLeast(value, m[k]), between = less && full === 'fail' && value >= less;
+    add(key, label, between ? eased ? 'pass' : either ? 'unknown' : 'fail' : full, `At least ${m[k]}%${less ? `, or ${less}% for ${groups(low)}` : ''}`, !!(between && !eased && low.ask));
+  };
+  marks('c10', 'marks10', 'Class 10 marks', p.marks10); marks('c12', 'marks12', 'Class 12 marks', p.marks12); marks('qual', 'marksQual', 'Marks in the exam before this course', qualifyingMarks(p)); marks('prev', 'marksPrev', 'Last class or year marks', previousMarks(p));
   if (r.disability) add('disability', 'Disability', atLeast(disability, r.disability), `At least ${r.disability}% disability`);
   if (r.ageMax) add('age', 'Age', blank(p.dob) ? 'unknown' : daysBetween(p.dob, today || todayInIndia()) / 365.25 < r.ageMax ? 'pass' : 'fail', `Under ${r.ageMax} years`);
   if (r.school) { const got = inList(p.school, r.school), maybe = got === 'fail' && !!r.schoolMaybe; add('school', 'School for Class 10 and 12', maybe ? 'unknown' : got, `${list(r.school, SCHOOLS)}${r.schoolMaybe ? `. ${r.schoolMaybe}` : ''}`, maybe); }
@@ -94,7 +100,8 @@ export function whenText(s, m) {
 
 const later = (a, b) => (a.m.daysLeft ?? Infinity) === (b.m.daysLeft ?? Infinity) ? 0 : (a.m.daysLeft ?? Infinity) - (b.m.daysLeft ?? Infinity);
 export function rank(all, p, today = todayInIndia(), by = 'amount') {
-  const sure = r => r.m.status === 'eligible' ? 0 : 1, amount = r => r.s.amount || 0;
+  // Schemes that only a handful of students can use come last among the ones that need a closer look.
+  const sure = r => r.m.status === 'eligible' ? 0 : r.s.rare ? 2 : 1, amount = r => r.s.amount || 0;
   return all.map(s => ({ s: forStudent(s, p), m: evaluate(s, p, today) })).filter(r => ['eligible', 'check'].includes(r.m.status))
     .sort((a, b) => by === 'deadline' ? later(a, b) || sure(a) - sure(b) || amount(b) - amount(a) : sure(a) - sure(b) || amount(b) - amount(a) || later(a, b));
 }
