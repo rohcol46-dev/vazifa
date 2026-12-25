@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "scholarships": [
   {
    "id": "nsp-pragati-degree",
@@ -14,7 +14,7 @@
    "amount": 50000,
    "amountText": "₹50,000 a year",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "ug"
@@ -74,7 +74,7 @@
    "amount": 50000,
    "amountText": "₹50,000 a year",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "diploma"
@@ -125,7 +125,7 @@
    "amount": 50000,
    "amountText": "₹50,000 a year",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "ug"
@@ -184,7 +184,7 @@
    "amount": 50000,
    "amountText": "₹50,000 a year",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "diploma"
@@ -234,7 +234,7 @@
    "amount": 50000,
    "amountText": "₹50,000 a year",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "ug"
@@ -292,7 +292,7 @@
    "amount": 50000,
    "amountText": "₹50,000 a year",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "diploma"
@@ -341,7 +341,7 @@
    "amount": 100000,
    "amountText": "₹1,00,000 a year for living costs, plus college fees",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "ug"
@@ -390,7 +390,7 @@
    "amount": 80000,
    "amountText": "₹8,000 a month for 10 months",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "ug"
@@ -450,7 +450,7 @@
    "amount": 150000,
    "amountText": "₹15,000 a month for 10 months",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "pg"
@@ -492,7 +492,7 @@
    "amount": 125000,
    "amountText": "Up to ₹75,000 (Class 9–10) or ₹1,25,000 (Class 11–12) a year",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "class9",
@@ -547,7 +547,7 @@
    "amount": 24000,
    "amountText": "₹2,000 a month",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "ug"
@@ -593,7 +593,7 @@
    "amount": 36000,
    "amountText": "₹3,000 a month",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "pg"
@@ -639,7 +639,7 @@
    "amount": null,
    "amountText": "Fees refunded up to a limit, plus allowances",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "class11",
@@ -687,7 +687,7 @@
    "amount": null,
    "amountText": "College fees and allowances, up to a limit",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "ug",
@@ -731,7 +731,7 @@
    "amount": 12000,
    "amountText": "₹12,000 a year",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "class9",
@@ -782,7 +782,7 @@
    "amount": 12000,
    "amountText": "₹12,000 a year (₹20,000 at PG level)",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "ug",
@@ -832,7 +832,7 @@
    "amount": 250000,
    "amountText": "Tuition fees (private institutes up to ₹2,50,000 a year), plus ₹3,000 a month",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "ug",
@@ -878,7 +878,7 @@
    "amount": 36000,
    "amountText": "₹3,000 a month for girls, ₹2,500 for boys",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "ug",
@@ -928,7 +928,7 @@
    "amount": null,
    "amountText": "See the official guideline",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "flagsAny": [
      "capfWard"
@@ -972,7 +972,7 @@
    "amount": null,
    "amountText": "See the official guideline",
    "deadline": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "flagsAny": [
      "policeMartyrWard"
@@ -1060,7 +1060,7 @@
    "fixBy": "2027-01-15",
    "verifyBy": "2027-01-15",
    "finalBy": "2027-01-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "flagsAny": [
      "labourWard"
@@ -1126,7 +1126,7 @@
    "fixBy": "2027-01-15",
    "verifyBy": "2027-01-15",
    "finalBy": "2027-01-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "pg",
@@ -1206,7 +1206,7 @@
    "fixBy": "2027-01-15",
    "verifyBy": "2027-01-15",
    "finalBy": "2027-01-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "ug",
@@ -1271,7 +1271,7 @@
    "fixBy": "2027-01-15",
    "verifyBy": "2027-01-15",
    "finalBy": "2027-01-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "pg"
@@ -1334,7 +1334,7 @@
    "fixBy": "2027-01-15",
    "verifyBy": "2027-01-15",
    "finalBy": "2027-01-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "phd"
@@ -1397,7 +1397,7 @@
    "fixBy": "2027-01-15",
    "verifyBy": "2027-01-15",
    "finalBy": "2027-01-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "class12",
@@ -1458,7 +1458,7 @@
    "fixBy": "2027-01-15",
    "verifyBy": "2027-01-15",
    "finalBy": "2027-01-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "ug",
@@ -1514,7 +1514,7 @@
    "fixBy": "2027-01-15",
    "verifyBy": "2027-01-15",
    "finalBy": "2027-01-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "ug",
@@ -1569,7 +1569,7 @@
    "fixBy": "2026-11-15",
    "verifyBy": "2026-11-15",
    "finalBy": "2026-11-30",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "class9",
@@ -1617,7 +1617,7 @@
    "fixBy": "2026-12-15",
    "verifyBy": "2026-12-15",
    "finalBy": "2026-12-31",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "class9",
@@ -5775,7 +5775,7 @@
    "amountText": "₹3,500 a year, or ₹7,000 if you live in a hostel",
    "deadline": null,
    "dateNote": "Your state sets the last date",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "class9",
@@ -5984,7 +5984,7 @@
    "amountText": "College fees that are not refundable, plus a yearly allowance",
    "deadline": null,
    "dateNote": "Your state sets the last date",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "class11",
@@ -6258,7 +6258,7 @@
    "amountText": "₹3,000 a year, or ₹6,250 if you live in a hostel",
    "deadline": null,
    "dateNote": "Your state sets the last date",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "class9",
@@ -6489,7 +6489,7 @@
    "amountText": "College fees that are not refundable, plus a monthly stipend",
    "deadline": null,
    "dateNote": "Your state sets the last date",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "class11",
@@ -6774,7 +6774,7 @@
    "amountText": "₹4,000 a year",
    "deadline": null,
    "dateNote": "Your state sets the last date",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "class9",
@@ -7010,7 +7010,7 @@
    "amountText": "₹5,000 to ₹20,000 a year, depending on the course",
    "deadline": null,
    "dateNote": "Your state sets the last date",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "rules": {
     "levels": [
      "class11",
